@@ -1,6 +1,6 @@
 # Samir — taslak (F6.4i)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Samir Katalog 2025 (103 sayfa). Fiyat alınmaz. Ürün kodu yok → satır = seri/ürün adı +
+> Durum: **ONAYLANDI ve işlendi (F6.4i, 2026-11-28): Hepsi, 6 kartta.** Kaynak: Samir Katalog 2025 (103 sayfa). Fiyat alınmaz. Ürün kodu yok → satır = seri/ürün adı +
 > ölçüler (genişlik; boy dolabı) + özellikler (lavabo, gövde, ayna) + renkler.
 
 ## Bugün

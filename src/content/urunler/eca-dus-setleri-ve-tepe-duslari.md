@@ -22,7 +22,7 @@ ilgili_urunler:
   - eca-tiera-serisi
   - eca-ankastre-batarya-ve-dus-sistemleri
   - samir-dusakabinler
-  - dus-tekneleri
+  - samir-dus-tekneleri
 kaynak_sayfalar:
   - https://eca.com.tr/yapi/armaturler/dus-sistemleri
   - https://eca.com.tr/yapi/armaturler/profesyonel-armaturler/termostatik-urunler

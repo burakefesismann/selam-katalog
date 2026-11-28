@@ -209,7 +209,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4f Poelsan
   - [x] F6.4g Sumak
   - [x] F6.4h Orka
-  - [ ] F6.4i Samir
+  - [x] F6.4i Samir
   - [ ] F6.4j Sika
   - [ ] F6.4k Filli Boya + Dalmaçyalı
   - [ ] F6.4l Fawori
@@ -217,7 +217,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [ ] F6.4n İzeltaş
   - [ ] F6.4o Dekor + İstanbul Fırça
   - [ ] F6.4p Tesay Bu + Işık (profiller)
-  - [ ] F6.4q Katalogsuz mevcut markaların gözden geçirilmesi (görselsiz kalanlar: Visam iç takım, Visam ara kesme valfleri, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz — F6.4b/d1'de yanlış marka görselleri kaldırıldı)
+  - [ ] F6.4q Katalogsuz mevcut markaların gözden geçirilmesi (görselsiz kalanlar: Visam iç takım, Visam ara kesme valfleri, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri — F6.4b/d1'de yanlış marka görselleri kaldırıldı)
   - [ ] F6.4r Mesa (katalog gelince)
 - [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da).
 - [ ] **F6.6 PDF katalog yeni düzen** — marka bölümleri, sağ sayfada başlama, sağlı-sollu açılım (F3.11 buna katıldı).

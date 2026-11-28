@@ -18,7 +18,7 @@ kullanim_alanlari:
 ilgili_urunler:
   - kas-antoryum-serisi
   - samir-dusakabinler
-  - dus-tekneleri
+  - samir-dus-tekneleri
 kaynak_sayfalar:
   - https://kas.com.tr/prod-category/mafsalli-dus-setleri/
   - https://kas.com.tr/prod-category/surgulu-dus-setleri/

@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4i Samir — taslak → onay → kartlar
+- Aktif görev: yok (F6.4i bitti) → sıradaki F6.4j Sika
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4i — Samir** (103 sayfa). Ardından F6.4b Serel…
+- **F6.4j — Sika**. Ardından F6.4k Filli Boya + Dalmaçyalı…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -422,6 +422,14 @@
   Dolaplarda kod yok: satır = takım adı + içeriği; seri renkleri kart gövdesinde. Aynalarda kod var (ORK 1001 A…).
 - Görseller: dolap sayfalarındaki 220 px ortam fotoğrafları 4× büyütüldü; ayna görselleri orkabanyo.com'dan. orka-banyo-dolaplari → Rate koleksiyonu (Moonlight).
 
+## Samir notları (F6.4i)
+- Katalog sayfa iki yarı, her yarıda bir seri → samir-parse.py (bloklar), aynalar samir-ayna.py (s.45–46; fiyat aynı satırda, ayıklanıyor). Kod yok.
+  Dolap satırı = seri + genişlikler; takım yüksekliği/derinlik, boy dolabı ölçüsü ve özellikler (lavabo, gövde, kapak, ayna) açıklamada.
+- samir-banyo-dolaplari → Elit serisi (Zümrüt, Tempo burada). Yeni: Gold, Klasik/Boy Dolapları & Aynalar, Duş Tekneleri, Küvetler.
+- Ortak dus-tekneleri kartı → Stina Duş Tekneleri (görselsiz, F6.4q); Samir oval tekne görseli samir-dus-tekneleri-1 oldu.
+  samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
+- Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
+
 ## Logo notları (F3.10)
 - Logolar `src/assets/markalar/<slug>.svg|webp`, marka yaml'ında `logo` + `logo_kaynak_url`. SVG olduğu gibi kopyalanır →
   indirmeden önce `<script|onload|javascript:|foreignObject` kontrolü yap. Kontrol aracı (kontakt.cjs) SVG'yi atlıyor → sharp ile
@@ -525,6 +533,7 @@
 | 2026-11-20 | F6.4f | Poelsan tesisat: kaplin kartı (mavi+yeşil seri, 647 satır) kodlu tabloya döndü; yeni Priz Kolyeler (504) ve Elektrofüzyon & Spigot (183); OCR ile okundu, metin katmanıyla doğrulandı; poelsan.com görselleri | F6.4f |
 | 2026-11-20 | F6.4g | Sumak 6 kart: drenaj, foseptik, temiz su & derin kuyu dalgıç (dalgic-pompalar dönüştü), santrifüj, hidrofor (ortak karttan ayrıldı), genleşme tankı; 628 model, 16 katalog görseli | F6.4g |
 | 2026-11-20 | F6.4h | Orka: 5 banyo dolabı koleksiyon kartı (Amorf, Rate, Only, Karma, Thermold; 224 takım), Boy & Çamaşır Makinesi Dolapları (17), Aynalar (62, kodlu); 12 görsel | F6.4h |
+| 2026-11-28 | F6.4i | Samir 6 kart: Gold (38) ve Elit (34) banyo dolapları, Klasik seri + boy dolapları + 31 LED ayna, Duşakabinler (73 model, 19 seri), Duş Tekneleri (15), Küvetler (6); ortak duş teknesi kartı Stina'ya kaldı; 13 katalog görseli | F6.4i |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |
