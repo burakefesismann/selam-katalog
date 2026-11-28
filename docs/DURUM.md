@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4n bitti) → sıradaki F6.4o Dekor + İstanbul Fırça
+- Aktif görev: F6.4o Dekor + İstanbul Fırça — taslak → onay → kartlar
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
