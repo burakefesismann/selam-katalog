@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4i bitti) → sıradaki F6.4j Sika
+- Aktif görev: F6.4j Sika — taslak → onay → kartlar
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
