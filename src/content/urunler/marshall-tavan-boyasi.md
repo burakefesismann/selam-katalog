@@ -32,8 +32,15 @@ gorseller:
   - gorsel: /src/assets/urunler/marshall-tavan-boyasi-1.webp
     alt_metin: Marshall Tavan Boyası kovası
     kaynak_url: https://www.marshallboya.com/tr/products-listing/tavan-boyas%C4%B1
+modeller:
+  - ad: Marshall Tavan Boyası
+    olcu: 2,1 L, 6 L, 10,5 L
+    aciklama: Su Bazlı. Mat, Bembeyaz tavanlar, Sıçratmaz, Rulo izi yapmaz.
 ---
 ## Üreticinin belirttikleri
 - Su bazlı; iyi kapama ve mükemmel beyazlığa sahip, nefes alabilen, kolay uygulanan, tavan boyaması için özel olarak geliştirilmiş boyadır.
 - Macun ve astar işlemleri tamamlanmış temiz, kuru ve düzgün yüzeylere, inceltme oranına göre hazırlanıp en az 2 kat rulo ile uygulanır.
 - Rulo hareketlerinin tek yönde olmasına dikkat edilmelidir.
+
+## Katalog bilgisi
+- Ambalajlar ve özellikler Marshall 2018 listesinden alınmıştır; yalnız bugün Marshall sitesinde de yer alan ürünler eklenmiştir. Güncel ambalajlar değişmiş olabilir.

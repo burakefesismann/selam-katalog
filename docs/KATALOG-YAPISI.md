@@ -41,6 +41,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 
 
+
 ## 1. Tesisat Boruları & Ek Parçalar (23 kart)
 
 ### Altyapı & Drenaj
@@ -418,7 +419,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Fawori Sentetik, Vernik & Yol Çizgi — `seri` — Fawori
 - Filli Sentetik & Metal Boyaları — `seri` — Filli Boya
 - Filli Woodmaxx Ahşap Boya & Vernikleri — `seri` — Filli Boya
-- Marshall Enamel Yağlı Boya & Antipas — `urun` — Marshall
+- Marshall Enamel Yağlı Boya & Antipas — `seri` — Marshall
 
 ### Astar & Yardımcı
 - Fawori Astar & Macunlar — `seri` — Fawori
@@ -426,7 +427,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Filli İç Cephe Astar & Macunları — `seri` — Filli Boya
 - Filli Kapatan — `urun` — Filli Boya
 - Filli Panzer Astar — `urun` — Filli Boya
-- Marshall Astarlar (Akrikor örtücü, geçiş, izolasyon) — `urun` — Marshall
+- Marshall Astarlar (Akrikor örtücü, geçiş, izolasyon) — `seri` — Marshall
 - Marshall Sentetik Tiner — `urun` — Marshall
 
 ### Dış Cephe
@@ -434,13 +435,13 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Fawori Dış Cephe Boyaları & Astarları — `seri` — Fawori
 - Filli Aqusto & Betakril Dış Cephe — `seri` — Filli Boya
 - Filli Nucleus Dış Cephe Serisi — `seri` — Filli Boya
-- Marshall Akrikor Silikonlu + Akrilik Dış Cephe — `urun` — Marshall
+- Marshall Akrikor & Protect Dış Cephe — `seri` — Marshall
 
 ### İç Cephe
 - Fawori İç Cephe Boyaları — `seri` — Fawori
 - Filli İç Cephe Boyaları — `seri` — Filli Boya
-- Marshall Fit Serisi — `urun` — Marshall
-- Marshall Silikonlu Mat / Özel Mat / Maximum — `urun` — Marshall
+- Marshall Fit Serisi — `seri` — Marshall
+- Marshall İç Cephe Boyaları — `seri` — Marshall
 
 ### Özel Boyalar
 - Filli Filox Su İtici & Küf Önleyiciler — `seri` — Filli Boya

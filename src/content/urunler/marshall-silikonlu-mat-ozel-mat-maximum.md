@@ -1,10 +1,10 @@
 ---
-ad: Marshall Silikonlu Mat / Özel Mat / Maximum
-kart_tipi: urun
+ad: Marshall İç Cephe Boyaları
+kart_tipi: seri
 kategori: ic-cephe
 markalar:
   - marshall
-kisa_aciklama: "Marshall'ın silinebilir iç cephe boyaları: Silikonlu Mat, Silikonlu Özel Mat, Maximum Mat ve Maximum İpek Mat; beyaz ve renkli."
+kisa_aciklama: "Marshall iç cephe boyaları: Silikonlu Özel Mat, Silikonlu İpek Mat, Silikonlu Mat, Maximum Mat, Plastik Mat, leke tutmayan Sil-Pak, Antibakteriyel Hijyen ve solvent bazlı Pastel Yarı Mat."
 one_cikanlar:
   - Silikonlu, silinebilir
   - Mat, özel mat ve ipek mat seçenekleri
@@ -41,6 +41,28 @@ gorseller:
   - gorsel: /src/assets/urunler/marshall-silikonlu-mat-ozel-mat-maximum-1.webp
     alt_metin: Marshall Silikonlu Mat iç cephe boyası kovası
     kaynak_url: https://www.marshallboya.com/tr/products-listing/silikonlu-mat
+modeller:
+  - ad: Marshall Antibakteriyel Hijyen
+    olcu: 2,5 L, 15 L
+    aciklama: Su Bazlı. Yarı mat-Gümüş iyonlu, Bakterilere karşı %99 koruma sağlar, Küf ve mantar oluşumuna karşı dirençli, Sağlık Bakanlığı tarafından ruhsatlandırılmıştır, Silinebilir.
+  - ad: Marshall Sil-Pak
+    olcu: 2,5 L, 7,5 L, 15 L
+    aciklama: Su Bazlı. Yarı parlak, Kolay temizlenir, Leke tutmayan teknoloji, 10 kat daha fazla silinebilir.
+  - ad: Marshall Silikonlu Özel Mat
+    olcu: 0,75 L, 2,5 L, 7,5 L, 15 L
+    aciklama: Su Bazlı. Özel parlaklık, Zarif doku, 60 hazır renk, Tam silinebilir.
+  - ad: Marshall Silikonlu İpek Mat
+    olcu: 2,5 L, 15 L
+    aciklama: Su Bazlı. İpeksi parlaklık, Zarif doku, Tam silinebilir.
+  - ad: Marshall Silikonlu Mat
+    olcu: 2,5 L, 7,5 L, 15 L
+    aciklama: Su Bazlı. Mat, Dekoratif, Silinebilir.
+  - ad: Marshall Plastik Mat
+    olcu: 2,5 L, 7,5 L, 15 L
+    aciklama: Su Bazlı. Mat, Silinebilir, Üstün yayılma, Rötuşlara uygun.
+  - ad: Marshall Pastel Yarı Mat
+    olcu: 0,75 L, 2,5 L, 15 L
+    aciklama: Solvent Bazlı. Saten doku, Göz alıcı parlaklık.
 ---
 ## Mağazamızdakiler
 - **Silikonlu Mat** — beyaz ve renkli
@@ -55,3 +77,6 @@ gorseller:
 
 ## Uygulama
 Macun ve astar işlemleri tamamlanmış temiz, kuru ve düzgün yüzeye en az 2 kat rulo ile uygulanır; katlar arasında en az 2 saat, tam kuruma için 24 saat beklenir. Rulo tek yönde hareket ettirilmelidir.
+
+## Katalog bilgisi
+- Ambalajlar ve özellikler Marshall 2018 listesinden alınmıştır; yalnız bugün Marshall sitesinde de yer alan ürünler eklenmiştir. Güncel ambalajlar değişmiş olabilir.

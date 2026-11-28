@@ -229,7 +229,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4n İzeltaş
   - [x] F6.4o Dekor + İstanbul Fırça (+ İstanbul Fırça kataloğu 2019)
   - [x] F6.4p Tesay Bu + Işık (profiller)
-  - [ ] F6.4t Marshall (fiyat listesi 2018 — eski; ürün yelpazesi + görseller)
+  - [x] F6.4t Marshall (2018 listesi, güncel siteyle karşılaştırıldı)
   - [ ] F6.4u Onduline (3 broşür, taranmış)
   - [ ] F6.4v Yurtbay (katalog 2018, 122 s)
   - [ ] F6.4w Akyüz (aky; 370 s ürün kataloğu)

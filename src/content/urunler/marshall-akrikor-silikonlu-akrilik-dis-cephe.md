@@ -1,10 +1,10 @@
 ---
-ad: Marshall Akrikor Silikonlu + Akrilik Dış Cephe
-kart_tipi: urun
+ad: Marshall Akrikor & Protect Dış Cephe
+kart_tipi: seri
 kategori: dis-cephe
 markalar:
   - marshall
-kisa_aciklama: Silikon teknolojisi ile akrilik bağlayıcıyı birleştiren, su bazlı, mat, yüksek örtücü dış cephe boyası; beyaz ve renkli.
+kisa_aciklama: "Marshall dış cephe boyaları: Akrikor Silikonlu + Akrilik (düz ve grenli), Akrikor Saf Akrilik ve Protect Silikonlu Flat."
 one_cikanlar:
   - Silikon + akrilik
   - Her türlü hava şartına dayanıklı
@@ -39,13 +39,25 @@ gorseller:
   - gorsel: /src/assets/urunler/marshall-akrikor-silikonlu-akrilik-dis-cephe-1.webp
     alt_metin: Marshall Akrikor silikonlu + akrilik dış cephe boyası kovası
     kaynak_url: https://www.boyabayi.com/marshall-akrikor-silikonlu-akrilik-15-lt-5134350
+modeller:
+  - ad: Marshall Akrikor Saf Akrilik
+    olcu: 2,5 L, 15 L
+    aciklama: Su Bazlı. Garantili canlı renkler, %100 saf akrilik bağlayıcı, %100 örtücülük, Uzun ömür, Kir tutmaz, Su geçirmez.
+  - ad: Marshall Akrikor Silikonlu + Akrilik
+    olcu: 2,5 L, 7,5 L, 15 L
+    aciklama: Su Bazlı. Mükemmel kapatıcılık, Yüksek metraj, Kolay rötuş, Yüksek nefes alma, Su itici silikon teknolojisi.
+  - ad: Marshall Akrikor Silikonlu + Akrilik Grenli
+    olcu: 20 kg
+    aciklama: Su Bazlı. Mükemmel gren dokusu, Mükemmel örtücülük, Kolay uygulama, Yüksek nefes alma.
+  - ad: Marshall Protect Silikonlu Flat
+    olcu: 2,5 L, 7,5 L, 15 L
+    aciklama: Su Bazlı. Yüksek su buharı geçirgenliği, Yüksek örtücülük değeri, Uygulama kolaylığı, Uzun ömürlü su bazlı silikonlu dış cephe boyası.
 ---
 ## Mağazamızdakiler
 - Akrikor Silikonlu + Akrilik beyaz — 2,5 / 7,5 / 15 lt
 - Renkli: 2,5 / 7,5 / 15 lt; istediğiniz renkte hazırlanır
 
-
-## Üreticinin belirttikleri
+## Üreticinin belirttikleri (Akrikor Silikonlu + Akrilik)
 - Silikon teknolojisi ile kaliteli akrilik yapıyı bir araya getirir: ultra kapatıcı film oluşturur, kolay yayılır ve yüksek metraj sağlar.
 - Düşük su emme ve hızlı su buharı geçişi sunar; her türlü hava şartına dayanıklıdır.
 - Konvansiyonel sıva, beton, brüt beton, sunta, gazbeton, tuğla ve eski boyalı yüzeylerde kullanılır.
@@ -55,3 +67,6 @@ gorseller:
 - Uygun astar 1 kat sürülür; astarın türüne göre 12 saat sonra en az 2 kat boya uygulanır.
 - Rulo tek yöne hareket ettirilmelidir; aksi halde yüzey bozukluğu ve ton farkı oluşabilir.
 - Yağmurlu havada ve doğrudan, yoğun güneş alan cephelerde uygulama yapılmaz; ara katlar yağmur, çiğ ve dondan korunmalıdır.
+
+## Katalog bilgisi
+- Ambalajlar ve özellikler Marshall 2018 listesinden alınmıştır; yalnız bugün Marshall sitesinde de yer alan ürünler eklenmiştir. Güncel ambalajlar değişmiş olabilir.

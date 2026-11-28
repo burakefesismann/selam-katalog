@@ -1,6 +1,6 @@
 # Marshall — taslak (F6.4t)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Marshall fiyat listesi 2018/1 (38 s.; ESKİ). Fiyat alınmaz. Ürün kodu yok → satır = ürün +
+> Durum: **İŞLENDİ (F6.4t, 2026-11-28). Kullanıcı: 7 kart güncel siteyle karşılaştırılarak zenginleşir; kardeş markalardan yalnız Fit var.** Kaynak: Marshall fiyat listesi 2018/1 (38 s.; ESKİ). Fiyat alınmaz. Ürün kodu yok → satır = ürün +
 > özellikler + ambalajlar. Liste 8 yıllık: ürünler marshallboya.com'daki güncel ürünlerle karşılaştırılır, artık olmayanlar alınmaz.
 
 ## Bugün (7 kart)

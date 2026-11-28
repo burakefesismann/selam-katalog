@@ -32,6 +32,10 @@ gorseller:
   - gorsel: /src/assets/urunler/marshall-sentetik-tiner-1.webp
     alt_metin: Marshall sentetik tiner tenekesi
     kaynak_url: https://fiyatdeposu.com/marshall-boya-sentetik-tiner
+modeller:
+  - ad: Marshall Tiner Sentetik
+    olcu: 0,5 L, 1 L, 2,5 L, 15 L
+    aciklama: Solvent Bazlı. Mükemmel inceltici.
 ---
 ## Ne işe yarar?
 Yağlı (sentetik) boyalar, antipaslar ve sentetik astarlar suyla değil tinerle inceltilir. Sentetik tiner, boyayı fırça, rulo veya tabancaya uygun kıvama getirmek ve iş bitiminde aletleri temizlemek için kullanılır.
@@ -40,3 +44,6 @@ Yağlı (sentetik) boyalar, antipaslar ve sentetik astarlar suyla değil tinerle
 - İnceltme oranı için boya ambalajındaki talimata uyun; fazla inceltilen boya iyi örtmez ve akma yapar.
 - Su bazlı boyalar tinerle inceltilmez.
 - Tiner yanıcıdır; iyi havalandırılan ortamda, ateşten uzak kullanın.
+
+## Katalog bilgisi
+- Ambalajlar ve özellikler Marshall 2018 listesinden alınmıştır; yalnız bugün Marshall sitesinde de yer alan ürünler eklenmiştir. Güncel ambalajlar değişmiş olabilir.

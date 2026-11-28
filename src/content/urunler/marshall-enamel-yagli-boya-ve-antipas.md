@@ -1,6 +1,6 @@
 ---
 ad: Marshall Enamel Yağlı Boya & Antipas
-kart_tipi: urun
+kart_tipi: seri
 kategori: ahsap-ve-metal
 markalar:
   - marshall
@@ -33,6 +33,16 @@ gorseller:
   - gorsel: /src/assets/urunler/marshall-enamel-yagli-boya-ve-antipas-1.webp
     alt_metin: Marshall Enamel Antipas gri kutusu
     kaynak_url: https://www.marshallboya.com/tr/products-listing/enamel-antipas
+modeller:
+  - ad: Marshall Luxe Parlak
+    olcu: 0,375 L, 0,75 L, 2,5 L, 3,75 L, 7,5 L, 15 L
+    aciklama: Solvent Bazlı. Mükemmel silinebilirlik, Kalıcı parlaklık, Yüzey ile mükemmel uyum.
+  - ad: Marshall Enamel Sentetik Astar
+    olcu: 0,75 L, 2,5 L, 7,5 L
+    aciklama: Solvent Bazlı. Sentetik alkid reçine esaslı, kurşun içermeyen, yayılma ve kapatması mükemmel, iyi dolgu gücüne sahip sentetik astar..
+  - ad: Marshall Enamel Antipas
+    olcu: 0,75 L, 2,5 L, 15 L, 0,5 L
+    aciklama: Solvent Bazlı. Alkid reçine esaslı, kurşun içermeyen, paslanmaya karşı koruyucu, örtme, yayılma ve dolgu gücü yüksek antikorozif astar..
 ---
 ## Mağazamızdakiler
 - **Enamel Antipas** — 0,75 lt ve 2,5 lt
@@ -48,3 +58,6 @@ Boya ve antipas, uygulama aletine göre sentetik tinerle inceltilir; aletler de 
 - Solvent bazlı, metal yüzeyde korozyonu önleyici astardır; mat görünümlüdür.
 - Yaklaşık 24 m²/L kaplar; tam kuruması 48 saattir.
 - Kullanmadan önce ambalaj içinde iyice karıştırılmalıdır.
+
+## Katalog bilgisi
+- Ambalajlar ve özellikler Marshall 2018 listesinden alınmıştır; yalnız bugün Marshall sitesinde de yer alan ürünler eklenmiştir. Güncel ambalajlar değişmiş olabilir.

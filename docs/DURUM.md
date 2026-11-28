@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4t Marshall — taslak → onay → kartlar
+- Aktif görev: yok (F6.4t bitti) → sıradaki F6.4u Onduline
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4t — Marshall** (marshall/fiyat-listesi-2018). Ardından F6.4u Onduline, F6.4v Yurtbay…
+- **F6.4u — Onduline** (onduline/onduline-1..3, taranmış broşürler). Ardından F6.4v Yurtbay, F6.4w Akyüz…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -431,6 +431,13 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Marshall notları (F6.4t)
+- marshall-parse.py (scratchpad): kalın 10 pt ürün adı + "-" özellikler + "Net Dolum" sütunu; fiyat sütunu okunmaz.
+- 2018 listesi → her ürün marshallboya.com/tr/products-listing/<slug> ile denendi (HTTP 200 = güncel). Alınmayanlar (404): Fashion,
+  Export Mat, Pastel Mat, Enamel Parlak, Panel Kapı, Akrikor Elastomerik/Akrilik Flat, Doğal Taş Verniği, Marshallite, As Brüt Beton
+  Astarı, Dış Cephe Macun, Fit Plastik Mat. 7 mağaza kartı tabloya döndü (iç cephe kartı adı "Marshall İç Cephe Boyaları", dış cephe
+  "Akrikor & Protect"). Kardeş markalar (Herbol, Cuprinol, Hammerite, Thermo's) mağazada yok; Fit var.
+
 ## Tesay Bu notları (F6.4p)
 - Liste TARANMIŞ. tesay-ocr.py (scratchpad): sayfa 220 dpi; ilk OCR yalnız "KOD" satırındaki "FİYAT" başlığının x'ini bulmak için,
   sonra görüntü o x'in SOLUNDAN kırpılıp yeniden OCR'lanır → fiyatlar okunan metne hiç girmez (tek sayfalarda kenar şeridi solda;
@@ -634,6 +641,7 @@
 | 2026-11-28 | F6.4n | İzeltaş 4 kart (kodlu): pense-yan keski-kargaburun-kerpeten (67), kontrol kalemleri (5), kurbağacık (6), çekiç-keser-keskiler (49); 10 katalog görseli | F6.4n |
 | 2026-11-28 | F6.4o | Dekor 4 kart (ıspatula 114, mala-tarak 322, metre-terazi 36, iş ayakkabısı 89) + İstanbul Fırça yeni marka 2 kart (boya fırçası 90, temizlik 129); 12 katalog görseli | F6.4o |
 | 2026-11-28 | F6.4p | Tesay Bu yeni marka 3 kart (OCR, fiyat sütunu kırpılarak): fayans & bordür (320), merdiven-geçiş-süpürgelik (102), alçı/sıva köşe (55); 5 tesay.com.tr görseli; Işık yok | F6.4p |
+| 2026-11-28 | F6.4t | Marshall 7 kart: 2018 listesinden güncel sitede de olan 22 ürün (iç cephe 7, dış cephe 4, astar 4, enamel 3, tavan, tiner, Fit 2); 12 eski ürün alınmadı | F6.4t |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

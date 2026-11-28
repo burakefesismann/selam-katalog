@@ -1,6 +1,6 @@
 ---
 ad: Marshall Fit Serisi
-kart_tipi: urun
+kart_tipi: seri
 kategori: ic-cephe
 markalar:
   - marshall
@@ -39,6 +39,12 @@ gorseller:
   - gorsel: /src/assets/urunler/marshall-fit-serisi-1.webp
     alt_metin: Marshall Fit Silikonlu iç cephe boyası kovası
     kaynak_url: https://www.marshallboya.com/tr/products-listing/fit-silikonlu
+modeller:
+  - ad: Marshall Fit Silikonlu
+    olcu: 2,5 L, 7,5 L, 15 L
+  - ad: Marshall Fit Silikonlu Flat
+    olcu: 2,5 L, 15 L
+    aciklama: Su Bazlı.
 ---
 ## Mağazamızdakiler
 - **Fit tavan boyası** — 10 kg, 17,5 kg
@@ -55,3 +61,6 @@ gorseller:
 
 ## Astar önerisi
 Marshall'a göre macun veya alçı macun yapılmış yeni yüzeylerde Fit boyadan önce saten alçı astarı ve İzolasyon Astarı (1/7) kullanılır. Eski boyalı, kirlenmiş ya da rengi değiştirilecek yüzeylerde önce 1 kat Geçiş Astarı veya Fit Örtücü Astar sürülür; 24 saat sonra en az 2 kat Fit boya uygulanır.
+
+## Katalog bilgisi
+- Ambalajlar ve özellikler Marshall 2018 listesinden alınmıştır; yalnız bugün Marshall sitesinde de yer alan ürünler eklenmiştir. Güncel ambalajlar değişmiş olabilir.
