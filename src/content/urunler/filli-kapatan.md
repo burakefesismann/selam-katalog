@@ -37,6 +37,10 @@ gorseller:
   - gorsel: /src/assets/urunler/filli-kapatan-1.webp
     alt_metin: Filli Boya Kapatan leke örtücü boya kutusu
     kaynak_url: https://www.filliboya.com/urun/kapatan
+modeller:
+  - ad: Kapatan
+    olcu: 15 L, 2,5 L, 0,75 L, 0,25 L
+    aciklama: "Leke Örtücü Boya. Kurşunsuz-Aromatsız, İs, Nikotin, Yağ, Rutubet Lekeleri ve Yangın İzlerine Karşı Yüksek Kapatma Gücü, Mat Doku. İnceltme: Kullanıma Hazır"
 ---
 ## Ne işe yarar?
 Duvar ve tavandaki bazı lekeler normal boyanın içinden zamanla yeniden görünür: sigara (nikotin) sarısı, soba ve mutfak isi, rutubet lekesi, keçeli kalem ve ruj izleri gibi. Kapatan bu lekelerin üzerine sürülerek onları kapatır ve tekrar yüzeye çıkmalarını önler; ardından istenen boya uygulanır.
@@ -48,3 +52,6 @@ Duvar ve tavandaki bazı lekeler normal boyanın içinden zamanla yeniden görü
 - Rutubet lekelerine ve dökülmeye dayanıklıdır; su ve deterjanla silinebilir; beyazlığını korur, sararmaz.
 - Kurşun içermez; aromatsız olduğu için rahatsız edici kokusu yoktur.
 - Genellikle tek kat yeterlidir; sararma fazlaysa iki kat uygulanır.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar ve üreticinin kısa açıklamaları Filli Boya Ocak 2026 listesinden alınmıştır; ürün kodu yoktur. Renkli ürünlerde ambalaj seçenekleri renk grubuna göre değişebilir.

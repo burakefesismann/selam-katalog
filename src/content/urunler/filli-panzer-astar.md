@@ -34,6 +34,10 @@ gorseller:
   - gorsel: /src/assets/urunler/filli-panzer-astar-1.webp
     alt_metin: Filli Boya Panzer Astar kovası
     kaynak_url: https://www.filliboya.com/urun/panzer-astar
+modeller:
+  - ad: Panzer Astar
+    olcu: 15 L, 7,5 L, 2,5 L
+    aciklama: "Frontier Polymer Technology Koruma Etkili Dış Cephe Astarı. Beyazlama ve Tuz Kusmalarına Karşı Maksimum Direnç, Yüksek Nefes Alma Kabiliyeti, Yüksek Aderans Gücü Sağlar. İnceltme (Su): Hacimce Max. %15"
 ---
 ## Ne işe yarar?
 Dış cephe boyasından önce sürülen astardır: son kat boyanın yüzeye tutunmasını güçlendirir, yüzeyin emiciliğini dengeler. Panzer Astar'ın öne çıkan yanı, sıvadan gelen alkali tuzların boya yüzeyine çıkıp beyaz lekeler oluşturmasını (tuz kusması) engellemeye yönelik olmasıdır.
@@ -44,3 +48,6 @@ Dış cephe boyasından önce sürülen astardır: son kat boyanın yüzeye tutu
 - Örtücülüğü, yapışma (aderans) ve penetrasyon gücü yüksektir.
 - Akrilik ve mineral esaslı sıvalar, beton, brüt beton, betopan ve kendini taşıyabilen eski boyalı yüzeylerde kullanılır.
 - Üzerine son kat boya 6–8 saat sonra uygulanabilir.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar ve üreticinin kısa açıklamaları Filli Boya Ocak 2026 listesinden alınmıştır; ürün kodu yoktur. Renkli ürünlerde ambalaj seçenekleri renk grubuna göre değişebilir.

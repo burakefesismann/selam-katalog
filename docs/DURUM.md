@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4k1 Filli boyalar (9 kart)
+- Aktif görev: yok (F6.4k1 bitti) → sıradaki F6.4k2 Filli yapı kimyasalları + Dalmaçyalı
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4k — Filli Boya + Dalmaçyalı**. Ardından F6.4s Baumit (yeni ürün kataloğuyla), F6.4l Fawori…
+- **F6.4k2 — Filli yapı kimyasalları + Dalmaçyalı** (6 kart: fayans yapıştırıcı & derz, su yalıtımı, hazır harç & katkı; Dalmaçyalı levha, yapıştırıcı-sıva-kaplama, dübel-file-profil). Ardından F6.4s Baumit, F6.4l Fawori…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -430,6 +430,15 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Filli notları (F6.4k)
+- Liste broşür düzeninde, ürün kodu yok → filli-parse.py (scratchpad): büyük başlık (+ 2. satır) + alt başlık + "·" özellikler + *inceltme/sarfiyat
+  notları + "Ambalaj" sütunu (TL/RG sütunları okunmaz). Çıktı .katalog-calisma/filli-boya/bloklar.json. Satır = ürün + ambalajlar + açıklama.
+- k1: Momento Max → İç Cephe Boyaları, Betakril Tavan → Tavan Boyaları, Nucleus → Nucleus serisi, Aqusto Silan → Aqusto & Betakril
+  (teknik_ozellikler/olculer silindi; "Üreticinin belirttikleri (ürün)" başlığı). Yeni: iç cephe astar & macun, Filox, Woodmaxx, sentetik & metal.
+  Kapatan, Panzer Astar, Yol Çizgi tek satırla. Görseller filliboya.com/uploads (ürün sayfası: urunler.xml site haritası).
+- k2 için: s.47–51 yapı kimyasalları ve s.34–46 Dalmaçyalı başlıkları daha küçük punto (filli-parse yakalıyor ama özellik/ambalaj
+  sütunları farklı) → ayrıştırıcıyı o sayfalara göre genişlet. Expert, Fil-Fix, rulo/fırça ALINMAZ (kullanıcı: mağazada yok).
+
 ## Yeni ürün katalogları (F6.3b, 2026-11-28)
 - kataloglar/ÜRÜN KATALOGLARI/ (27 PDF) → `npm run katalog:cikar -- urun-kataloglari` (3,5 dk). Çıktı .katalog-calisma/<marka>/<katalog>/.
 - Eski sürümler (yalnız görsel kaynağı, içerik güncel listeden): eca/aksesuar-2021, armatur-2021, teknik-2021; aryak/armatur-2021;
@@ -557,6 +566,7 @@
 | 2026-11-28 | F6.4i | Samir 6 kart: Gold (38) ve Elit (34) banyo dolapları, Klasik seri + boy dolapları + 31 LED ayna, Duşakabinler (73 model, 19 seri), Duş Tekneleri (15), Küvetler (6); ortak duş teknesi kartı Stina'ya kaldı; 13 katalog görseli | F6.4i |
 | 2026-11-28 | F6.4j | Sika: 10 kart kod tablosuyla (Separol, Antisol, AnchorFix, hızlı priz, SikaSwell, Sikafloor, mastik…) + 6 yeni kart (çimento esaslı, likit çatı, bitüm, ıslak hacim bant, SikaCeram yapıştırıcı ve derz); 195 satır; tur.sika.com görselleri. Kullanıcı ÜRÜN KATALOGLARI klasörü ekledi → F6.3b | F6.4j |
 | 2026-11-28 | F6.3b | ÜRÜN KATALOGLARI (27 PDF) çıkarıldı; katalog-cikar alt klasör + 27 desen; eski sürümler görsel kaynağı (F6.5); yeni alt görevler: Baumit, Marshall, Onduline, Yurtbay, Akyüz, Candan, sorulacaklar (Nesil, Tellioğlu) | F6.3b |
+| 2026-11-28 | F6.4k1 | Filli boyaları 9 kart: iç cephe (16), tavan (2), iç cephe astar & macun (7), Nucleus (3), Aqusto & Betakril (12), Filox (5), Woodmaxx (13), sentetik & metal (12), yol çizgi; ambalajlar + üretici açıklamaları; 9 filliboya.com görseli | F6.4k1 |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

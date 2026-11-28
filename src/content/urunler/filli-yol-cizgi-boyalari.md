@@ -1,15 +1,15 @@
 ---
 ad: Filli Yol Çizgi Boyaları
-kart_tipi: urun
+kart_tipi: seri
 kategori: ozel-boyalar
 markalar:
   - filli-boya
 kisa_aciklama: Asfalt yol çizgisi, otopark ve kaldırım işaretlemesi için çabuk kuruyan, sürtünmeye dayanıklı boyalar; su bazlı ve solvent bazlı, 20 kg.
 one_cikanlar:
+  - 2 ürün, ambalajlarıyla
   - Su bazlı ve solvent bazlı (soğuk)
   - Çabuk kurur, sürtünmeye dayanıklı
   - Beyaz ve sarı
-  - 20 kg
 kullanim_alanlari:
   - dis-mekan
   - zemin
@@ -36,6 +36,13 @@ gorseller:
   - gorsel: /src/assets/urunler/filli-yol-cizgi-boyalari-1.webp
     alt_metin: Filli Boya Yol Çizgi Boyası teneke kutusu
     kaynak_url: https://www.filliboya.com/urun/yol-cizgi-boyasi
+modeller:
+  - ad: Yol Çizgi Boyası
+    olcu: 25 kg, 20 kg
+    aciklama: "Yüksek Aşınma Dayanımı, Yüksek Yapışma Gücü, Çabuk Kuruma, Mat Görünüm, Renk Dayanımı. İnceltme: Kullanıma Hazır"
+  - ad: Su Bazlı Yol Çizgi Boyası
+    olcu: 25 kg, 20 kg
+    aciklama: "Yüksek Aşınma Dayanımı, Yüksek Yapışma Gücü, Çabuk Kuruma, Su Bazlı - Mat Görünüm, Renk Dayanımı. İnceltme: Kullanıma Hazır"
 ---
 ## Mağazamızdakiler
 - **Su bazlı yol çizgi boyası** — beyaz ve sarı, 20 kg
@@ -51,3 +58,6 @@ Asfalt yollarda şerit çizgileri, otopark işaretlemeleri ve kaldırım taşlar
 
 ## Uygulama notları
 Yüzey tozdan, kirden ve mıcırdan arındırılmış ve tamamen kuru olmalıdır. Eski çizgi boyasının üzerine uygulanacaksa önce küçük bir alanda deneme yapılması önerilir.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar ve üreticinin kısa açıklamaları Filli Boya Ocak 2026 listesinden alınmıştır; ürün kodu yoktur. Renkli ürünlerde ambalaj seçenekleri renk grubuna göre değişebilir.
