@@ -1,6 +1,6 @@
 # Baumit — taslak (F6.4s)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Baumit Ürün Kataloğu (ÜRÜN KATALOGLARI/BAUMİT.pdf, 95 sayfa, ≈70 ürün; fiyat YOK, ürün kodu YOK).
+> Durum: **ONAYLANDI (kullanıcı 2026-11-28): 13 aile kartının hepsi eklenir; mağazadaki 18 kart ayrı kalır, teknik değerlerle güncellenir.** F6.4s1 + s2. Kaynak: Baumit Ürün Kataloğu (ÜRÜN KATALOGLARI/BAUMİT.pdf, 95 sayfa, ≈70 ürün; fiyat YOK, ürün kodu YOK).
 > Her ürünün kendi sayfası var: tanım, kullanım alanı, avantajlar, teknik değerler (sınıf, tüketim, su oranı, ambalaj) + ürün görseli.
 > Satır = ürün adı + ambalaj + kısa tanım (sınıf, tüketim). Görseller katalogdaki gömülü ürün görselleri.
 
