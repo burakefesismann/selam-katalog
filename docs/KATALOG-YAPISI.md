@@ -4,7 +4,7 @@ Beyin takımının hazırladığı, kullanıcının onayladığı kart listesi (
 Bu dosya kategori ağacının ve kart adlarının kaynağıdır. Değişiklik yalnızca kullanıcı/beyin takımı onayıyla yapılır.
 
 Kart tipleri (K11): `grup` = ürün ailesi tek kart · `marka_tur` = marka + tür, örneklemli · `urun` = tek ürün, teknik detaylı.
-Toplam: 279 kart.
+Toplam: 285 kart.
 
 **Güncelleme 2026-11-16 (Paket 001 ile, beyin takımı kararı):** PE100 ek parçaları → Fırat; PEX kartı adı ve markaları;
 ProContact Sıva & Şap → Mantolama; resmi yazımlar DuoContact, DuoFix, StarTherm, CreativTop. Toplam kart sayısı değişmedi (213).
@@ -16,6 +16,7 @@ Alt kategori slug'ları: `su-yalitimi-kimyasal`, `su-yalitimi-membran`, `mantola
 Öne çıkanlar: ad sadeleştirmeleri (parantez içi açıklamalar), Momento Max ve Marshall Fit → İç Cephe, mantolama taşyünleri ve
 boya mantolama kartları → Yapı Kimyasalları › Mantolama (Boya altında Mantolama ve Ekonomik Seri açılmadı), Keski & Murç ve
 KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), "Kale" el aletleri → KL Pro, Onduline Şıngıl → UKS Şıngıl.
+
 
 
 
@@ -296,13 +297,13 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 ### Uygulama Malzemeleri
 - Seramik Seviye (Tesviye) Sistemi — `grup` — çeşitli
 
-## 12. Yapı Kimyasalları (37 kart)
+## 12. Yapı Kimyasalları (43 kart)
 
 ### Beton Katkısı
-- Sika Antisol E-200 (kür malzemesi) — `urun` — Sika
-- Sika Plastocrete N TR — `urun` — Sika
-- Sika Separol W3 (kalıp ayırıcı) — `urun` — Sika
-- Sika-1 TR (su geçirimsizlik katkısı) — `urun` — Sika
+- Sika Kalıp Yağları (Separol) — `seri` — Sika
+- Sika Kür Malzemeleri (Antisol) — `seri` — Sika
+- Sika Plastocrete N TR — `seri` — Sika
+- Sika Su Geçirimsizlik ve Harç Katkıları — `seri` — Sika
 
 ### Dekoratif Kaplama
 - Baumit Classico Dekoratif Kaplamalar — `urun` — Baumit
@@ -321,9 +322,9 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - İzocam Terrawool Manto Taşyünü — `urun` — İzocam
 
 ### Mastik, Silikon, Köpük & Yapıştırıcı
-- Sika AnchorFix S1 Kimyasal Dübel — `urun` — Sika
-- Sika Boom Poliüretan Köpükler — `urun` — Sika
-- Sika Mastik & Silikonlar (Sikaflex, Sikacryl, Sikasil) — `urun` — Sika
+- Sika AnchorFix Kimyasal Dübeller — `seri` — Sika
+- Sika Boom Poliüretan Köpükler — `seri` — Sika
+- Sika Mastik & Silikonlar (Sikaflex, Sikacryl, Sikasil) — `seri` — Sika
 - Sikabond 181 Hızlı MDF Yapıştırıcı — `urun` — Sika
 - Yapıştırıcılar (mermer, epoksi, süpürgelik) — `grup` — Selsil
 
@@ -333,6 +334,8 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Baumit Flex Uni — `urun` — Baumit
 - Baumit Flexo — `urun` — Baumit
 - Baumit Premium Fuga (standart & silikonlu) — `urun` — Baumit
+- SikaCeram Derz Dolguları (Flexfuga) — `seri` — Sika
+- SikaCeram Seramik Yapıştırıcıları — `seri` — Sika
 
 ### Sıva & Şap
 - Baumit All in Beton — `urun` — Baumit
@@ -343,12 +346,16 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 ### Su Yalıtımı
 - Baumit Protect 2K (tam / yarı elastik) — `urun` — Baumit
-- Sika MonoPlug 596 Seal (su tıkacı) — `urun` — Sika
-- SikaSwell A Su Tutucu Bant — `urun` — Sika
+- Sika Bitüm Esaslı Su Yalıtımı (Igolflex, Igasol) — `seri` — Sika
+- Sika Çimento Esaslı Su Yalıtımı (SikaTop Seal) — `seri` — Sika
+- Sika Hızlı Priz Alan Harçlar (MonoPlug, 596 Seal) — `seri` — Sika
+- Sika Islak Hacim Su Yalıtım Bantları (SealTape) — `seri` — Sika
+- Sika Likit Çatı & Teras Su Yalıtımı — `seri` — Sika
+- SikaSwell Şişen Su Tutucu Bantlar — `seri` — Sika
 
 ### Zemin & Astar
 - MBT Seramik Astarı 303 — `urun` — MBT
-- Sika Floor-3 Quartz Yüzey Sertleştirici — `urun` — Sika
+- Sikafloor Yüzey Sertleştiriciler — `seri` — Sika
 - Weber Yüzey Sertleştirici — `urun` — Weber
 
 ## 13. Yalıtım & Çatı (17 kart)

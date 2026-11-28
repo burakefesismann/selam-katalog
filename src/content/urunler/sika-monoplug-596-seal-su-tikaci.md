@@ -1,15 +1,15 @@
 ---
-ad: Sika MonoPlug 596 Seal (su tıkacı)
-kart_tipi: urun
+ad: Sika Hızlı Priz Alan Harçlar (MonoPlug, 596 Seal)
+kart_tipi: seri
 kategori: su-yalitimi-kimyasal
 markalar:
   - sika
-kisa_aciklama: Aktif su sızıntılarını durdurmak için çimento esaslı, çok hızlı priz alan tek bileşenli tıkaç harcı; sadece suyla karıştırılır. 5 kg.
+kisa_aciklama: "Su kaçaklarını anında durdurmak ve hızlı tamir için hızlı priz alan harçlar: Sika MonoPlug, SikaTop 596 Seal, SikaTop 591 Seal ve Sikafix RS-1."
 one_cikanlar:
+  - 4 ürün/ambalaj, Sika kodlarıyla
   - Sadece suyla karıştırılır
   - Ultra hızlı priz
   - Priz alırken hafif genleşir
-  - 5 kg
 kullanim_alanlari:
   - altyapi
   - duvar
@@ -25,8 +25,6 @@ teknik_ozellikler:
     deger: Aktif su sızıntısını durdurma (tıkaç harcı)
   - ozellik: ambalaj
     deger: 5 kg
-olculer:
-  - 5 kg
 ilgili_urunler:
   - baumit-protect-2k-tam-yari-elastik
   - sikaswell-a-su-tutucu-bant
@@ -39,6 +37,19 @@ gorseller:
   - gorsel: /src/assets/urunler/sika-monoplug-596-seal-su-tikaci-1.webp
     alt_metin: Sika MonoTop su tıkacı harcı 5 kg torba
     kaynak_url: https://irl.sika.com/en/diy-markets/building-products/technical-mortars/sika-monotop-108waterplug.html
+modeller:
+  - kod: "50371650"
+    ad: SikaTop 591 Seal
+    olcu: teneke / plastik kova
+  - kod: "50271423"
+    ad: SikaTop 596 Seal
+    olcu: 5 kg plastik bidon
+  - kod: "120109005"
+    ad: Sika MonoPlug gri
+    olcu: 5 kg plastik bidon
+  - kod: "311000025"
+    ad: Sikafix RS-1
+    olcu: 25 kg kraft torba
 ---
 ## Ne işe yarar?
 Bodrum, depo ya da perde duvarda basınçla su gelen çatlak ve delikleri kapatmak için kullanılır. Suyla karıştırılan harç çok kısa sürede priz alır; sızıntı noktasına bastırılarak tutulur ve suyu keser. Ardından yüzeye kalıcı bir su yalıtımı (ör. Baumit Protect 2K) uygulanır.
@@ -53,3 +64,6 @@ Sika bu ürünü bugün SikaTop-596 Seal (eski adı MSeal 596) adıyla tanıtıy
 
 ## Uygulama ipucu
 Sika, sızıntı noktasının "V" biçiminde değil, düz kenarlı olarak açılmasını önerir.
+
+## Katalog bilgisi
+- Ürün kodları ve ambalajlar Sika Türkiye Yapı Sistemleri Şubat 2026 listesinden alınmıştır.

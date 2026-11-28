@@ -1,15 +1,15 @@
 ---
 ad: Sika Boom Poliüretan Köpükler
-kart_tipi: urun
+kart_tipi: seri
 kategori: mastik-ve-silikon
 markalar:
   - sika
 kisa_aciklama: Pipetli ve tabancalı poliüretan dolgu-montaj köpükleri; kapı-pencere kasası, boru geçişi ve boşluk doldurmada. Tabanca temizleyicisi.
 one_cikanlar:
+  - 5 ürün/ambalaj, Sika kodlarıyla
   - "Pipetli: 141 FF ve 180 Fix & Fill"
   - "Tabancalı: 541 FF"
   - Isı ve ses yalıtımı
-  - 108 tabanca temizleyicisi
 kullanim_alanlari:
   - ic-mekan
   - dis-mekan
@@ -21,11 +21,6 @@ teknik_ozellikler:
     deger: Doldurma, sabitleme ve yalıtım köpüğü
   - ozellik: ambalaj
     deger: 750 ml, 650 ml, 850 g; temizleyici 500 ml
-olculer:
-  - "141 FF: 750 ml"
-  - "180 Fix & Fill: 650 ml"
-  - "541 FF Gun: 850 g"
-  - "108 Foam Cleaner: 500 ml"
 ilgili_urunler:
   - sika-mastik-ve-silikonlar-sikaflex-sikacryl-sikasil
   - sika-anchorfix-s1-kimyasal-dubel
@@ -43,6 +38,18 @@ gorseller:
   - gorsel: /src/assets/urunler/sika-boom-poliuretan-kopukler-1.webp
     alt_metin: Sika Boom poliüretan köpük kutusu (el tipi, Fix & Fill)
     kaynak_url: https://www.sika.com/dam/dms/corporate/q/glo-sika-boom-construction-foams.pdf
+modeller:
+  - ad: Sika Boom 141 FF (pipetli)
+    olcu: 750 ml
+  - ad: Sika Boom 180 Fix & Fill (pipetli)
+    olcu: 650 ml
+  - ad: Sika Boom 541 FF (tabancalı)
+    olcu: 850 g
+  - ad: Sika Boom 108 Foam Cleaner
+    olcu: 500 ml
+  - kod: "240700750"
+    ad: Sika Boom S
+    olcu: 750 ml metal köpük
 ---
 ## Mağazamızdakiler
 - **Sika Boom-141 FF**, 750 ml — pipetli, çok amaçlı dolgu ve montaj köpüğü
@@ -64,3 +71,6 @@ Pipetli tüpler ek alet gerektirmez; ara sıra yapılan işler için pratiktir. 
 - Köpüğün düzgün kürlenmesi için nem gerekir; Sika, yüzeyin önceden temiz suyla nemlendirilmesini önerir.
 - Köpük UV ışığına dayanıklı değildir; dışarıda kalan kısmın üzeri mastik, sıva veya boyayla kapatılmalıdır.
 - Tüpler güneşten ve +50 °C'nin üzerindeki sıcaklıklardan korunmalıdır.
+
+## Katalog bilgisi
+- Ürün kodları ve ambalajlar Sika Türkiye Yapı Sistemleri Şubat 2026 listesinden alınmıştır.

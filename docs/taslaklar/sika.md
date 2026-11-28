@@ -1,6 +1,6 @@
 # Sika — taslak (F6.4j)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Sika Yapı Sistemleri Şubat 2026 listesi (37 sayfa, 435 ürün satırı). Fiyat alınmaz.
+> Durum: **ONAYLANDI ve işlendi (F6.4j, 2026-11-28): mevcut kartlar + su yalıtımı ve seramik (6 yeni kart); tamir harcı/grout ve antifriz alınmadı.** Kaynak: Sika Yapı Sistemleri Şubat 2026 listesi (37 sayfa, 435 ürün satırı). Fiyat alınmaz.
 > Satır = ürün adı + Sika ürün kodu + ambalaj. Katalogda ürün fotoğrafı YOK (yalnız bölüm kapaklarında ortam/insan
 > fotoğrafları) → yeni kartların görseli Sika ülke sitelerinden (K15: resmi kaynak), bulunamazsa uygulama fotoğrafı.
 

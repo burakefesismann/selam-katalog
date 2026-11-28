@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4j Sika — taslak → onay → kartlar
+- Aktif görev: yok (F6.4j bitti) → sıradaki F6.3b Yeni ürün katalogları
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -126,7 +126,7 @@
     anahtarlar/kaynak kartı için Master kaynak pensesi. Uygun karşılığı YOK: bahçe hortumu, Master sprey boya, Dekor fırça/rulo,
     iskota halat/iskele kelepçesi, Master kalıp yağı, kümes teli (Fermo), menteşe/kapı hidroliği.
   - **K15 (2026-11-17): kaynaklar genişletildi** — dağıtıcı/resmi sosyal medya, ücretsiz lisanslı (Commons/Pexels/Unsplash),
-    son çare pazaryerleri. Pazaryerinden / başka satıcıdan alınan "geçici görseller": polietilen-su-depolari (idefix), drenaj-kanallari-ve-izgaralar (bosta.com), master-panc-delik-testereleri (Bosch seti — Master görseli bulununca değiştir); başka model/marka (tür aynı): sika-floor-3 (Sikafloor-2 SynTop), tinerler (DYO), sika-antisol (Antisol-3E), sika-anchorfix-s1 (AnchorFix-1), sika-monoplug (MonoTop-108), sikabond-181 (Everbuild Mitre Fast), sika-plastocrete (Tayland ambalajı). Satıcı sitelerinden: weber-dress-ince-siva (umityapimarket), weber-yuzey-sertlestirici (birlikcati, itcyapi), gural-klozetler + gural-lavabolar (sozerisi), gural-seramik-karolar (itcyapi, dushome), mesa-banyo-aksesuarlari (banyomega), mesa-dus-setleri (tesisatmarketi), marshall-akrikor (boyabayi), marshall-sentetik-tiner (fiyatdeposu), btm-bitumer (globalyapimarket), btm-ekobit (argesanas), patent-dirsek (orfa); kombi-ve-radyator-aksesuarlari (KAS seti, kart Fırat); mbt-seramik-astari (islekyapi), btm-elasto-dry-roof (suyalitimcozumleri, eski Dry Roof ambalajı), samir-dusakabinler (Stina duşakabin), cati-ve-yalitim (kozas); domark-banyo-aksesuarlari (Deniz yerine başka Dömark serisi).
+    son çare pazaryerleri. Pazaryerinden / başka satıcıdan alınan "geçici görseller": polietilen-su-depolari (idefix), drenaj-kanallari-ve-izgaralar (bosta.com), master-panc-delik-testereleri (Bosch seti — Master görseli bulununca değiştir); başka model/marka (tür aynı): tinerler (DYO), sika-antisol (Antisol-3E), sika-monoplug (MonoTop-108), sikabond-181 (Everbuild Mitre Fast), sika-plastocrete (Tayland ambalajı). Satıcı sitelerinden: weber-dress-ince-siva (umityapimarket), weber-yuzey-sertlestirici (birlikcati, itcyapi), gural-klozetler + gural-lavabolar (sozerisi), gural-seramik-karolar (itcyapi, dushome), mesa-banyo-aksesuarlari (banyomega), mesa-dus-setleri (tesisatmarketi), marshall-akrikor (boyabayi), marshall-sentetik-tiner (fiyatdeposu), btm-bitumer (globalyapimarket), btm-ekobit (argesanas), patent-dirsek (orfa); kombi-ve-radyator-aksesuarlari (KAS seti, kart Fırat); mbt-seramik-astari (islekyapi), btm-elasto-dry-roof (suyalitimcozumleri, eski Dry Roof ambalajı), cati-ve-yalitim (kozas); domark-banyo-aksesuarlari (Deniz yerine başka Dömark serisi).
   - **Kullanıcı (2026-11-17, oturum 14): "resmi sitelerde takılı kalma"** — marka/renk birebir tutmasa da ürün türü doğruysa kullan (KARARLAR K15 eki).
   - Yapılan (oturum 9): Poelsan kaplin (poelsan.com), Sumak dalgıç (2, sumakpompa.com), Selsil yapıştırıcılar (2, selsil.com),
     KL Eco KE75115 + Hitachi G12SR4 (kalemakina.com), Samir Zümrüt 45 dolap ve oval duş teknesi (samirbanyo.com.tr).
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4j — Sika**. Ardından F6.4k Filli Boya + Dalmaçyalı…
+- **F6.3b — Yeni ürün katalogları** (kataloglar/ÜRÜN KATALOGLARI, 27 PDF: çıkar, markalara bağla, eski sürümleri ayır). Ardından F6.4k Filli Boya + Dalmaçyalı…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -430,6 +430,15 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Sika notları (F6.4j)
+- Kaynak fiyat listesi (Şubat 2026): sika-tablo.py (scratchpad) sütun konumuyla okur; "Birim" (€/kg) ve sağı okunmaz. Kod 8–9 hane.
+- 10 mevcut kart kod tablosuyla seri kartına döndü (adresler aynı; eski tek ürünlük `olculer` silindi, "Üreticinin belirttikleri" başlığına ürün adı eklendi).
+  sika-floor-3 (SynTop görseli) ve sika-anchorfix-s1 (AnchorFix-1 görseli) artık kartın kapsamında → geçici listeden çıktı. SikaBond 181 listede yok, değişmedi.
+- 6 yeni kart: çimento esaslı (SikaTop Seal), likit çatı & teras, bitüm esaslı, ıslak hacim bantları, SikaCeram yapıştırıcı, SikaCeram derz.
+  Görseller tur.sika.com ürün sayfalarındaki resmi TR ambalaj fotoğrafları (tur.sika.com/tr/products.sitemap.xml + yapi.sitemap.xml ürün listesi).
+  **sika-islak-hacim-su-yalitim-bantlari görselsiz** (SealTape/Sealing Membrane için resmi görsel yok) → F6.4q/F6.5.
+- Alınmadı: IBC/varil katkılar, püskürtme beton, enjeksiyon, sıcak PUA, epoksi/PU zemin, proof örtüler, PVC bantlar, koruyucu kaplama, tamir harcı/grout, SikaWall.
+
 ## Logo notları (F3.10)
 - Logolar `src/assets/markalar/<slug>.svg|webp`, marka yaml'ında `logo` + `logo_kaynak_url`. SVG olduğu gibi kopyalanır →
   indirmeden önce `<script|onload|javascript:|foreignObject` kontrolü yap. Kontrol aracı (kontakt.cjs) SVG'yi atlıyor → sharp ile
@@ -534,6 +543,7 @@
 | 2026-11-20 | F6.4g | Sumak 6 kart: drenaj, foseptik, temiz su & derin kuyu dalgıç (dalgic-pompalar dönüştü), santrifüj, hidrofor (ortak karttan ayrıldı), genleşme tankı; 628 model, 16 katalog görseli | F6.4g |
 | 2026-11-20 | F6.4h | Orka: 5 banyo dolabı koleksiyon kartı (Amorf, Rate, Only, Karma, Thermold; 224 takım), Boy & Çamaşır Makinesi Dolapları (17), Aynalar (62, kodlu); 12 görsel | F6.4h |
 | 2026-11-28 | F6.4i | Samir 6 kart: Gold (38) ve Elit (34) banyo dolapları, Klasik seri + boy dolapları + 31 LED ayna, Duşakabinler (73 model, 19 seri), Duş Tekneleri (15), Küvetler (6); ortak duş teknesi kartı Stina'ya kaldı; 13 katalog görseli | F6.4i |
+| 2026-11-28 | F6.4j | Sika: 10 kart kod tablosuyla (Separol, Antisol, AnchorFix, hızlı priz, SikaSwell, Sikafloor, mastik…) + 6 yeni kart (çimento esaslı, likit çatı, bitüm, ıslak hacim bant, SikaCeram yapıştırıcı ve derz); 195 satır; tur.sika.com görselleri. Kullanıcı ÜRÜN KATALOGLARI klasörü ekledi → F6.3b | F6.4j |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |
