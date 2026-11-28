@@ -222,7 +222,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     - [x] F6.4k1 Boyalar: iç cephe, tavan, iç cephe astar & macun, Nucleus, Aqusto & Betakril, Filox, Woodmaxx, sentetik & metal, yol çizgi
     - [x] F6.4k2 Yapı kimyasalları (fayans yapıştırıcı & derz, su yalıtımı, hazır harç & katkı) + 3 Dalmaçyalı mantolama kartı
   - [ ] F6.4s Baumit — taslak onaylı (docs/taslaklar/baumit.md; kullanıcı 2026-11-28: aile kartları, 13 ailenin hepsi)
-    - [ ] F6.4s1 13 aile kartı (katalogdaki ≈70 ürün tabloda: ambalaj + tanım/sınıf/tüketim; katalog görselleri)
+    - [x] F6.4s1 13 aile kartı (katalogdaki ≈70 ürün tabloda: ambalaj + tanım/sınıf/tüketim; katalog görselleri)
     - [ ] F6.4s2 Mağazadaki 18 Baumit kartı katalogdaki teknik değerlerle güncellenir, aile kartlarına bağlanır
   - [ ] F6.4l Fawori
   - [ ] F6.4m İzocam (+ ürün kataloğu, 60 s)

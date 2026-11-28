@@ -4,7 +4,7 @@ Beyin takımının hazırladığı, kullanıcının onayladığı kart listesi (
 Bu dosya kategori ağacının ve kart adlarının kaynağıdır. Değişiklik yalnızca kullanıcı/beyin takımı onayıyla yapılır.
 
 Kart tipleri (K11): `grup` = ürün ailesi tek kart · `marka_tur` = marka + tür, örneklemli · `urun` = tek ürün, teknik detaylı.
-Toplam: 293 kart.
+Toplam: 306 kart.
 
 **Güncelleme 2026-11-16 (Paket 001 ile, beyin takımı kararı):** PE100 ek parçaları → Fırat; PEX kartı adı ve markaları;
 ProContact Sıva & Şap → Mantolama; resmi yazımlar DuoContact, DuoFix, StarTherm, CreativTop. Toplam kart sayısı değişmedi (213).
@@ -16,6 +16,7 @@ Alt kategori slug'ları: `su-yalitimi-kimyasal`, `su-yalitimi-membran`, `mantola
 Öne çıkanlar: ad sadeleştirmeleri (parantez içi açıklamalar), Momento Max ve Marshall Fit → İç Cephe, mantolama taşyünleri ve
 boya mantolama kartları → Yapı Kimyasalları › Mantolama (Boya altında Mantolama ve Ekonomik Seri açılmadı), Keski & Murç ve
 KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), "Kale" el aletleri → KL Pro, Onduline Şıngıl → UKS Şıngıl.
+
 
 
 
@@ -299,7 +300,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 ### Uygulama Malzemeleri
 - Seramik Seviye (Tesviye) Sistemi — `grup` — çeşitli
 
-## 12. Yapı Kimyasalları (48 kart)
+## 12. Yapı Kimyasalları (60 kart)
 
 ### Beton Katkısı
 - Sika Kalıp Yağları (Separol) — `seri` — Sika
@@ -308,14 +309,19 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Sika Su Geçirimsizlik ve Harç Katkıları — `seri` — Sika
 
 ### Dekoratif Kaplama
+- Baumit Cephe Astarları — `seri` — Baumit
 - Baumit Classico Dekoratif Kaplamalar — `urun` — Baumit
 - Baumit CreativTop — `urun` — Baumit
+- Baumit Dekoratif Son Kat Kaplamalar — `seri` — Baumit
 - Baumit Uni Primer Dış Cephe Astarı — `urun` — Baumit
 
 ### Mantolama
 - Baumit DuoContact Yapıştırma & Sıva Harcı — `urun` — Baumit
 - Baumit DuoFix Yalıtım Yapıştırma Harcı — `urun` — Baumit
+- Baumit Isı Yalıtım Levhaları — `seri` — Baumit
 - Baumit Mantolama Aksesuarları (file, dübel, köşe profili) — `urun` — Baumit
+- Baumit Mantolama File, Dübel & Profilleri — `seri` — Baumit
+- Baumit Mantolama Yapıştırma & Sıva Harçları — `seri` — Baumit
 - Baumit ProContact Sıva Harcı — `urun` — Baumit
 - Baumit StarTherm Karbonlu EPS — `urun` — Baumit
 - Dalmaçyalı Dübel, File & Profiller — `seri` — Filli Boya
@@ -337,6 +343,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Baumit Bianco (beyaz) — `urun` — Baumit
 - Baumit Flex Uni — `urun` — Baumit
 - Baumit Flexo — `urun` — Baumit
+- Baumit Karo Yapıştırıcıları & Derz — `seri` — Baumit
 - Baumit Premium Fuga (standart & silikonlu) — `urun` — Baumit
 - Filli Fayans Yapıştırıcı & Derz Dolguları — `seri` — Filli Boya
 - SikaCeram Derz Dolguları (Flexfuga) — `seri` — Sika
@@ -346,12 +353,17 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Baumit All in Beton — `urun` — Baumit
 - Baumit Brüt Beton Astarı — `urun` — Baumit
 - Baumit Ionit Finish Saten Alçı — `urun` — Baumit
+- Baumit Klima İç Mekân Serisi — `seri` — Baumit
 - Baumit Nivello Uno Yayılan Şap — `urun` — Baumit
+- Baumit Örgü, Tamir Harçları & Kuru Beton — `seri` — Baumit
+- Baumit Sıvalar & Alçılar — `seri` — Baumit
+- Baumit Şap & Zemin — `seri` — Baumit
 - Filli Hazır Harç & Katkılar (Stako, Grout, Lateks) — `seri` — Filli Boya
 - Weber Dress İnce Sıva — `urun` — Weber
 
 ### Su Yalıtımı
 - Baumit Protect 2K (tam / yarı elastik) — `urun` — Baumit
+- Baumit Su Yalıtım Ürünleri — `seri` — Baumit
 - Filli Su Yalıtım Ürünleri (Sutut, Bitümfleks, Polycrete) — `seri` — Filli Boya
 - Sika Bitüm Esaslı Su Yalıtımı (Igolflex, Igasol) — `seri` — Sika
 - Sika Çimento Esaslı Su Yalıtımı (SikaTop Seal) — `seri` — Sika
@@ -361,6 +373,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - SikaSwell Şişen Su Tutucu Bantlar — `seri` — Sika
 
 ### Zemin & Astar
+- Baumit Sıva & Zemin Astarları — `seri` — Baumit
 - MBT Seramik Astarı 303 — `urun` — MBT
 - Sikafloor Yüzey Sertleştiriciler — `seri` — Sika
 - Weber Yüzey Sertleştirici — `urun` — Weber
@@ -390,7 +403,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Onduline Bitümlü Membranlar — `urun` — Onduline
 - Onduline Ondulikit Likit İzolasyon — `urun` — Onduline
 
-## 14. Boya (27 kart)
+## 14. Boya (28 kart)
 
 ### Ahşap & Metal
 - Fawori Panel Kapı Boyası — `urun` — Fawori
@@ -409,6 +422,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Marshall Sentetik Tiner — `urun` — Marshall
 
 ### Dış Cephe
+- Baumit Cephe & Efekt Boyaları — `seri` — Baumit
 - Filli Aqusto & Betakril Dış Cephe — `seri` — Filli Boya
 - Filli Nucleus Dış Cephe Serisi — `seri` — Filli Boya
 - Marshall Akrikor Silikonlu + Akrilik Dış Cephe — `urun` — Marshall
