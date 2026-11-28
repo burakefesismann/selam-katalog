@@ -1,6 +1,6 @@
 # Onduline — taslak (F6.4u)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: 3 taranmış broşür (ÜRÜN KATALOGLARI/ONDULİNE 1–3; fiyat yok, OCR ile okunur). Ürün kodu yok →
+> Durum: **İŞLENDİ (F6.4u, 2026-11-28). Kullanıcı: Ondulikit, Bituline, Onduline HR var; Ondufix yok.** Kaynak: 3 taranmış broşür (ÜRÜN KATALOGLARI/ONDULİNE 1–3; fiyat yok, OCR ile okunur). Ürün kodu yok →
 > satır = ürün + tanım + ambalaj/ölçü (broşürde yazan).
 
 ## Bugün (6 kart)

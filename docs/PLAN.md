@@ -230,7 +230,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4o Dekor + İstanbul Fırça (+ İstanbul Fırça kataloğu 2019)
   - [x] F6.4p Tesay Bu + Işık (profiller)
   - [x] F6.4t Marshall (2018 listesi, güncel siteyle karşılaştırıldı)
-  - [ ] F6.4u Onduline (3 broşür, taranmış)
+  - [x] F6.4u Onduline (3 broşür, taranmış; Ondulikit, Bituline, HR levha + aksesuarlar)
   - [ ] F6.4v Yurtbay (katalog 2018, 122 s)
   - [ ] F6.4w Akyüz (aky; 370 s ürün kataloğu)
   - [ ] F6.4x Candan (YENİ marka; kullanıcı 2026-11-28: boru makası, kaynak makinesi paftaları, CM serisi PPRC boru kaynak makineleri)

@@ -4,7 +4,7 @@ Beyin takımının hazırladığı, kullanıcının onayladığı kart listesi (
 Bu dosya kategori ağacının ve kart adlarının kaynağıdır. Değişiklik yalnızca kullanıcı/beyin takımı onayıyla yapılır.
 
 Kart tipleri (K11): `grup` = ürün ailesi tek kart · `marka_tur` = marka + tür, örneklemli · `urun` = tek ürün, teknik detaylı.
-Toplam: 321 kart.
+Toplam: 322 kart.
 
 **Güncelleme 2026-11-16 (Paket 001 ile, beyin takımı kararı):** PE100 ek parçaları → Fırat; PEX kartı adı ve markaları;
 ProContact Sıva & Şap → Mantolama; resmi yazımlar DuoContact, DuoFix, StarTherm, CreativTop. Toplam kart sayısı değişmedi (213).
@@ -16,6 +16,7 @@ Alt kategori slug'ları: `su-yalitimi-kimyasal`, `su-yalitimi-membran`, `mantola
 Öne çıkanlar: ad sadeleştirmeleri (parantez içi açıklamalar), Momento Max ve Marshall Fit → İç Cephe, mantolama taşyünleri ve
 boya mantolama kartları → Yapı Kimyasalları › Mantolama (Boya altında Mantolama ve Ekonomik Seri açılmadı), Keski & Murç ve
 KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), "Kale" el aletleri → KL Pro, Onduline Şıngıl → UKS Şıngıl.
+
 
 
 
@@ -386,11 +387,12 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Sikafloor Yüzey Sertleştiriciler — `seri` — Sika
 - Weber Yüzey Sertleştirici — `urun` — Weber
 
-## 13. Yalıtım & Çatı (17 kart)
+## 13. Yalıtım & Çatı (18 kart)
 
 ### Çatı Kaplama & Aksesuar
 - Çatı & Yalıtım Yardımcı Malzemeleri — `grup` — çeşitli
-- Onduline Mahya & Montaj Aksesuarları — `urun` — Onduline
+- Onduline HR Çatı Levhası — `urun` — Onduline
+- Onduline Mahya & Montaj Aksesuarları — `seri` — Onduline
 - Onduline Ondubant & İsobant Yalıtım Bantları — `urun` — Onduline
 - Trapez Aksesuarları (mahya, karlık, vida, semer) — `grup` — çeşitli
 - Trapez Saç — `grup` — çeşitli
@@ -408,8 +410,8 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - BTM Elasto Dry Roof — `urun` — BTM
 - Çukurova Bitümlü Membranlar & Fondaline — `urun` — Çukurova · Onduline
 - Onduline Bitüline Astar — `urun` — Onduline
-- Onduline Bitümlü Membranlar — `urun` — Onduline
-- Onduline Ondulikit Likit İzolasyon — `urun` — Onduline
+- Onduline Bitümlü Membranlar — `seri` — Onduline
+- Onduline Ondulikit Sürme Su Yalıtımı — `seri` — Onduline
 
 ## 14. Boya (30 kart)
 
