@@ -38,6 +38,10 @@ gorseller:
   - gorsel: /src/assets/urunler/fawori-sentetik-antipas-1.webp
     alt_metin: Fawori Sentetik Antipas kutusu
     kaynak_url: https://www.fawori.com/urunler/sentetik-urun-grubu/fawori-sentetik-antipas
+modeller:
+  - ad: Fawori Sentetik Antipas
+    olcu: 15 kg, 2,5 kg, 0,75 kg
+    aciklama: "Pas önleyici antikorozif yüzey astarıdır. Gri ve kirli beyaz renklerinde üretilmektedir. İnceltme: en fazla %10 tiner."
 ---
 ## Ne işe yarar?
 Antipas, metal yüzeye son kat boyadan önce sürülen pas önleyici astardır. Demir kapı, korkuluk, parmaklık ve çelik konstrüksiyon gibi yüzeylerde paslanmayı geciktirir ve son kat boyanın tutunmasını sağlar.
@@ -49,3 +53,6 @@ Antipas, metal yüzeye son kat boyadan önce sürülen pas önleyici astardır. 
 
 ## Uygulama
 Metal yüzeydeki pas ve eski boya tel fırça veya zımparayla temizlenir, yağ ve kir sentetik tinerle silinir; ardından antipas sürülür. Antipas kuruduktan sonra sentetik son kat boya uygulanır.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar, boyanabilir alanlar ve açıklamalar Fawori Ocak 2026 listesinden alınmıştır; ürün kodu yoktur.

@@ -1,36 +1,19 @@
 ---
 ad: Fawori Optimix Mantolama Sistemi
-kart_tipi: urun
+kart_tipi: seri
 kategori: mantolama-sistem
 markalar:
   - fawori
-kisa_aciklama: "Fawori Optimix ısı yalıtım sistemi: karbonlu EPS levha, yapıştırma ve sıva harcı, donatı filesi, dübel, kaplama astarı ve dekoratif kaplama."
+kisa_aciklama: "Fawori Optimix ısı yalıtım sistemi: karbonlu ve 035 beyaz EPS, TR7.5 taşyünü levha, yapıştırma ve sıva harcı, dekoratif mineral kaplamalar ve astarı, dübeller, donatı filesi ve PVC profiller."
 one_cikanlar:
-  - "Karbonlu EPS: λ 0,034 W/mK"
-  - "Yapıştırma ve sıva harcı: A1"
-  - "Dekoratif mineral kaplama: ince ve çizgi"
-  - Sistem bileşenleri tek markadan
+  - 17 ürün, ambalajlarıyla
+  - EPS ve taşyünü levhalar
+  - Harç, kaplama ve astar
+  - Dübel, file ve profiller
 kullanim_alanlari:
   - cephe
   - dis-mekan
   - duvar
-teknik_ozellikler:
-  - ozellik: isil-iletkenlik
-    deger: 0,034 (Karbonlu EPS)
-  - ozellik: standart
-    deger: TS EN 13163 (EPS levha)
-  - ozellik: yangin-sinifi
-    deger: A1 (yapıştırma ve sıva harcı)
-  - ozellik: levha-kalinligi
-    deger: 4 / 5
-olculer:
-  - Karbonlu EPS 4 cm, 5 cm (50 × 100 cm)
-  - Yapıştırma harcı 25 kg
-  - Isı yalıtım sıva harcı 25 kg
-  - Dekoratif kaplama ince / çizgi 25 kg
-  - Kaplama astarı 25 kg
-  - Donatı filesi F160, 50 m²
-  - Plastik çivili dübel 9,5 / 11,5 cm
 ilgili_urunler:
   - izocam-manto-tasyunu-levha
   - baumit-startherm-karbonlu-eps
@@ -49,6 +32,50 @@ gorseller:
   - gorsel: /src/assets/urunler/fawori-optimix-mantolama-sistemi-1.webp
     alt_metin: Fawori Optimix karbonlu EPS ısı yalıtım levhası ve paketi
     kaynak_url: https://www.fawori.com/urunler/isi-yalitim-levhalari/fawori-optimix-eps-isi-yalitim-levhasi-karbonlu
+modeller:
+  - ad: Fawori Optimix Isı Yalıtım Levhası – Karbonlu EPS
+    olcu: 2–11 cm kalınlık
+    aciklama: TS EN 13163’e uygun karbonlu polistiren levha. Isıl iletkenlik λD = 0,034 W/mK. Paket içi adet kalınlığa göre değişir.
+  - ad: Fawori Optimix Isı Yalıtım Levhası – 035 Beyaz EPS
+    olcu: 2–11 cm kalınlık
+    aciklama: TS EN 13163’e uygun polistiren levha. Isıl iletkenlik λD = 0,035 W/mK.
+  - ad: Fawori Optimix TR7.5 Taşyünü Isı Yalıtım Levhası
+    olcu: 60×100 cm; 4–11 cm kalınlık
+    aciklama: Bazalt taşından üretilen ısı, ses ve yangın yalıtım levhası; TS EN 13500’e uygun. λD = 0,035 W/mK; yüzeye dik çekme dayanımı ≥ 7,5 kPa.
+  - ad: Fawori Optimix Isı Yalıtım Yapıştırma Harcı
+    olcu: 25 kg
+    aciklama: EPS ve taşyünü levhaların beton, sıva, tuğla, gazbeton panel vb. yüzeylere yapıştırılmasında kullanılan çimento esaslı yapıştırıcı (TS 13566).
+  - ad: Fawori Optimix Isı Yalıtım Sıva Harcı
+    olcu: 25 kg
+    aciklama: Polistiren ve taşyünü levhalar üzerine perdah sıvası yapılmasında kullanılan harç (TS 13687).
+  - ad: Fawori Optimix Dekoratif Mineral Kaplama – İnce Tane
+    olcu: 25 kg
+    aciklama: Çimento esaslı, hafif, elyaf takviyeli, yüzeyde doğal doku oluşturan son kat iç ve dış yüzey kaplaması (TS 7847).
+  - ad: Fawori Optimix Dekoratif Mineral Kaplama – Tane
+    olcu: 25 kg
+    aciklama: Çimento esaslı, hafif, elyaf takviyeli son kat iç ve dış yüzey kaplaması (TS 7847).
+  - ad: Fawori Optimix Dekoratif Mineral Kaplama – Çizgi
+    olcu: 25 kg
+    aciklama: Çimento esaslı, hafif, elyaf takviyeli son kat iç ve dış yüzey kaplaması (TS 7847).
+  - ad: Fawori Optimix Dekoratif Mineral Kaplama Astarı
+    olcu: 25 kg
+    aciklama: Yüksek aderans gücüne sahip, akrilik kopolimer emülsiyon esaslı dekoratif kaplama astarı.
+  - ad: Fawori Optimix Dübel – Plastik Çivili
+    olcu: 9,5 / 11,5 / 13,5 / 15,5 cm; 600 adetlik kutu
+  - ad: Fawori Optimix Beton Dübeli – Çelik Çivili
+    olcu: 9,5 / 11,5 / 13,5 / 15,5 cm; 200 adetlik kutu
+  - ad: Fawori Optimix Taşyünü Dübeli – Çelik Çivili
+    olcu: 11,5 / 13,5 / 15,5 cm; 200 adetlik kutu
+  - ad: Fawori Optimix Taşyünü Dübel Pulu
+    olcu: 200 adetlik kutu
+  - ad: Fawori Optimix Donatı Filesi F160
+    olcu: 50 m² rulo (50×1 m)
+  - ad: Fawori Optimix PVC Fileli Köşe Profili
+    olcu: 2,5 m; 50 adetlik paket (125 m)
+  - ad: Fawori Optimix PVC Fileli Fuga Profili
+    olcu: 3×1,6 ve 5×1,6 cm; 3 m; 10 adetlik paket (30 m)
+  - ad: Fawori Optimix PVC Denizlik Uzatma Profili
+    olcu: "5 cm: 25 adet (75 m), 8 cm: 20 adet (60 m); 3 m boy"
 ---
 ## Mağazamızdakiler
 - **Optimix karbonlu EPS levha:** 4 cm ve 5 cm
@@ -70,3 +97,6 @@ gorseller:
 - **Yapıştırma harcı:** çimento esaslı; beton, sıva, tuğla ve gazbeton üzerine EPS ve taşyünü levha yapıştırır; A1 yanmaz; EPS için 4,0–4,5 kg/m², taşyünü için 5,5–6,5 kg/m².
 - **Sıva harcı:** çimento esaslı; fileyle birlikte darbe dayanımı sağlar, ısıl gerilimleri karşılayarak çatlama riskini azaltır; suyu iter, buharı geçirir; A1.
 - **Dekoratif kaplama:** çimento esaslı, hafif, doğal görünümlü son kat; buhar geçirgen, su itici; çizgi dokuda 2,0–2,5 kg/m².
+
+## Katalog bilgisi
+- Ürünler, ambalajlar, boyanabilir alanlar ve açıklamalar Fawori Ocak 2026 listesinden alınmıştır; ürün kodu yoktur.

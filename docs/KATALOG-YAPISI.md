@@ -4,7 +4,7 @@ Beyin takımının hazırladığı, kullanıcının onayladığı kart listesi (
 Bu dosya kategori ağacının ve kart adlarının kaynağıdır. Değişiklik yalnızca kullanıcı/beyin takımı onayıyla yapılır.
 
 Kart tipleri (K11): `grup` = ürün ailesi tek kart · `marka_tur` = marka + tür, örneklemli · `urun` = tek ürün, teknik detaylı.
-Toplam: 306 kart.
+Toplam: 308 kart.
 
 **Güncelleme 2026-11-16 (Paket 001 ile, beyin takımı kararı):** PE100 ek parçaları → Fırat; PEX kartı adı ve markaları;
 ProContact Sıva & Şap → Mantolama; resmi yazımlar DuoContact, DuoFix, StarTherm, CreativTop. Toplam kart sayısı değişmedi (213).
@@ -16,6 +16,7 @@ Alt kategori slug'ları: `su-yalitimi-kimyasal`, `su-yalitimi-membran`, `mantola
 Öne çıkanlar: ad sadeleştirmeleri (parantez içi açıklamalar), Momento Max ve Marshall Fit → İç Cephe, mantolama taşyünleri ve
 boya mantolama kartları → Yapı Kimyasalları › Mantolama (Boya altında Mantolama ve Ekonomik Seri açılmadı), Keski & Murç ve
 KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), "Kale" el aletleri → KL Pro, Onduline Şıngıl → UKS Şıngıl.
+
 
 
 
@@ -327,7 +328,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Dalmaçyalı Dübel, File & Profiller — `seri` — Filli Boya
 - Dalmaçyalı Isı Yalıtım Levhaları (EPS & Taşyünü) — `seri` — Filli Boya
 - Dalmaçyalı Yapıştırıcı, Sıva & Kaplamalar — `seri` — Filli Boya
-- Fawori Optimix Mantolama Sistemi — `urun` — Fawori
+- Fawori Optimix Mantolama Sistemi — `seri` — Fawori
 - İzocam Manto Taşyünü Levha — `urun` — İzocam
 - İzocam Terrawool Manto Taşyünü — `urun` — İzocam
 
@@ -403,17 +404,18 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Onduline Bitümlü Membranlar — `urun` — Onduline
 - Onduline Ondulikit Likit İzolasyon — `urun` — Onduline
 
-## 14. Boya (28 kart)
+## 14. Boya (30 kart)
 
 ### Ahşap & Metal
 - Fawori Panel Kapı Boyası — `urun` — Fawori
 - Fawori Sentetik Antipas — `urun` — Fawori
+- Fawori Sentetik, Vernik & Yol Çizgi — `seri` — Fawori
 - Filli Sentetik & Metal Boyaları — `seri` — Filli Boya
 - Filli Woodmaxx Ahşap Boya & Vernikleri — `seri` — Filli Boya
 - Marshall Enamel Yağlı Boya & Antipas — `urun` — Marshall
 
 ### Astar & Yardımcı
-- Fawori Astarlar (dönüşüm, konsantre, sentetik) — `urun` — Fawori
+- Fawori Astar & Macunlar — `seri` — Fawori
 - Filli Bepermo — `urun` — Filli Boya
 - Filli İç Cephe Astar & Macunları — `seri` — Filli Boya
 - Filli Kapatan — `urun` — Filli Boya
@@ -423,12 +425,13 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 ### Dış Cephe
 - Baumit Cephe & Efekt Boyaları — `seri` — Baumit
+- Fawori Dış Cephe Boyaları & Astarları — `seri` — Fawori
 - Filli Aqusto & Betakril Dış Cephe — `seri` — Filli Boya
 - Filli Nucleus Dış Cephe Serisi — `seri` — Filli Boya
 - Marshall Akrikor Silikonlu + Akrilik Dış Cephe — `urun` — Marshall
 
 ### İç Cephe
-- Fawori Silikonlu Mat — `urun` — Fawori
+- Fawori İç Cephe Boyaları — `seri` — Fawori
 - Filli İç Cephe Boyaları — `seri` — Filli Boya
 - Marshall Fit Serisi — `urun` — Marshall
 - Marshall Silikonlu Mat / Özel Mat / Maximum — `urun` — Marshall
@@ -438,7 +441,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Filli Yol Çizgi Boyaları — `seri` — Filli Boya
 
 ### Tavan
-- Fawori Extra Tavan Boyası — `urun` — Fawori
+- Fawori Tavan Boyaları — `seri` — Fawori
 - Filli Tavan Boyaları — `seri` — Filli Boya
 - Marshall Tavan Boyası — `urun` — Marshall
 

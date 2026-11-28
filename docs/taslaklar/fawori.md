@@ -1,6 +1,6 @@
 # Fawori — taslak (F6.4l)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Fawori Ocak 2026 listesi (28 sayfa). Fiyat (MIX sütunları) alınmaz. Ürün kodu yok →
+> Durum: **ONAYLANDI ve işlendi (F6.4l, 2026-11-28): 6 kart, Tempo dahil; sprey boya ve fırça/rulo mağazada YOK.** Kaynak: Fawori Ocak 2026 listesi (28 sayfa). Fiyat (MIX sütunları) alınmaz. Ürün kodu yok →
 > satır = ürün + ambalajlar (boyanabilir alanla, ör. "15 L (97–190 m²)") + kısa açıklama + inceltme. Tempo (Fawori'nin
 > ekonomik hattı) aynı kartlarda. s.26 "Satıştan kaldırılan ürünler" ALINMAZ.
 

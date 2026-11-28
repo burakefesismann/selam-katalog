@@ -34,6 +34,10 @@ gorseller:
   - gorsel: /src/assets/urunler/fawori-panel-kapi-boyasi-1.webp
     alt_metin: Fawori Panel Kapı Boyası kutusu
     kaynak_url: https://www.fawori.com/urunler/ic-cephe-urun-grubu/fawori-panel-kapi-boyasi
+modeller:
+  - ad: Fawori Panel Kapı Boyası
+    olcu: 2,5 L (16–29 m²), 0,75 L (5–9 m²)
+    aciklama: "Panel kapılar için özel olarak geliştirilmiş yarı mat görünümlü, su bazlı son kat boyadır. İnceltme: kullanıma hazır."
 ---
 ## Üreticinin belirttikleri
 - Akrilik reçine esaslı, su bazlı, örtücü ve koruyucu son kat boyadır.
@@ -44,3 +48,6 @@ gorseller:
 
 ## İpucu
 Eski boyalı kapıyı boyamadan önce yüzey hafifçe zımparalanıp tozu alınmalıdır; böylece yeni boyanın tutunması güçlenir.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar, boyanabilir alanlar ve açıklamalar Fawori Ocak 2026 listesinden alınmıştır; ürün kodu yoktur.

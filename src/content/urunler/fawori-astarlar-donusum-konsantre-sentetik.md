@@ -1,26 +1,19 @@
 ---
-ad: Fawori Astarlar (dönüşüm, konsantre, sentetik)
-kart_tipi: urun
+ad: Fawori Astar & Macunlar
+kart_tipi: seri
 kategori: astar-ve-yardimci
 markalar:
   - fawori
-kisa_aciklama: Fawori Dönüşüm Astarı (20 kg), suyla seyreltilen Konsantre Astar (15 lt) ve alkid esaslı Sentetik Astar (0,75 / 2,5 lt).
+kisa_aciklama: "Fawori iç cephe astarları ve macunu: Dönüşüm, Pro, Konsantre, Şeffaf ve Seramik Üstü astar, Tempo Universal Astar, Tempo Binder ve Fawori Macun."
 one_cikanlar:
-  - "Dönüşüm: sentetikten su bazlıya geçiş"
-  - "Konsantre: 1/7 – 1/10 seyreltilir"
-  - "Sentetik: ahşap ve metalde"
-  - Boya sarfiyatını azaltır
+  - 8 ürün, ambalajlarıyla
+  - Dönüşüm ve konsantre astar
+  - Seramik üstü astar
+  - Hazır macun
 kullanim_alanlari:
   - ic-mekan
   - dis-mekan
   - duvar
-teknik_ozellikler:
-  - ozellik: islev
-    deger: Boya öncesi astar
-olculer:
-  - Dönüşüm Astarı 20 kg
-  - Konsantre Astar 15 lt
-  - Sentetik Astar 0,75 lt, 2,5 lt
 ilgili_urunler:
   - fawori-silikonlu-mat
   - fawori-sentetik-antipas
@@ -35,6 +28,31 @@ gorseller:
   - gorsel: /src/assets/urunler/fawori-astarlar-donusum-konsantre-sentetik-1.webp
     alt_metin: Fawori Dönüşüm Astarı kovası
     kaynak_url: https://www.fawori.com/urunler/ic-cephe-urun-grubu/fawori-donusum-astari
+modeller:
+  - ad: Fawori Dönüşüm Astarı
+    olcu: 20 kg, 10 kg, 3,5 kg
+    aciklama: "Solvent bazlı boyadan, su bazlı boyaya geçişlerde, yüksek aderans isteyen yüzeylerde kullanılabilen kumlu yapıda pigmentli astardır. İnceltme: en fazla %15 su."
+  - ad: Fawori Pro Astar
+    olcu: 20 kg, 10 kg, 3,5 kg
+    aciklama: "Su bazlı boya uygulamalarında ince bir doku sağlayan, boyanın örtücülüğünü ve aderansını arttıran pigmentli astardır. İnceltme: en fazla %15 su."
+  - ad: Fawori Konsantre Astar
+    olcu: 15 L, 7,5 L, 2,5 L, 0,75 L
+    aciklama: Alçı vb. tozumalı yüzeylerde aderansı arttıran, çok amaçlı kullanıma uygun konsantre astardır.
+  - ad: Fawori Şeffaf Astar
+    olcu: 20 L, 5 L
+    aciklama: "Alçı vb. tozumalı yüzeylerde aderansı arttıran, iç cephe şeffaf astardır. İnceltme: kullanıma hazır."
+  - ad: Tempo Universal Astar
+    olcu: 20 kg, 10 kg, 3,5 kg
+    aciklama: Akrilik kopolimer esaslı, eski boyalı yüzeylere de uygulanabilen iç ve dış cephe astardır.
+  - ad: Tempo Binder (Konsantre Astar)
+    olcu: 15 L, 2,5 L
+    aciklama: Alçılı yüzeylerde penetrasyon ve aderans arttırıcı özelliğe sahip iç cephe konsantre astardır.
+  - ad: Fawori Seramik Üstü Astar
+    olcu: 3,5 kg
+    aciklama: Polimer modifiye reçine esaslı seramik üzeri seramik uygulamalarında kullanılabilecek astar malzemesidir.
+  - ad: Fawori Macun
+    olcu: 1,1 kg
+    aciklama: "Akrilik kopolimer esaslı, yüksek doldurma gücüne sahip, iç ve dış cephede kullanılabilen beyaz renkli ahşap macunudur. İnceltme: kullanıma hazır."
 ---
 ## Mağazamızdakiler
 - **Fawori Dönüşüm Astarı**, 20 kg
@@ -48,3 +66,6 @@ gorseller:
 
 ## Not
 Konsantre astar uygulanırken yüzey sıcaklığı +5 °C ile +30 °C arasında olmalı ve yüzey dondan korunmalıdır.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar, boyanabilir alanlar ve açıklamalar Fawori Ocak 2026 listesinden alınmıştır; ürün kodu yoktur.
