@@ -1,6 +1,6 @@
 # Filli Boya + Dalmaçyalı — taslak (F6.4k)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Filli Boya Ocak 2026 listesi (68 sayfa, ≈250 ürün). Fiyat ve renk grubu fiyatları alınmaz.
+> Durum: **ONAYLANDI (kullanıcı 2026-11-28): 15 kart; Expert serisi, Fil-Fix ve Filli rulo/fırça mağazada YOK → alınmaz.** F6.4k1 + F6.4k2. Kaynak: Filli Boya Ocak 2026 listesi (68 sayfa, ≈250 ürün). Fiyat ve renk grubu fiyatları alınmaz.
 > Ürün kodu YOK → satır = ürün adı + ambalajlar (15 L / 7,5 L / 2,5 L…) + üreticinin kısa açıklaması (alt başlık, inceltme, sarfiyat).
 > Görseller: listede ürün fotoğrafı az → filliboya.com / dalmacyali.com.tr resmi ürün görselleri.
 

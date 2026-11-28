@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4k Filli Boya + Dalmaçyalı — taslak → onay → kartlar
+- Aktif görev: F6.4k1 Filli boyalar (9 kart)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
