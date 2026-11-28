@@ -4,7 +4,7 @@ Beyin takımının hazırladığı, kullanıcının onayladığı kart listesi (
 Bu dosya kategori ağacının ve kart adlarının kaynağıdır. Değişiklik yalnızca kullanıcı/beyin takımı onayıyla yapılır.
 
 Kart tipleri (K11): `grup` = ürün ailesi tek kart · `marka_tur` = marka + tür, örneklemli · `urun` = tek ürün, teknik detaylı.
-Toplam: 308 kart.
+Toplam: 312 kart.
 
 **Güncelleme 2026-11-16 (Paket 001 ile, beyin takımı kararı):** PE100 ek parçaları → Fırat; PEX kartı adı ve markaları;
 ProContact Sıva & Şap → Mantolama; resmi yazımlar DuoContact, DuoFix, StarTherm, CreativTop. Toplam kart sayısı değişmedi (213).
@@ -16,6 +16,7 @@ Alt kategori slug'ları: `su-yalitimi-kimyasal`, `su-yalitimi-membran`, `mantola
 Öne çıkanlar: ad sadeleştirmeleri (parantez içi açıklamalar), Momento Max ve Marshall Fit → İç Cephe, mantolama taşyünleri ve
 boya mantolama kartları → Yapı Kimyasalları › Mantolama (Boya altında Mantolama ve Ekonomik Seri açılmadı), Keski & Murç ve
 KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), "Kale" el aletleri → KL Pro, Onduline Şıngıl → UKS Şıngıl.
+
 
 
 
@@ -460,11 +461,15 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Mala, Ispatula & Sıva Aletleri — `grup` — Dekor · Master
 - Silikon & Köpük Tabancaları — `grup` — Master
 
-## 16. El Aletleri & Makineler (15 kart)
+## 16. El Aletleri & Makineler (19 kart)
 
 ### El Aletleri
 - Anahtarlar, Kaynak & Diğer El Aletleri — `grup` — çeşitli
 - Çekiç, Keser, Balyoz & Kazma — `grup` — Master · Yakar · İzeltaş
+- İzeltaş Çekiç, Keser & Keskiler — `seri` — İzeltaş
+- İzeltaş Kontrol Kalemleri — `seri` — İzeltaş
+- İzeltaş Kurbağacık Anahtarlar — `seri` — İzeltaş
+- İzeltaş Pense, Yan Keski, Kargaburun & Kerpeten — `seri` — İzeltaş
 - Kalkanlı Keski & Murç — `grup` — çeşitli
 - KBS Çiroz & Çiroz Anahtarları — `grup` — KBS · Master
 - Merdivenler — `grup` — Master · Saraylı

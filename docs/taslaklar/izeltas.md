@@ -1,6 +1,6 @@
 # İzeltaş — taslak (F6.4n)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: İzeltaş Katalog 2026 (280 sayfa; fiyatlar çıkarıldı). Her ürünün kodlu tablosu var
+> Durum: **İŞLENDİ (F6.4n, 2026-11-28). Kullanıcı: mağazada pense, yan keski, kargaburun, kontrol kalemi, kurbağacık (+ tespit ettiklerin). Paketlerden keser/çekiç eklendi → 4 kart. Diğer gruplar YOK.** Kaynak: İzeltaş Katalog 2026 (280 sayfa; fiyatlar çıkarıldı). Her ürünün kodlu tablosu var
 > (ör. 3020 12 3160 · 160 mm · 225 g). Satır = İzeltaş kodu + ölçü + ağırlık/özellik. Görseller katalogdan / izeltas.com.tr.
 
 ## Bugün

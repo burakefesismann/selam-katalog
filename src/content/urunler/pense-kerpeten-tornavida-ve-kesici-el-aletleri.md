@@ -24,6 +24,9 @@ olculer:
   - Kerpeten 280 mm
   - Maket bıçağı 18 mm
 ilgili_urunler:
+  - izeltas-pense-yan-keski-ve-kargaburun
+  - izeltas-kontrol-kalemleri
+  - izeltas-kurbagacik-anahtarlar
   - cekic-keser-balyoz-ve-kazma
   - anahtarlar-kaynak-ve-diger-el-aletleri
   - olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi

@@ -20,6 +20,7 @@ olculer:
   - Kazma 1700 g
   - Lastik tokmak 500 g
 ilgili_urunler:
+  - izeltas-cekic-keser-ve-keskiler
   - kalkanli-keski-ve-murc
   - pense-kerpeten-tornavida-ve-kesici-el-aletleri
   - anahtarlar-kaynak-ve-diger-el-aletleri
