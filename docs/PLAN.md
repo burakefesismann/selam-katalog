@@ -189,7 +189,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     bölümler), ürün grubu sayfası (marka marka), seri sayfasında model tablosu.
 - [x] **F6.3 Katalog çıkarma aracı** — PDF'ten sayfa metni (fiyat sütunları atılarak) + gömülü görseller, marka bazında çalışma
   klasörüne (gitignore). Taslak kart listesi üretimi. → `npm run katalog:cikar`; taslak listeler F6.4'te marka marka bu çıktıdan.
-- [ ] **F6.3b Yeni ürün katalogları** (kullanıcı 2026-11-28: `kataloglar/ÜRÜN KATALOGLARI/`, 27 PDF; birebir aynı dosya YOK).
+- [x] **F6.3b Yeni ürün katalogları** (kullanıcı 2026-11-28: `kataloglar/ÜRÜN KATALOGLARI/`, 27 PDF; birebir aynı dosya YOK).
   katalog-cikar.py alt klasörü de okusun + KATALOGLAR desenleri; her PDF'i markasına bağla, OZET üret. Gruplar:
   (1) mevcut listelerin ESKİ sürümleri (ECA armatür/aksesuar/Aryak/Serel/teknik 2021, KAS 2021, Poelsan 2021, Samir Banyo) → içerik
   güncel listeden kalır, bunlardan yalnız ürün GÖRSELİ alınır (F6.5); (2) mevcut markaların ilk katalogları: Baumit, Marshall
@@ -219,14 +219,23 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4i Samir
   - [x] F6.4j Sika
   - [ ] F6.4k Filli Boya + Dalmaçyalı
+  - [ ] F6.4s Baumit (ÜRÜN KATALOGLARI/BAUMİT.pdf, 95 s; kullanıcı sırası Filli → Baumit → Sika)
   - [ ] F6.4l Fawori
-  - [ ] F6.4m İzocam
+  - [ ] F6.4m İzocam (+ ürün kataloğu, 60 s)
   - [ ] F6.4n İzeltaş
-  - [ ] F6.4o Dekor + İstanbul Fırça
+  - [ ] F6.4o Dekor + İstanbul Fırça (+ İstanbul Fırça kataloğu 2019)
   - [ ] F6.4p Tesay Bu + Işık (profiller)
+  - [ ] F6.4t Marshall (fiyat listesi 2018 — eski; ürün yelpazesi + görseller)
+  - [ ] F6.4u Onduline (3 broşür, taranmış)
+  - [ ] F6.4v Yurtbay (katalog 2018, 122 s)
+  - [ ] F6.4w Akyüz (aky; 370 s ürün kataloğu)
+  - [ ] F6.4x Candan (YENİ marka; kullanıcı 2026-11-28: boru makası, kaynak makinesi paftaları, CM serisi PPRC boru kaynak makineleri)
   - [ ] F6.4q Katalogsuz mevcut markaların gözden geçirilmesi (görselsiz kalanlar: Visam iç takım, Visam ara kesme valfleri, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri, Sika ıslak hacim bantları — F6.4b/d1'de yanlış marka görselleri kaldırıldı)
   - [ ] F6.4r Mesa (katalog geldi: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK — F6.3b)
-- [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da).
+  - [ ] F6.4z Sorulacak markalar (kullanıcı: en son bakılacak): Nesil Vana, Tellioğlu (sac çatı ürünleri), ECA banyo dolabı kataloğu (taranmış)
+- [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
+  eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,
+  samir/samir-banyo, firat/genel-urun-katalogu, p100-ek-parca, ust-yapi-2022) — içerik değil, yalnız görsel.
 - [ ] **F6.6 PDF katalog yeni düzen** — marka bölümleri, sağ sayfada başlama, sağlı-sollu açılım (F3.11 buna katıldı).
 
 ---

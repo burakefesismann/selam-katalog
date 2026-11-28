@@ -3,6 +3,7 @@
 
     npm run katalog:cikar                 # tüm kataloglar
     npm run katalog:cikar -- eca serel    # sadece bu markalar
+    npm run katalog:cikar -- urun-kataloglari   # sadece kataloglar/ÜRÜN KATALOGLARI/ (F6.3b)
 
 Girdi : kataloglar/*.pdf            (gitignore — FİYAT İÇERİR, depoya girmez)
 Çıktı : .katalog-calisma/<marka>/<katalog>/   (gitignore)
@@ -37,6 +38,36 @@ MIN_GORSEL = 300  # px, uzun kenar
 # (dosya adı deseni — sadeleştirilmiş: küçük harf, Türkçe harfsiz) → (marka slug'ı, katalog kısa adı)
 # Aynı kataloğun eski sürümleri ATLA listesinde.
 KATALOGLAR = [
+    # kataloglar/ÜRÜN KATALOGLARI/ (F6.3b) — önce bunlar (genel desenler alt klasördekileri yakalamasın)
+    # Eski fiyat listeleri (2021 vb.) yalnız görsel kaynağı; içerik güncel listeden gelir.
+    (r'^urun kataloglari/akyuz', 'aky', 'urun-katalogu'),
+    (r'^urun kataloglari/baumit', 'baumit', 'urun-katalogu'),
+    (r'^urun kataloglari/candan', 'candan', 'fiyat-listesi-2020'),
+    (r'^urun kataloglari/eca aksesuar', 'eca', 'aksesuar-2021'),
+    (r'^urun kataloglari/eca armatur', 'eca', 'armatur-2021'),
+    (r'^urun kataloglari/eca aryak', 'aryak', 'armatur-2021'),
+    (r'^urun kataloglari/eca banyo dol', 'eca', 'banyo-dolabi'),
+    (r'^urun kataloglari/eca serel', 'serel', 'seramik-saglik-2021'),
+    (r'^urun kataloglari/eca teknik', 'eca', 'teknik-2021'),
+    (r'^urun kataloglari/firat genel', 'firat', 'genel-urun-katalogu'),
+    (r'^urun kataloglari/firat p 100', 'firat', 'p100-ek-parca'),
+    (r'^urun kataloglari/firat tunel', 'firat', 'tunel-tipi'),
+    (r'^urun kataloglari/firat ust yap', 'firat', 'ust-yapi-2022'),
+    (r'^urun kataloglari/istanbul firca', 'istanbul-firca', 'katalog-2019'),
+    (r'^urun kataloglari/kas fat', 'kas', 'fiyat-listesi-2021'),
+    (r'^urun kataloglari/marshal', 'marshall', 'fiyat-listesi-2018'),
+    (r'^urun kataloglari/mesa teknik', 'mesa', 'teknik'),
+    (r'^urun kataloglari/mesa\.pdf', 'mesa', 'mesa'),
+    (r'^urun kataloglari/nesil vana', 'nesil-vana', 'katalog'),
+    (r'^urun kataloglari/onduline 1', 'onduline', 'onduline-1'),
+    (r'^urun kataloglari/onduline 2', 'onduline', 'onduline-2'),
+    (r'^urun kataloglari/onduline 3', 'onduline', 'onduline-3'),
+    (r'^urun kataloglari/poelsan', 'poelsan', 'katalog-2021'),
+    (r'^urun kataloglari/samir banyo', 'samir', 'samir-banyo'),
+    (r'^urun kataloglari/tellioglu', 'tellioglu', 'katalog'),
+    (r'^urun kataloglari/yurtbay', 'yurtbay', 'katalog-2018'),
+    (r'^urun kataloglari/izocam', 'izocam', 'urun-katalogu'),
+    # kataloglar/ (güncel fiyat listeleri)
     (r'firatboru', 'firat', 'firat'),
     (r'^15 aralik 2025', 'dekor', 'dekor'),
     (r'poelsan', 'poelsan', 'poelsan'),
@@ -184,7 +215,10 @@ def main() -> None:
     if not os.path.isdir(GIRDI):
         sys.exit(f'Klasör yok: {GIRDI}')
     eslesmeyen = []
-    for dosya in sorted(os.listdir(GIRDI)):
+    dosyalar = []
+    for klasor, _, adlar in os.walk(GIRDI):
+        dosyalar += [os.path.relpath(os.path.join(klasor, a), GIRDI).replace(os.sep, '/') for a in adlar]
+    for dosya in sorted(dosyalar):
         if not dosya.lower().endswith('.pdf'):
             continue
         s = sade(dosya)
@@ -194,7 +228,8 @@ def main() -> None:
         if not es:
             eslesmeyen.append(dosya)
             continue
-        if secili and es[0] not in secili:
+        # "urun-kataloglari" argümanı: yalnız kataloglar/ÜRÜN KATALOGLARI/ altındakiler
+        if secili and es[0] not in secili and not ('urun-kataloglari' in secili and s.startswith('urun kataloglari/')):
             continue
         isle(dosya, *es)
     if eslesmeyen:
