@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4o Dekor + İstanbul Fırça — taslak → onay → kartlar
+- Aktif görev: yok (F6.4o bitti) → sıradaki F6.4p Tesay Bu + Işık
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4o — Dekor + İstanbul Fırça** (dekor/ fiyat listesi + istanbul-firca/ liste 2025 + katalog 2019). Ardından F6.4p Tesay Bu + Işık…
+- **F6.4p — Tesay Bu + Işık (profiller)** (tesay/ + isik/). Ardından F6.4t Marshall, F6.4u Onduline…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -431,6 +431,14 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Dekor / İstanbul Fırça notları (F6.4o)
+- kodlu-tablo.py (scratchpad, genel): "Kod/KODU/ÜRÜN" başlıklı tablolar; "Fiyat/FIYATI" başlığının sağı okunmaz. Birleşik "Malzeme" hücresi
+  alt alta parçalar birleştirilip en yakın satırlara dağıtılır (yoksa "Paslanmaz / Çelik" bölünüyordu).
+- Dekor 4 kart: ıspatula & macun küreği (114), malalar & fayans tarakları (322), şerit metre & su terazisi (36), iş ayakkabıları (89, numara
+  başına kod; S1/S1P/S2/S3). s.49–53 "dkr" alt markası → alınmadı. Şerit metre görseli katalogda yok (kart görseli su terazisi).
+- İstanbul Fırça yeni marka (markalar/istanbul-firca.yaml, logosuz): boya fırçaları (90), temizlik ürünleri (129, kategori diger-nalburiye).
+  Rulolar alınmadı (kullanıcı: mağazada yok). Ortak Fırça & Rulo, Mala-Ispatula, Ölçüm kartları yerinde, yeni kartlara bağlandı.
+
 ## İzeltaş notları (F6.4n)
 - izeltas-parse.py (scratchpad): sayfa iki yarı; başlık = BarlowCondensed-Medium ≥11.5 pt, altında İngilizce ad; tablo "KOD/CODE" +
   başlıklı sütunlar (mm L, inch L, g, a…). "TL/Ad." sütunu ve başlıksız sütunlar alınmaz (değer düşmediği doğrulandı).
@@ -614,6 +622,7 @@
 | 2026-11-28 | F6.4l | Fawori 6 kart: iç cephe (7), tavan (2), astar & macun (8), dış cephe (7), sentetik-vernik-yol çizgi (8), Optimix (17); Antipas, Panel Kapı tek satır; satıştan kalkan/henüz açılmayanlar alınmadı; 4 fawori.com görseli | F6.4l |
 | 2026-11-28 | F6.4m | İzocam 3 kart kodlu tabloya döndü: camyünü çatı şilteleri (25), taşyünü ara bölme & bina levhaları (60), dış cephe & mantolama levhaları (60) | F6.4m |
 | 2026-11-28 | F6.4n | İzeltaş 4 kart (kodlu): pense-yan keski-kargaburun-kerpeten (67), kontrol kalemleri (5), kurbağacık (6), çekiç-keser-keskiler (49); 10 katalog görseli | F6.4n |
+| 2026-11-28 | F6.4o | Dekor 4 kart (ıspatula 114, mala-tarak 322, metre-terazi 36, iş ayakkabısı 89) + İstanbul Fırça yeni marka 2 kart (boya fırçası 90, temizlik 129); 12 katalog görseli | F6.4o |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

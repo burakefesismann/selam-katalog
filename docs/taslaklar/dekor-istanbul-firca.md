@@ -1,6 +1,6 @@
 # Dekor + İstanbul Fırça — taslak (F6.4o)
 
-> Durum: **ONAY BEKLİYOR.** Kaynaklar: Dekor fiyat listesi (15 Aralık 2025, 60 s.) · İstanbul Fırça 30 Ocak 2025 listesi (32 s.)
+> Durum: **İŞLENDİ (F6.4o, 2026-11-28). Kullanıcı: Dekor ıspatula, mala, şerit metre, iş ayakkabısı (sprey yok); İstanbul Fırça boya fırçaları + temizlik (rulo yok).** Kaynaklar: Dekor fiyat listesi (15 Aralık 2025, 60 s.) · İstanbul Fırça 30 Ocak 2025 listesi (32 s.)
 > + İstanbul Fırça katalog 2019 (yalnız görsel). Fiyat alınmaz. Her iki listede kodlu tablo var → satır = kod + ürün + ölçü/malzeme.
 
 ## Bugün

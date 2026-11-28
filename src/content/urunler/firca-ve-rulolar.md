@@ -20,6 +20,7 @@ olculer:
   - Uzatma sapı 2 / 3 / 4 m
   - Çanak fırça 65 / 80 / 100 mm
 ilgili_urunler:
+  - istanbul-firca-boya-fircalari
   - mala-ispatula-ve-siva-aletleri
   - boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit
   - fawori-silikonlu-mat

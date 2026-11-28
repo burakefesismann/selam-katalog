@@ -22,6 +22,7 @@ olculer:
   - Şakul 500 / 700 g
   - Gönye 40 cm (alüminyum) / 600 mm (Master)
 ilgili_urunler:
+  - dekor-serit-metre-ve-su-terazisi
   - mala-ispatula-ve-siva-aletleri
   - seramik-seviye-tesviye-sistemi
   - merdivenler

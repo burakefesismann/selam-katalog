@@ -22,6 +22,8 @@ olculer:
   - Kova 15 / 16 / 25 lt
   - Tekne 35 / 50 lt
 ilgili_urunler:
+  - dekor-ispatula-ve-macun-kuregi
+  - dekor-malalar-ve-taraklar
   - firca-ve-rulolar
   - seramik-seviye-tesviye-sistemi
   - baumit-flexo

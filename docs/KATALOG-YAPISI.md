@@ -4,7 +4,7 @@ Beyin takımının hazırladığı, kullanıcının onayladığı kart listesi (
 Bu dosya kategori ağacının ve kart adlarının kaynağıdır. Değişiklik yalnızca kullanıcı/beyin takımı onayıyla yapılır.
 
 Kart tipleri (K11): `grup` = ürün ailesi tek kart · `marka_tur` = marka + tür, örneklemli · `urun` = tek ürün, teknik detaylı.
-Toplam: 312 kart.
+Toplam: 318 kart.
 
 **Güncelleme 2026-11-16 (Paket 001 ile, beyin takımı kararı):** PE100 ek parçaları → Fırat; PEX kartı adı ve markaları;
 ProContact Sıva & Şap → Mantolama; resmi yazımlar DuoContact, DuoFix, StarTherm, CreativTop. Toplam kart sayısı değişmedi (213).
@@ -16,6 +16,7 @@ Alt kategori slug'ları: `su-yalitimi-kimyasal`, `su-yalitimi-membran`, `mantola
 Öne çıkanlar: ad sadeleştirmeleri (parantez içi açıklamalar), Momento Max ve Marshall Fit → İç Cephe, mantolama taşyünleri ve
 boya mantolama kartları → Yapı Kimyasalları › Mantolama (Boya altında Mantolama ve Ekonomik Seri açılmadı), Keski & Murç ve
 KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), "Kale" el aletleri → KL Pro, Onduline Şıngıl → UKS Şıngıl.
+
 
 
 
@@ -452,20 +453,24 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Sprey Boyalar — `grup` — Master
 - Tinerler — `grup` — Genç
 
-## 15. Fırça, Rulo & Boya-Sıva Aletleri (3 kart)
+## 15. Fırça, Rulo & Boya-Sıva Aletleri (6 kart)
 
 ### Fırça & Rulo
 - Fırça & Rulolar — `grup` — Dekor · Master
+- İstanbul Fırça Boya Fırçaları — `seri` — İstanbul Fırça
 
 ### Mala, Ispatula & Uygulama Aletleri
+- Dekor Ispatula & Macun Küreği — `seri` — Dekor
+- Dekor Malalar & Fayans Tarakları — `seri` — Dekor
 - Mala, Ispatula & Sıva Aletleri — `grup` — Dekor · Master
 - Silikon & Köpük Tabancaları — `grup` — Master
 
-## 16. El Aletleri & Makineler (19 kart)
+## 16. El Aletleri & Makineler (20 kart)
 
 ### El Aletleri
 - Anahtarlar, Kaynak & Diğer El Aletleri — `grup` — çeşitli
 - Çekiç, Keser, Balyoz & Kazma — `grup` — Master · Yakar · İzeltaş
+- Dekor Şerit Metre & Su Terazisi — `seri` — Dekor
 - İzeltaş Çekiç, Keser & Keskiler — `seri` — İzeltaş
 - İzeltaş Kontrol Kalemleri — `seri` — İzeltaş
 - İzeltaş Kurbağacık Anahtarlar — `seri` — İzeltaş
@@ -490,7 +495,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Matkap Uçları (SDS, HSS, ağaç, cam-seramik) — `grup` — Master · Bosch
 - Zımparalar & Flap Diskler — `grup` — Master
 
-## 17. Hırdavat & Nalburiye (27 kart)
+## 17. Hırdavat & Nalburiye (29 kart)
 
 ### Bağlantı Elemanları
 - Civata, Somun, Pul & Klemens — `grup` — çeşitli
@@ -511,9 +516,11 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 ### Diğer Nalburiye
 - Diğer Nalburiye (branda, naylon, çuval, vantuz, temizlik) — `grup` — çeşitli
+- İstanbul Fırça Temizlik Ürünleri — `seri` — İstanbul Fırça
 
 ### İş Güvenliği
 - Baret, Gözlük & Kaynak Maskesi — `grup` — çeşitli
+- Dekor İş Ayakkabıları — `seri` — Dekor
 - Emniyet Kemeri, İkaz Yeleği, Yağmurluk & Güvenlik Filesi — `grup` — çeşitli
 - İş Ayakkabısı & Çizmeler — `grup` — Gezer · Master
 - İş Eldivenleri — `grup` — AKY · Beybi
