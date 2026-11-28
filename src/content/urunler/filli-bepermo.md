@@ -36,6 +36,10 @@ gorseller:
   - gorsel: /src/assets/urunler/filli-bepermo-1.webp
     alt_metin: Filli Boya Bepermo su geçirimsizlik toz katkı malzemesi torbası
     kaynak_url: https://www.filliboya.com/urun/filli-boya-bepermo
+modeller:
+  - ad: Bepermo
+    olcu: 330 g
+    aciklama: Su geçirimsizliği istenen her türlü sıva, şap ve beton işlerinde kullanılan, yüksek kalitede su itici bir yüzey oluşturan, beyaz renkli klorür içermeyen, toz halde harç katkı malzemesidir.
 ---
 ## Ne işe yarar?
 Sıva, şap ve beton harcına karıştırılan toz katkıdır. Harcın içinde su itici bir yapı oluşturarak suyun ve rutubetin harçtan geçmesini zorlaştırır.
@@ -46,6 +50,9 @@ Filli Boya'nın saydığı yerler:
 - Yağmur ve yıkama suyuna karşı dış cephe sıvaları
 - Su depoları, yüzme havuzları, bodrum, galeri, temel ve perde betonları
 
-## Üreticinin belirttikleri
+## Üreticinin belirttikleri (mantolama dübeli)
 - Su geçirimsizliği istenen her türlü sıva, şap ve beton işinde kullanılan, yüksek kalitede su itici bir yüzey oluşturan, beyaz renkli, klorür içermeyen toz harç katkısıdır.
 - Kuru karışıma eklenip iyice harmanlanır, ardından su ilave edilir. Dozaj için ambalaj talimatına uyun.
+
+## Katalog bilgisi
+- Ürünler, ambalajlar ve üreticinin açıklamaları Filli Boya Ocak 2026 listesinden alınmıştır; ürün kodu yoktur.
