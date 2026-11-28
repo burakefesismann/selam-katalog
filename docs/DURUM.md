@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4m İzocam — taslak → onay → kartlar
+- Aktif görev: yok (F6.4m bitti) → sıradaki F6.4n İzeltaş
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4m — İzocam** (fiyat listesi 2024 + ÜRÜN KATALOGLARI/İZOCAM.pdf → .katalog-calisma/izocam/). Ardından F6.4n İzeltaş…
+- **F6.4n — İzeltaş** (IZELTAS-Katalog-2026 → .katalog-calisma/izeltas/). Ardından F6.4o Dekor + İstanbul Fırça…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -431,6 +431,13 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## İzocam notları (F6.4m)
+- izocam-parse.py (scratchpad): ürün sayfasında "Ürün Kodu" başlıklı tablolar; "Fiyat" başlığının sağı okunmaz; tablo alt sınırı =
+  sonraki başlık (yoksa kodlar sonraki tabloya karışıyordu). Tip başlıkları (Tip 300…) ve λD değerleri tabloya bağlanır.
+- 3 kart dönüştü (çatı şiltesi, ara bölme, manto taşyünü) — kodlu levha tabloları (kalınlık × genişlik × uzunluk, m²/palet, λD).
+  Yangın sınıfı yalnız sayfa tek aileyse yazıldı. Boru ve Foamboard XPS tabloları yan çevrili + aynı tabloda USD fiyat → alınmadı;
+  boru kılıfı, Maxibord XPS, Terrawool kartları aynı. ÜRÜN KATALOGLARI/İZOCAM.pdf 2021 sürümü (yalnız görsel kaynağı).
+
 ## Fawori notları (F6.4l)
 - fawori-parse.py (scratchpad): başlık (Semibold 10–12.5 pt, x<80) + açıklama (x 100–240, 7 pt) + Ambalaj sütunu + Boyanabilir Alan
   (aynı satır) + inceltme; MIX-1/2/3 (fiyat) okunmaz. Silikonlu Mat → İç Cephe, Extra Tavan → Tavan, Astarlar → Astar & Macunlar;
@@ -597,6 +604,7 @@
 | 2026-11-28 | F6.4s1 | Baumit 13 aile kartı: mantolama harçları (8), levhalar (4), file-dübel-profil (27), cephe astarı (3), dekoratif kaplama (10), cephe boyası (4), Klima (4), sıva & alçı (11), sıva-zemin astarı (5), karo yapıştırıcı (7), su yalıtımı (3), şap (3), örgü-tamir-beton (5); 16 görsel | F6.4s1 |
 | 2026-11-28 | F6.4s2 | Baumit 18 mağaza kartı aile kartlarına bağlandı; 13 karta katalog teknik değerleri bölümü + eksik sarfiyat/λ/yangın anahtarları; Flex Uni sınıf farkı kullanıcıya soruldu | F6.4s2 |
 | 2026-11-28 | F6.4l | Fawori 6 kart: iç cephe (7), tavan (2), astar & macun (8), dış cephe (7), sentetik-vernik-yol çizgi (8), Optimix (17); Antipas, Panel Kapı tek satır; satıştan kalkan/henüz açılmayanlar alınmadı; 4 fawori.com görseli | F6.4l |
+| 2026-11-28 | F6.4m | İzocam 3 kart kodlu tabloya döndü: camyünü çatı şilteleri (25), taşyünü ara bölme & bina levhaları (60), dış cephe & mantolama levhaları (60) | F6.4m |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

@@ -1,6 +1,6 @@
 # İzocam — taslak (F6.4m)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: İzocam 2024 fiyat listesi (64 sayfa; ÜRÜN KATALOGLARI/İZOCAM.pdf aynı düzenin 2021 sürümü →
+> Durum: **ONAYLANDI ve işlendi (F6.4m, 2026-11-28): 3 kart; ek gruplar mağazada YOK.** Kaynak: İzocam 2024 fiyat listesi (64 sayfa; ÜRÜN KATALOGLARI/İZOCAM.pdf aynı düzenin 2021 sürümü →
 > yalnız görsel kaynağı). Fiyat ALINMAZ ("Fiyat" sütununun sağı okunmaz). Satır = İzocam ürün kodu + kalınlık × genişlik × uzunluk +
 > paket/palet m² + λ (ısı iletkenlik) + yangın sınıfı.
 > Boru (camyünü/taşyünü/kauçuk/peflex) ve Foamboard XPS sayfalarının tabloları yan çevrilmiş, aynı tabloda USD fiyat var → otomatik

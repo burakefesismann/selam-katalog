@@ -37,6 +37,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 
 
+
 ## 1. Tesisat Boruları & Ek Parçalar (23 kart)
 
 ### Altyapı & Drenaj
@@ -329,7 +330,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 - Dalmaçyalı Isı Yalıtım Levhaları (EPS & Taşyünü) — `seri` — Filli Boya
 - Dalmaçyalı Yapıştırıcı, Sıva & Kaplamalar — `seri` — Filli Boya
 - Fawori Optimix Mantolama Sistemi — `seri` — Fawori
-- İzocam Manto Taşyünü Levha — `urun` — İzocam
+- İzocam Dış Cephe & Mantolama Levhaları — `seri` — İzocam
 - İzocam Terrawool Manto Taşyünü — `urun` — İzocam
 
 ### Mastik, Silikon, Köpük & Yapıştırıcı
@@ -391,9 +392,9 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 ### Isı & Ses Yalıtımı
 - İzocam Camyünü Boru Kılıfları — `urun` — İzocam
-- İzocam Camyünü Çatı Şiltesi (Tip 400) — `urun` — İzocam
+- İzocam Camyünü Çatı Şilteleri — `seri` — İzocam
 - İzocam Maxibord XPS Levhalar — `urun` — İzocam
-- İzocam Taşyünü Ara Bölme Levhası — `urun` — İzocam
+- İzocam Taşyünü Ara Bölme & Bina Levhaları — `seri` — İzocam
 
 ### Membranlar
 - BTM Bitümer BTR 200 Likit Membran — `urun` — BTM

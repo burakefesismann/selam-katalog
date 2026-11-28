@@ -225,7 +225,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     - [x] F6.4s1 13 aile kartı (katalogdaki ≈70 ürün tabloda: ambalaj + tanım/sınıf/tüketim; katalog görselleri)
     - [x] F6.4s2 Mağazadaki 18 Baumit kartı katalogdaki teknik değerlerle güncellenir, aile kartlarına bağlanır
   - [x] F6.4l Fawori
-  - [ ] F6.4m İzocam (+ ürün kataloğu, 60 s)
+  - [x] F6.4m İzocam (+ ürün kataloğu, 60 s)
   - [ ] F6.4n İzeltaş
   - [ ] F6.4o Dekor + İstanbul Fırça (+ İstanbul Fırça kataloğu 2019)
   - [ ] F6.4p Tesay Bu + Işık (profiller)
