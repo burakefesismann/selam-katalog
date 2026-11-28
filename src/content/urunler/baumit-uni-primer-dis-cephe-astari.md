@@ -20,9 +20,12 @@ teknik_ozellikler:
     deger: Organik bağlayıcılı, su bazlı
   - ozellik: ambalaj
     deger: 25 kg
+  - ozellik: sarfiyat
+    deger: Yaklaşık 0,1 kg/m²
 olculer:
   - 25 kg
 ilgili_urunler:
+  - baumit-cephe-astarlari
   - baumit-classico-dekoratif-kaplamalar
   - baumit-creativtop
   - baumit-procontact-siva-harci
@@ -40,3 +43,12 @@ Her türlü sentetik ve mineral dekoratif son kat kaplamadan (ör. Classico, Cre
 
 ## Neden astar?
 Kaplamanın suyunu alt katmana kaptırmadan doğal şekilde prizlenmesini sağlar; ani kurumayı önleyerek kaplamanın ömrünü uzatır. Aderansı artırır, emiciliği dengeler ve renkli kaplamalarda homojen renk elde edilmesine yardımcı olur.
+
+## Baumit kataloğundaki teknik değerler
+- Renk: Beyaz
+- Tüketim: Yaklaşık 0,1 kg/m²
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kova
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

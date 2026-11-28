@@ -20,6 +20,7 @@ olculer:
   - "Fileli PVC köşe profili: 2,5 m"
   - "UniDübel: 100 mm"
 ilgili_urunler:
+  - baumit-mantolama-file-dubel-ve-profilleri
   - baumit-startherm-karbonlu-eps
   - baumit-duofix-yalitim-yapistirma-harci
   - baumit-duocontact-yapistirma-ve-siva-harci

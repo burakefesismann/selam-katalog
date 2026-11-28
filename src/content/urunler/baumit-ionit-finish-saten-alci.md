@@ -23,6 +23,7 @@ teknik_ozellikler:
 olculer:
   - 20 kg
 ilgili_urunler:
+  - baumit-sivalar-ve-alcilar
   - baumit-brut-beton-astari
 kaynak_sayfalar:
   - https://baumit.com.tr/baumit-ionit

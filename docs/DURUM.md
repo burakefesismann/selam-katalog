@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4s1 bitti) → sıradaki F6.4s2 Baumit mağaza kartları
+- Aktif görev: yok (F6.4s bitti) → sıradaki F6.4l Fawori
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,13 +173,14 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4s2 — Baumit mağaza kartları** (18 kart: katalogdaki teknik değerler + aile kartına bağlantı; .katalog-calisma/baumit/urunler.json hazır). Ardından F6.4l Fawori…
+- **F6.4l — Fawori** (.katalog-calisma/fawori/). Ardından F6.4m İzocam (+ ürün kataloğu)…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
   takımından). Beklemede: F4.1 (sihirbaz kuralları), F4.4 (WhatsApp, kullanıcı atladı). F3.x paketler araya girer.
 
 ## Kullanıcıdan beklenenler
+- [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
 - [~] Logo: `kaynaklar/logo/selamfis.png` geldi (2026-11-15 tekrar aynı dosya geldi; daha büyüğü yok) (474×129 PNG, şeffaf zemin, turuncu+gri). Vektör (SVG/AI/PDF) ya da
   daha büyük PNG varsa istenir; beyaz/açık renkli sürümü (koyu zemin için) de lazım olacak.
 - [x] Paket 001'in 11 kartı (2026-11-18 kullanıcı Claude'a bıraktı) internetten görsellendi (oturum 24). Mağazada çekilirse
@@ -437,7 +438,11 @@
 - s1: 13 aile kartı (baumit-*-...): satır = ürün + ambalaj (palet bilgisi atıldı) + alt başlık + tanımın ilk cümlesi + tüketim/λ.
   Aksesuar kartı s.41–42 tablolarından elle yazıldı. Görseller: katalogdaki ~300 px kova/torba görselleri (4× büyütüldü) +
   baumit.com.tr/files/tr/product_images (Klima, PlanoFix, B20); levha, aksesuar, iç astar ve su yalıtımı kartlarında mağaza kartının görseli kullanıldı.
-- s2 için: Flexo ve Ionit Finish katalogda yok; All in Beton katalogda yok (aile kartı B20/B30).
+- s2: 18 mağaza kartı → ilgili_urunler'in başına aile kartı; katalogda karşılığı olan 13 karta "## Baumit kataloğundaki teknik
+  değerler" bölümü (sınıf, renk, tüketim, su oranı, kap ömrü, ambalaj…) ve eksikse sarfiyat / ısıl iletkenlik / yangın sınıfı anahtarı.
+  Mevcut değerlere dokunulmadı. Katalogda yok: Flexo, Ionit Finish, All in Beton, Nivello Uno (katalogdaki Nivello Quattro farklı ürün), aksesuar.
+  **Fark:** Flex Uni kartında C2TE (baumit.com.tr), katalogda C2T S1 → mağazadaki torbadan kontrol edilmeli.
+  Katalogda DuoContact/DuoFix/ProContact sayfalarındaki değerler birebir aynı (katalog şablonu); kaynağa sadık kalındı.
 
 ## Filli notları (F6.4k)
 - Liste broşür düzeninde, ürün kodu yok → filli-parse.py (scratchpad): büyük başlık (+ 2. satır) + alt başlık + "·" özellikler + *inceltme/sarfiyat
@@ -582,6 +587,7 @@
 | 2026-11-28 | F6.4k1 | Filli boyaları 9 kart: iç cephe (16), tavan (2), iç cephe astar & macun (7), Nucleus (3), Aqusto & Betakril (12), Filox (5), Woodmaxx (13), sentetik & metal (12), yol çizgi; ambalajlar + üretici açıklamaları; 9 filliboya.com görseli | F6.4k1 |
 | 2026-11-28 | F6.4k2 | Filli yapı kimyasalları: fayans yapıştırıcı & derz (5), su yalıtımı (8, Sutut kartı), hazır harç & katkı (5), Bepermo; Dalmaçyalı levhalar (5), yapıştırıcı-sıva-kaplama (22), dübel-file-profil (17); 12 resmi görsel | F6.4k2 |
 | 2026-11-28 | F6.4s1 | Baumit 13 aile kartı: mantolama harçları (8), levhalar (4), file-dübel-profil (27), cephe astarı (3), dekoratif kaplama (10), cephe boyası (4), Klima (4), sıva & alçı (11), sıva-zemin astarı (5), karo yapıştırıcı (7), su yalıtımı (3), şap (3), örgü-tamir-beton (5); 16 görsel | F6.4s1 |
+| 2026-11-28 | F6.4s2 | Baumit 18 mağaza kartı aile kartlarına bağlandı; 13 karta katalog teknik değerleri bölümü + eksik sarfiyat/λ/yangın anahtarları; Flex Uni sınıf farkı kullanıcıya soruldu | F6.4s2 |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

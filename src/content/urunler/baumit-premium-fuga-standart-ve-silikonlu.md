@@ -28,10 +28,15 @@ teknik_ozellikler:
     deger: Beyaz, gri, antrasit, bahama bej, kahve
   - ozellik: ambalaj
     deger: 5 kg, 20 kg (silikonlu)
+  - ozellik: sarfiyat
+    deger: 0,5 – 0,9 kg/m² (Derz genişliğine göre değişir)
+  - ozellik: yangin-sinifi
+    deger: A1 (EN 13501-1)
 olculer:
   - 5 kg
   - 20 kg (silikonlu)
 ilgili_urunler:
+  - baumit-karo-yapistiricilari-ve-derz
   - baumit-basic
   - baumit-bianco-beyaz
   - baumit-flex-uni
@@ -63,3 +68,15 @@ Beyaz, gri, antrasit, bahama bej ve kahve gibi standart renkler; 5 kg ve 20 kg (
 
 ## Nasıl uygulanır
 Yapıştırıcı kuruduktan sonra harç kauçuk derz malasıyla derzlere çapraz hareketle bastırılır; 5–15 dakika içinde yüzey temiz su ve yumuşak bir süngerle silinir. Köşe birleşimleri ve dilatasyon derzleri fuga yerine silikonla doldurulur.
+
+## Baumit kataloğundaki teknik değerler
+- Renk: 24 renk alternatifi
+- Tüketim: 0,5 – 0,9 kg/m² (Derz genişliğine göre değişir)
+- Su karışım oranı: 6,0-6,5 litre/torba
+- Kap ömrü: Yaklaşık 1 saat
+- Yangına tepki: A1 (EN 13501-1)
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 20 kg kraft torba
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

@@ -24,9 +24,14 @@ teknik_ozellikler:
     deger: 35x35
   - ozellik: ambalaj
     deger: 25 kg torba
+  - ozellik: sarfiyat
+    deger: min. 3,0 kg/m²
+  - ozellik: yangin-sinifi
+    deger: A1 (EN 13501-1)
 olculer:
   - 25 kg torba
 ilgili_urunler:
+  - baumit-karo-yapistiricilari-ve-derz
   - baumit-bianco-beyaz
   - baumit-flex-uni
   - baumit-flexo
@@ -55,3 +60,17 @@ Büyük ebatlı ve su emmesi düşük (porselen, granit) karolarda yapışma gü
 
 ## Nasıl uygulanır
 Alt yüzey temiz, kuru, sağlam ve donmamış olmalıdır. Yapıştırıcı taraklı mala ile yüzeye yayılır, karo yerleştirilip bastırılır; yapıştırıcı kuruduktan sonra derzler doldurulur. Karışım suyu ve bekleme süreleri için torba üzerindeki talimata uyun.
+
+## Baumit kataloğundaki teknik değerler
+- Sınıf: C1
+- Renk: Gri
+- Tüketim: min. 3,0 kg/m²
+- Su karışım oranı: 7,0-7,5 litre/torba
+- Kap ömrü: 6 saat
+- Açık bekletme süresi: 20 dakika
+- Yangına tepki: A1 (EN 13501-1)
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kraft torba
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

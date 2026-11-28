@@ -25,9 +25,14 @@ teknik_ozellikler:
     deger: Fayans, seramik, granit, porselen, doğal taş
   - ozellik: ambalaj
     deger: 25 kg torba
+  - ozellik: sarfiyat
+    deger: min. 3,0 kg/m²
+  - ozellik: yangin-sinifi
+    deger: A1 (EN 13501-1)
 olculer:
   - 25 kg torba
 ilgili_urunler:
+  - baumit-karo-yapistiricilari-ve-derz
   - baumit-premium-fuga-standart-ve-silikonlu
   - baumit-protect-2k-tam-yari-elastik
   - baumit-basic
@@ -67,3 +72,18 @@ Tüm yapılarda iç ve dış mekânda, zeminde ve duvarda; fayans, seramik, gran
 - **Flex Uni:** iç ve dış mekân; granit, porselen ve doğal taş gibi su emmesi düşük karolar; fayans üstü fayans.
 
 Büyük ebatlı ve su emmesi düşük (porselen, granit) karolarda yapışma gücü daha yüksek C2 sınıfı bir yapıştırıcı tercih edilmelidir. TS EN 12004'e göre C1 en az 0,5 N/mm², C2 en az 1,0 N/mm² yapışma dayanımı demektir; T kayması azaltılmış, E açık bekleme süresi uzatılmış, S1/S2 esnek yapıştırıcıyı gösterir.
+
+## Baumit kataloğundaki teknik değerler
+- Sınıf: C2T S1
+- Renk: Gri
+- Tüketim: min. 3,0 kg/m²
+- Su karışım oranı: 7,0-7,5 litre/torba
+- Kap ömrü: 6 saat
+- Açık bekletme süresi: 20 dakika
+- Esneklik: 2,5 mm – 5,0 mm (S1 - TS EN 12002)
+- Yangına tepki: A1 (EN 13501-1)
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kraft torba
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

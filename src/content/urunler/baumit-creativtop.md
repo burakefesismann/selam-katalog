@@ -23,9 +23,12 @@ teknik_ozellikler:
     deger: İç ve dış cephe
   - ozellik: ambalaj
     deger: 25 kg
+  - ozellik: sarfiyat
+    deger: Yaklaşık 2,5 – 6,2 kg/m² (Ürün tipi ve uygulamaya göre)
 olculer:
   - 25 kg
 ilgili_urunler:
+  - baumit-dekoratif-son-kat-kaplamalar
   - baumit-uni-primer-dis-cephe-astari
   - baumit-classico-dekoratif-kaplamalar
 kaynak_sayfalar:
@@ -45,3 +48,12 @@ Yaratıcı iç ve dış cephe tasarımlarında; mantolama sistemleri ve sıvalar
 - Özel dolgusu sayesinde yağmur, sis ve yoğuşmadan sonra hızlı kurur
 - Hava koşullarına dayanıklı
 - Uygulamadan önce Baumit Uni Primer önerilir
+
+## Baumit kataloğundaki teknik değerler
+- Tüketim: Yaklaşık 2,5 – 6,2 kg/m² (Ürün tipi ve uygulamaya göre)
+- Su karışım oranı: Kova ağırlığının maksimum %10’u kadar
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kova
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

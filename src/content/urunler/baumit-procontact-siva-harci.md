@@ -19,9 +19,14 @@ teknik_ozellikler:
     deger: Tüm ısı yalıtım levhaları, XPS subasman levhaları
   - ozellik: ambalaj
     deger: 25 kg torba
+  - ozellik: sarfiyat
+    deger: 4,0 - 5,0 kg/m² (Yapıştırma veya sıva)
+  - ozellik: yangin-sinifi
+    deger: A1 (EN 13501-1)
 olculer:
   - 25 kg torba
 ilgili_urunler:
+  - baumit-mantolama-yapistirma-ve-siva-harclari
   - baumit-startherm-karbonlu-eps
   - baumit-duofix-yalitim-yapistirma-harci
   - baumit-duocontact-yapistirma-ve-siva-harci
@@ -48,3 +53,16 @@ Dış cephe ısı yalıtımında yalıtım levhalarının duvara yapıştırılm
 4. Donatı katı: ProContact içine gömülen StarTex file
 5. Astar: Uni Primer
 6. Son kat: Classico, CreativTop gibi dekoratif kaplama
+
+## Baumit kataloğundaki teknik değerler
+- Renk: Gri
+- Tüketim: 4,0 - 5,0 kg/m² (Yapıştırma veya sıva)
+- Su karışım oranı: 5,5-6 litre/torba
+- Kullanım süresi: 120 dakika (Kovada bekleme)
+- Basınç mukavemeti: ≥ 12 N/mm² (EN 1015-11)
+- Yangına tepki: A1 (EN 13501-1)
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kraft torba
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

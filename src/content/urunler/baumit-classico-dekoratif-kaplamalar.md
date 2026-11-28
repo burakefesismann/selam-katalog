@@ -33,6 +33,7 @@ olculer:
   - Classico Special 2 mm, 25 kg
   - Classico Special Rille (çizgi doku), 25 kg
 ilgili_urunler:
+  - baumit-dekoratif-son-kat-kaplamalar
   - baumit-uni-primer-dis-cephe-astari
   - baumit-creativtop
   - baumit-procontact-siva-harci
@@ -57,3 +58,26 @@ Dış cephe ısı yalıtım sistemlerinin (mantolama) ve hazır sıvaların üze
 - Polimer takviyeli, yüksek su iticilik
 - Nefes alma kabiliyeti geliştirilmiş mineral yapı
 - Uygulamadan önce yüzeye Baumit Uni Primer sürülmesi önerilir
+
+## Baumit kataloğundaki teknik değerler
+**Classico Special** (Dekoratif Kaplama)
+- Renk: Beyaz
+- Tüketim: Yaklaşık 2,5 kg/m²
+- Su karışım oranı: 5,5-6 litre/torba
+- Basınç mukavemeti: CS IV (TS EN 1015-11)
+- Yangına tepki: A1 (TS EN 13501-1)
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kraft torba
+
+**Classico Fine** (İnce Dekoratif Kaplama)
+- Renk: Beyaz
+- Tüketim: Yaklaşık 2,3 kg/m²
+- Su karışım oranı: 5,0-6,0 litre/torba
+- Basınç mukavemeti: CS IV (TS EN 1015-11)
+- Yangına tepki: A1 (TS EN 13501-1)
+- Uygulama sonrası sıcaklık dayanımı: (-30°C) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg kraft torba
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

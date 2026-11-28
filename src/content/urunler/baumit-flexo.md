@@ -11,6 +11,7 @@ teknik_ozellikler:
 olculer:
   - 25 kg torba
 ilgili_urunler:
+  - baumit-karo-yapistiricilari-ve-derz
   - baumit-basic
   - baumit-bianco-beyaz
   - baumit-flex-uni

@@ -33,6 +33,7 @@ olculer:
   - "Tam elastik: 20+10 kg set"
   - "Yarı elastik: 20+5 kg set"
 ilgili_urunler:
+  - baumit-su-yalitimi
   - baumit-flex-uni
   - baumit-premium-fuga-standart-ve-silikonlu
 kaynak_sayfalar:
@@ -63,3 +64,20 @@ Kararsız kalırsanız yüzeyi ve kullanım yerini bize anlatın, birlikte seçe
 
 ## Nasıl uygulanır
 Baumit'in banyo rehberindeki sıra: alt yüzey hazırlığı ve astar → gerekiyorsa eğim şapı → suya doğrudan maruz kalan yüzeylere Protect 2K / 2K Elastic → köşe ve birleşimlere sızdırmazlık bandı → seramik yapıştırıcı → derz dolgusu. İki bileşen, ambalajdaki oranlarda karıştırılarak kullanılır.
+
+## Baumit kataloğundaki teknik değerler
+**Protect 2k** (Çift Bileşenli Su Yalıtım Malzemesi)
+- Renk: Gri
+- Tüketim: Yaklaşık 1,5 kg/m² (1 mm uygulama için)
+- Yangına tepki: B s1 d0
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 25 kg set
+
+**Protect 2k Elastic** (Çift Bileşenli Su Yalıtım Malzemesi)
+- Renk: Gri
+- Tüketim: Yaklaşık 1,5 kg/m² (1 mm uygulama için)
+- Yangına tepki: C s1 d0
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 30 kg set
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

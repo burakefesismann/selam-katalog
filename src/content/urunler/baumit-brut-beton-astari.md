@@ -19,10 +19,13 @@ teknik_ozellikler:
     deger: Organik esaslı, solvent içermez
   - ozellik: ambalaj
     deger: 5 kg, 12 kg
+  - ozellik: sarfiyat
+    deger: Yaklaşık 0,25 kg/m²
 olculer:
   - 5 kg
   - 12 kg
 ilgili_urunler:
+  - baumit-ic-mekan-astarlari
   - baumit-ionit-finish-saten-alci
 kaynak_sayfalar:
   - https://baumit.com.tr/products/ic-cephe-sivalari/alt-yuzey-hazirligi/baumit-betonkontakt
@@ -41,3 +44,12 @@ Kullanıma hazırdır; temiz ve tozsuz yüzeye rulo ile sürülür, kuruduktan s
 
 ## Dikkat
 Islak hacimlerde kullanıma uygun değildir (üretici bilgisi).
+
+## Baumit kataloğundaki teknik değerler
+- Renk: Pembe
+- Tüketim: Yaklaşık 0,25 kg/m²
+- Uygulama sonrası sıcaklık dayanımı: (-30°) – (+80°C)
+- Raf ömrü: Açılmamış ambalajında ve kuru ortamda 12 ay
+- Ambalaj: 20 kg kova
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.

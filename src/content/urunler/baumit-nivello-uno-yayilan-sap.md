@@ -29,6 +29,7 @@ teknik_ozellikler:
 olculer:
   - 25 kg torba
 ilgili_urunler:
+  - baumit-sap-ve-zemin
   - baumit-flex-uni
   - baumit-basic
 kaynak_sayfalar:

@@ -17,12 +17,17 @@ teknik_ozellikler:
     deger: Isı yalıtım levhası (grafit katkılı EPS)
   - ozellik: levha-kalinligi
     deger: 2 / 3 / 4 / 5
+  - ozellik: isil-iletkenlik
+    deger: ≤ 0,032 W/mK
+  - ozellik: yangin-sinifi
+    deger: E (EN 13501-1)
 olculer:
   - 2 cm
   - 3 cm
   - 4 cm
   - 5 cm
 ilgili_urunler:
+  - baumit-isi-yalitim-levhalari
   - baumit-duofix-yalitim-yapistirma-harci
   - baumit-duocontact-yapistirma-ve-siva-harci
   - baumit-procontact-siva-harci
@@ -46,3 +51,12 @@ Grafit katkısı levhanın ısı yalıtım gücünü artırır; Baumit'e göre g
 
 ## Kalınlık seçimi
 Gerekli kalınlık binanın bulunduğu iklim bölgesine ve ısı yalıtım hesabına göre belirlenir. Projenizdeki değeri bize sorabilirsiniz.
+
+## Baumit kataloğundaki teknik değerler
+- Renk: Gri
+- Isıl iletkenlik katsayısı: ≤ 0,032 W/mK
+- Plaka boyutlar: 500 mm x 1000 mm
+- Plaka kalınlığı: 20 – 200 mm
+- Yangın sınıfı: E (EN 13501-1)
+
+Değerler Baumit Türkiye ürün kataloğundandır; uygulama koşulları için ürünün teknik bilgi föyüne bakılmalıdır.
