@@ -21,6 +21,7 @@ olculer:
   - Söve 12 cm
   - Profil 30x30
 ilgili_urunler:
+  - tesay-alci-ve-siva-kose-profilleri
   - baumit-procontact-siva-harci
   - weber-dress-ince-siva
   - mala-ispatula-ve-siva-aletleri

@@ -1,6 +1,6 @@
 # Tesay Bu + Işık — taslak (F6.4p)
 
-> Durum: **ONAY BEKLİYOR.** Kaynaklar: Tesay Bu 2026-1 yapı malzemeleri fiyat listesi (42 s., TARANMIŞ — metin yok; OCR gerekir,
+> Durum: **İŞLENDİ (F6.4p, 2026-11-28). Kullanıcı: Tesay Bu fayans & bordür, merdiven-geçiş-süpürgelik, alçı/sıva köşe; Işık mağazada YOK.** Kaynaklar: Tesay Bu 2026-1 yapı malzemeleri fiyat listesi (42 s., TARANMIŞ — metin yok; OCR gerekir,
 > fiyat sütunu konumla dışarıda bırakılır) · Işık PVC ürün kataloğu (52 s., metinli). Fiyat alınmaz. İkisi de sitede tanımlı değil.
 > Mevcut ortak kartlar: Seramik & Parke Bitiş/Köşe Profilleri (markasız), Sıva-Alçı & Köşe Profilleri (Master).
 

@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4p Tesay Bu + Işık — taslak → onay → kartlar
+- Aktif görev: yok (F6.4p bitti) → sıradaki F6.4t Marshall
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4p — Tesay Bu + Işık (profiller)** (tesay/ + isik/). Ardından F6.4t Marshall, F6.4u Onduline…
+- **F6.4t — Marshall** (marshall/fiyat-listesi-2018). Ardından F6.4u Onduline, F6.4v Yurtbay…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -431,6 +431,16 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Tesay Bu notları (F6.4p)
+- Liste TARANMIŞ. tesay-ocr.py (scratchpad): sayfa 220 dpi; ilk OCR yalnız "KOD" satırındaki "FİYAT" başlığının x'ini bulmak için,
+  sonra görüntü o x'in SOLUNDAN kırpılıp yeniden OCR'lanır → fiyatlar okunan metne hiç girmez (tek sayfalarda kenar şeridi solda;
+  "fiyat listesi" yazısı yanlış eşleşmesin diye KOD satırı şartı). PowerShell çıktısı UTF-8'e zorlanır, OCR'a tam yol verilir.
+- tesay-satir.cjs: kod sütunundaki kodlar → satır bandı → sütunlara dağıtım (satır içi kelimeler satırlara gruplanıp x'e göre).
+  f64p-satir.cjs temizleyici: kodda O/0, I/1 düzeltmesi (kardeş kodlara göre), renk ara başlıkları bölüm sayılmaz, koddaki rakamla
+  çelişen ölçü silinir (OCR satır kayması). 3 kart: fayans & bordür (320), merdiven-geçiş-süpürgelik (102), alçı/sıva köşe (55).
+  Kartlarda "OCR ile okunmuştur, kodu teyit edin" notu. Işık alınmadı (kullanıcı). Yeni marka tesay.yaml (web tesay.com.tr).
+- Görseller tesay.com.tr/images/original — üretici filigranlı ("TESAY BU") olanlar alınmadı; filigransız uygulama/ürün görselleri.
+
 ## Dekor / İstanbul Fırça notları (F6.4o)
 - kodlu-tablo.py (scratchpad, genel): "Kod/KODU/ÜRÜN" başlıklı tablolar; "Fiyat/FIYATI" başlığının sağı okunmaz. Birleşik "Malzeme" hücresi
   alt alta parçalar birleştirilip en yakın satırlara dağıtılır (yoksa "Paslanmaz / Çelik" bölünüyordu).
@@ -623,6 +633,7 @@
 | 2026-11-28 | F6.4m | İzocam 3 kart kodlu tabloya döndü: camyünü çatı şilteleri (25), taşyünü ara bölme & bina levhaları (60), dış cephe & mantolama levhaları (60) | F6.4m |
 | 2026-11-28 | F6.4n | İzeltaş 4 kart (kodlu): pense-yan keski-kargaburun-kerpeten (67), kontrol kalemleri (5), kurbağacık (6), çekiç-keser-keskiler (49); 10 katalog görseli | F6.4n |
 | 2026-11-28 | F6.4o | Dekor 4 kart (ıspatula 114, mala-tarak 322, metre-terazi 36, iş ayakkabısı 89) + İstanbul Fırça yeni marka 2 kart (boya fırçası 90, temizlik 129); 12 katalog görseli | F6.4o |
+| 2026-11-28 | F6.4p | Tesay Bu yeni marka 3 kart (OCR, fiyat sütunu kırpılarak): fayans & bordür (320), merdiven-geçiş-süpürgelik (102), alçı/sıva köşe (55); 5 tesay.com.tr görseli; Işık yok | F6.4p |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

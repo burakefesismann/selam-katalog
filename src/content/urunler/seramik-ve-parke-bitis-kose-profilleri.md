@@ -25,6 +25,8 @@ olculer:
   - LED ve parke Z profili 2,70 m
   - Derz artısı 2 / 3 / 4 mm
 ilgili_urunler:
+  - tesay-fayans-ve-bordur-profilleri
+  - tesay-merdiven-gecis-ve-supurgelik-profilleri
   - seramik-seviye-tesviye-sistemi
   - yurtbay-seramik-duvar-fayansi-ve-dekorlar
   - sika-mastik-ve-silikonlar-sikaflex-sikacryl-sikasil
