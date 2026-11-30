@@ -225,6 +225,17 @@ collections:
       - { label: Logonun kaynak adresi, name: logo_kaynak_url, widget: string, required: false, pattern: ['^https?://.+', 'https:// ile başlamalı'] }
       - { label: Büyük tanıtım görseli, name: one_cikan_gorsel, widget: image, choose_url: false, required: false, hint: 'Marka sayfasının ve PDF marka açılışının büyük görseli (ambiyans/ürün fotoğrafı).' }
       - { label: Web sitesi, name: web_sitesi, widget: string, required: false, pattern: ['^https?://.+', 'https:// ile başlamalı'] }
+      - label: Belgeler
+        name: belgeler
+        widget: list
+        required: false
+        label_singular: Belge
+        summary: '{{fields.ad}}'
+        hint: Kalite belgeleri (TSE, ISO, CE…). Marka sayfasında web sitesinin yanında link olarak görünür. Adres üreticinin resmi sitesinden olmalı.
+        fields:
+          - { label: Belge adı, name: ad, widget: string, hint: 'Kısa. Ör: TSE Belgesi, ISO 9001, CE Belgesi' }
+          - { label: Belge adresi, name: url, widget: string, hint: 'PDF ya da belge sayfası. Ör: https://www.firat.com/belgeler/tse.pdf', pattern: ['^https?://.+', 'https:// ile başlamalı'] }
+          - { label: Son geçerlilik tarihi, name: gecerlilik, widget: datetime, type: date, format: 'YYYY-MM-DD', required: false, hint: 'Belgenin üzerindeki "son geçerlilik tarihi". Bu tarih geçince belge sitede gizlenir. Süresiz belgede boş bırak.' }
       - label: Sıra
         name: sira
         widget: number

@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.7a — marka belgeleri altyapısı + büyük markalar
+- Aktif görev: yok (F6.7a bitti) — sıradaki F6.7b (yapı/tesisat markalarının belgeleri)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,8 +173,8 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- Açık işlerin hepsi kullanıcı kararı bekliyor → /devam'da SOR: F6.7 marka belgeleri (kullanıcı "sıraya koy, bekle"), F6.4z askıdaki
-  markalar, F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
+- F6.7b marka belgeleri (yapı/tesisat markaları), sonra F6.7c. Diğer açık işler kullanıcı kararı bekliyor: F6.4z askıdaki markalar,
+  F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -457,6 +457,20 @@
 - F6.5e: kalan 281 kartın 1. görseli (marka sırasıyla, 28'li 10 kontakt sayfası) gözden geçirildi. Tek hata: Sprey Boyalar (Master)
   kartında Napron kutusu → Akyüz kataloğu s.66 gömülü Master akrilik sprey boya (243×756, K14). Bilerek bırakılanlar: KAS su sayacı
   kartında "ista" sayaç (ürünün kaynağı ista, mağaza listesinde marka yok), polietilen depoda "ERA" (markasız kart).
+- F6.7a (2026-11-30): markalar > `belgeler[] {ad, url, gecerlilik?}`; marka sayfasında web sitesinin altında "Belgeler" listesi
+  (PDF → belge ikonu, sayfa → dış link ikonu). `gecerliBelgeler()` (katalog.ts) son geçerlilik tarihi geçmiş belgeyi DERLEMEDE gizler
+  (site her push'ta derlenir). Yöntem: üreticinin belge sayfası → PDF'leri indir → tarihleri oku (metinli PDF'de pymupdf, taranmışta
+  gözle) → süresi geçmişi KOYMA. Belgeler kopyalanmaz, üreticinin adresine link verilir.
+  - Süresi geçtiği için konmadı (üretici sitesi eski belgeyi gösteriyor): Fırat PPRC boru (10.2026), perde rayı (2016); ECA Çift Yıldız
+    musluk, su/doğalgaz küresel vana, radyatör ve termostatik vana, panel radyatör, basınç düşürücü, hava atıcı, filtre, flatör,
+    kollektör (TSE), emniyet ventili CE; Serel TS EN 997 klozet, rezervuarlar; Baumit alçı sıvalar; İzocam taşyünü TSE; Sika ISO 14001/45001
+    (2.12.2026). Üretici yenisini yükleyince eklenir — F6.7c sonunda bu sayfalara bir daha bak.
+  - Yakında bitecek (tarih girildi, kendiliğinden gizlenir): ECA Çift Yıldız batarya 3.12, şiber 5.12, fotoselli 20.12; Fırat tünel
+    drenaj 12.12, yağmur oluğu 31.12; Marshall ISO'lar 31.12.2026.
+  - Bulunamadı: KAS (kas.com.tr Cloudflare ile otomatik erişimi engelliyor — kullanıcı tarayıcıdan belge sayfası adresini verebilir),
+    Filli Boya ve Fawori (Betek; sitede yalnız "ISO 9001, 10002, 14001… belgelerine sahiptir" yazısı var, belge dosyası yok).
+  - TSE'nin e-imzalı PDF'leri (başında imza zarfı var, %PDF 72. baytta) Chrome/Edge ve MuPDF'te açılıyor; üretici sitesindeki dosyanın aynısı.
+  - F6.7b için: MBT (MBCC) ISO 9001/14001 belgeleri Sika sertifikalar sayfasında ("ISO 9001 MBCC", "ISO 14001 MBCC").
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -744,6 +758,7 @@
 | 2026-11-30 | F6.5c | Eski kataloglar tarandı: Serel klozet kapakları → resmi Irmak Slim / Pelin Slim (K14); diğerlerinde daha iyi görsel yok (mağaza fotoğrafı listesi); F6.5 tamam | F6.5c |
 | 2026-11-30 | F6.5d | Kullanıcı turu: Gediz mavi çizgili, SikaBond-181 Sika TR ambalajı; MonoPlug ve Tinerler yanlış ürün görselleri kaldırıldı; Fırat + Sika tüm kartlar kontrol | F6.5d |
 | 2026-11-30 | F6.5e | Görsel turu: 281 kartın ana görseli kontrol edildi; Sprey Boyalar Napron → Master (Akyüz kataloğu) | F6.5e |
+| 2026-11-30 | F6.7a | Marka belgeleri: şema + panel + marka sayfası; 7 markaya 75 belge (süresi geçmiş 17 belge konmadı) | F6.7a |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

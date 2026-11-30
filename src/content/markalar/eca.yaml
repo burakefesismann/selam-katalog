@@ -14,3 +14,35 @@ web_sitesi: https://eca.com.tr
 sira: 20
 logo: /src/assets/markalar/eca.webp
 logo_kaynak_url: https://eca.com.tr/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://eca.com.tr/storage/documents/7181461741694819.pdf
+    gecerlilik: 2027-07-09
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://eca.com.tr/storage/documents/2260691741694863.pdf
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://eca.com.tr/storage/documents/6119451741698744.pdf
+  - ad: ISO 50001 Enerji Yönetimi
+    url: https://eca.com.tr/storage/documents/2802861792059062.pdf
+  - ad: ISO 46001 Su Verimliliği
+    url: https://eca.com.tr/storage/documents/8080541792059170.pdf
+  - ad: TSE Çift Yıldız – Bataryalar
+    url: https://eca.com.tr/storage/documents/2845501769496608.pdf
+    gecerlilik: 2026-12-03
+  - ad: TSE – Çift Kumandalı Armatür ve Musluklar
+    url: https://eca.com.tr/storage/documents/7652981792058543.pdf
+    gecerlilik: 2027-07-15
+  - ad: TSE – Fotoselli Bataryalar
+    url: https://eca.com.tr/storage/documents/9224171767608483.pdf
+    gecerlilik: 2026-12-20
+  - ad: TSE – Ankastre Ara Kesme Valfleri
+    url: https://eca.com.tr/storage/documents/7575451792736774.pdf
+    gecerlilik: 2027-10-24
+  - ad: TSE – Çekvalfler
+    url: https://eca.com.tr/storage/documents/8299121770272762.pdf
+    gecerlilik: 2027-01-06
+  - ad: TSE – Şiber Vanalar
+    url: https://eca.com.tr/storage/documents/8962651775123764.pdf
+    gecerlilik: 2026-12-05
+  - ad: Tüm belgeler
+    url: https://eca.com.tr/belgeler/eca-armaturler

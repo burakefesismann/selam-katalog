@@ -140,6 +140,8 @@ Kullanıcı `/devam` yazarsa bu adımlar + sıradaki görev yapılır. Diğer ko
   ile AÇIKÇA verilir (yoksa Pagefind sayfadaki ilk görseli ve alt metnini alır → yanlış eşleşmeler).
 - Test tuzağı: headless Edge + `--virtual-time-budget` Pagefind worker'ını ve `debouncedSearch`'ü bitirmiyor;
   önizleme sunucusu uzun açık kalınca da garipleşebiliyor → şüphede sunucuyu yeniden başlat, yeni profil kullan.
+- Marka belgeleri (F6.7): markalar > `belgeler[] {ad, url, gecerlilik?}` — üreticinin resmi adresine link (kopyalanmaz). Eklemeden önce
+  belgenin son geçerlilik tarihine bak; geçmişse koyma, tarihi `gecerlilik`e yaz (`gecerliBelgeler()` geçeni derlemede gizler).
 - Slug üretimi: `src/lib/slug.ts` → `slugify()` (Türkçe karakter dönüşümü).
 - Tailwind v4: ayar dosyası yok, tema `src/styles/global.css` içinde `@theme` ile tanımlı (F2.1).
 - Tasarım sistemi (F2.1): renkler `turuncu` #ef7f1a · `turuncu-koyu` #a8520c · `turuncu-acik` · `antrasit` #2b2a29 ·

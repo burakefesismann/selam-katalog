@@ -13,3 +13,43 @@ web_sitesi: https://eca.com.tr/yapi/seramik-saglik-gerecleri
 sira: 25
 logo: /src/assets/markalar/serel.webp
 logo_kaynak_url: https://eca.com.tr/
+belgeler:
+  - ad: TSE Çift Yıldız – Klozetler
+    url: https://eca.com.tr/storage/documents/8993481774431514.pdf
+    gecerlilik: 2027-03-04
+  - ad: TSE Çift Yıldız – Lavabolar
+    url: https://eca.com.tr/storage/documents/1986131777275181.pdf
+    gecerlilik: 2027-03-12
+  - ad: TSE – Lavabolar
+    url: https://eca.com.tr/storage/documents/5246501788964396.pdf
+    gecerlilik: 2027-08-15
+  - ad: TSE – Gömme Rezervuar
+    url: https://eca.com.tr/storage/documents/1251761785764834.pdf
+    gecerlilik: 2027-08-03
+  - ad: TSE – Rezervuar İç Takımı
+    url: https://eca.com.tr/storage/documents/1883671789976218.pdf
+    gecerlilik: 2027-09-04
+  - ad: TSE – Klozet Kapağı
+    url: https://eca.com.tr/storage/documents/2411611789976141.pdf
+    gecerlilik: 2027-09-04
+  - ad: TSE – Pisuvarlar
+    url: https://eca.com.tr/storage/documents/2039301788964242.pdf
+    gecerlilik: 2027-08-15
+  - ad: TSE – Hela Taşları
+    url: https://eca.com.tr/storage/documents/5722261788963764.pdf
+    gecerlilik: 2027-09-07
+  - ad: Hijyen Belgesi
+    url: https://eca.com.tr/storage/documents/4033771771057961.pdf
+    gecerlilik: 2027-01-05
+  - ad: Garanti – Seramik Sağlık Gereçleri
+    url: https://eca.com.tr/storage/documents/3249451781678826.pdf
+  - ad: Garanti – Rezervuar İç Takımları
+    url: https://eca.com.tr/storage/documents/4701081781678789.pdf
+  - ad: Garanti – Plastik Klozet Kapakları
+    url: https://eca.com.tr/storage/documents/3707631781678736.pdf
+  - ad: Garanti – Duroplast Klozet Kapakları
+    url: https://eca.com.tr/storage/documents/6592691781678519.pdf
+  - ad: Garanti – Pisuvarlar
+    url: https://eca.com.tr/storage/documents/7105951781678696.pdf
+  - ad: Tüm belgeler
+    url: https://eca.com.tr/belgeler/serel/sertifikalar

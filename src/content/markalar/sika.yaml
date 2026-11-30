@@ -15,3 +15,9 @@ web_sitesi: https://tur.sika.com
 sira: 80
 logo: /src/assets/markalar/sika.webp
 logo_kaynak_url: https://tur.sika.com/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://tur.sika.com/dam/dms/tr01/k/Sika%20Yap%C4%B1%20ISO%209001%20TR%20EN%20Sertifikalar%C4%B1.pdf
+    gecerlilik: 2029-09-21
+  - ad: Tüm belgeler
+    url: https://tur.sika.com/tr/hakkimizda/sertifikalar.html

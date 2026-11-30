@@ -16,3 +16,59 @@ sira: 10
 logo: /src/assets/markalar/firat.webp
 logo_kaynak_url: https://www.firat.com/
 slug: firat
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.firat.com/cmsfiles/certificates/iso-9001.pdf
+    gecerlilik: 2029-06-23
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.firat.com/cmsfiles/certificates/iso-14001-cevre-yonetim-sistemi-belgesi.pdf
+    gecerlilik: 2027-07-10
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://www.firat.com/cmsfiles/certificates/iso-45001-is-sagligi-ve-guvenligi-1.pdf
+    gecerlilik: 2027-07-09
+  - ad: ISO 50001 Enerji Yönetimi
+    url: https://www.firat.com/cmsfiles/certificates/iso-50001-3.pdf
+    gecerlilik: 2027-09-10
+  - ad: ISO 10002 Müşteri Memnuniyeti
+    url: https://www.firat.com/cmsfiles/certificates/tse-iso-10002-3.pdf
+  - ad: TSE – PPRC Ek Parçalar
+    url: https://www.firat.com/cmsfiles/certificates/ts-iso-15874-3-pp-boru-ek-parcalari.pdf
+    gecerlilik: 2027-10-26
+  - ad: TSE – Kompozit Borular
+    url: https://www.firat.com/cmsfiles/certificates/ts-13715-firat-kompozit-borular.pdf
+    gecerlilik: 2027-07-12
+  - ad: TSE – PVC Atık Su Boru ve Ek Parçaları
+    url: https://www.firat.com/cmsfiles/certificates/ts-1329-1-a1-pvc-boru-ve-ek-parcalari-1.pdf
+    gecerlilik: 2027-04-20
+  - ad: TSE – Residence Sessiz Boru
+    url: https://www.firat.com/cmsfiles/certificates/ts-en-1329-1-pvc-residence-3-5mm-boru-ve-ek-parca-1.pdf
+    gecerlilik: 2027-11-10
+  - ad: TSE – PE100 Borular
+    url: https://www.firat.com/cmsfiles/certificates/ts-en-12201-2-a1-pe-borular-1.pdf
+    gecerlilik: 2027-09-04
+  - ad: TSE – PE Ek Parçalar
+    url: https://www.firat.com/cmsfiles/certificates/ts-en-12201-2-a1-pe-ek-parcalar-1.pdf
+    gecerlilik: 2027-09-04
+  - ad: TSE – Triplex Boru ve Ek Parçaları
+    url: https://www.firat.com/cmsfiles/certificates/ts-13476-3-a1-triplex-boru-ve-ek-parcalari.pdf
+    gecerlilik: 2027-06-22
+  - ad: TSE – Drenaj Boruları
+    url: https://www.firat.com/cmsfiles/certificates/ts-9128-drenaj-borulari.pdf
+    gecerlilik: 2027-04-24
+  - ad: TSE – Tünel Tipi Drenaj Boruları
+    url: https://www.firat.com/cmsfiles/certificates/ts-13492-tunel-tipi-drenaj-borulari-ve-ek-parcalari-1.pdf
+    gecerlilik: 2026-12-12
+  - ad: TSE – PE-RT Yerden Isıtma Borusu
+    url: https://www.firat.com/cmsfiles/certificates/pert-boru-tse-22391-2.pdf
+    gecerlilik: 2027-09-13
+  - ad: TSE – Kollektörler
+    url: https://www.firat.com/cmsfiles/certificates/tsek-534-kollektor.pdf
+    gecerlilik: 2027-05-16
+  - ad: TSE – Küresel Vanalar
+    url: https://www.firat.com/cmsfiles/certificates/tsek-14419-kuresel-vanalar-1.pdf
+    gecerlilik: 2027-04-28
+  - ad: TSE – Yağmur Olukları
+    url: https://www.firat.com/cmsfiles/certificates/ts-607-yagmur-oluklari-ve-ekleme-parcalari.pdf
+    gecerlilik: 2026-12-31
+  - ad: Tüm belgeler
+    url: https://www.firat.com/urunler/kalite-belgeleri-teknik-dokumanlar

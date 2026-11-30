@@ -15,3 +15,46 @@ sira: 70
 logo: /src/assets/markalar/baumit.svg
 logo_kaynak_url: https://baumit.com.tr/
 slug: baumit
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://baumit.com.tr/files/tr/BAUMI--T-9.pdf
+    gecerlilik: 2027-06-25
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://baumit.com.tr/files/tr/BAUMI--T-14.pdf
+    gecerlilik: 2027-06-25
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://baumit.com.tr/files/tr/BAUMI--T-45.pdf
+    gecerlilik: 2027-06-25
+  - ad: ISO 10002 Müşteri Memnuniyeti
+    url: https://baumit.com.tr/files/tr/BAUMI--T-10002.pdf
+    gecerlilik: 2027-06-25
+  - ad: TSE – Karo Yapıştırıcılar
+    url: https://baumit.com.tr/files/tr/2_TSE_EN_12004_KARO-YAPISTIRICI_200827.pdf
+    gecerlilik: 2027-08-20
+  - ad: TSE – Derz Dolgular
+    url: https://baumit.com.tr/files/tr/5_TS_EN_13888-1_DERZ-DOLGULAR_30-03-2027.pdf
+    gecerlilik: 2027-03-30
+  - ad: TSE – Isı Yalıtım Levhası Yapıştırıcıları
+    url: https://baumit.com.tr/files/tr/3_TSE_13566_ISI_YALITIM_YAPISTIRICI_200827.pdf
+    gecerlilik: 2027-08-20
+  - ad: TSE – Isı Yalıtım Levhası Sıvaları
+    url: https://baumit.com.tr/files/tr/4_TSE_13687_ISI-YALITIM-SIVALARI_09092027.pdf
+    gecerlilik: 2027-09-09
+  - ad: TSE – Sıvalar
+    url: https://baumit.com.tr/files/tr/6_TS-EN-998-1_SIVALAR_290727.pdf
+    gecerlilik: 2027-07-29
+  - ad: TSE – Örgü Harçları
+    url: https://baumit.com.tr/files/tr/7__TS_EN_998-2_ORGU-HARCLARI_200827.pdf
+    gecerlilik: 2027-08-20
+  - ad: TSE – Zemin Şapları
+    url: https://baumit.com.tr/files/tr/9_TS_EN_13813_-ZEMIN_20042027-.pdf
+    gecerlilik: 2027-04-20
+  - ad: TSE – Su Geçirimsizlik Harçları
+    url: https://baumit.com.tr/files/tr/10_TS_EN_14891_PROTECT-2K-ELASTIC_200827.pdf
+    gecerlilik: 2027-08-20
+  - ad: TSE – Astarlar
+    url: https://baumit.com.tr/files/tr/9_TS_13744_ASTARLAR_111127.pdf
+    gecerlilik: 2027-11-11
+  - ad: TSE – Dekoratif Kaplama ve Boyalar
+    url: https://baumit.com.tr/files/tr/BAUMIT-02-07.pdf
+    gecerlilik: 2027-10-17

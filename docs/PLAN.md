@@ -264,7 +264,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   (TSE, ISO, CE, garanti belgeleri vb.) marka sayfasında, web sitesi linkinin yanında link gibi sıralanır; tıklayınca belge açılır.
   Belgeler markaların resmi sitelerinden bulunur (PDF/sayfa linki). Şema: markalar > `belgeler[]` {ad, url} + panel alanı.
   Kullanıcı 2026-11-30 "başlayalım". ~45 markanın sitesi var → üç parça:
-  - [ ] F6.7a Altyapı (şema, panel, marka sayfasında belge linkleri, ICERIK-SEMASI) + büyük markalar: Fırat, ECA, Serel, KAS,
+  - [x] F6.7a (75 belge: Fırat 19, ECA 12, Serel 15, Baumit 14, Sika 2, Marshall 3, İzocam 10; KAS/Filli/Fawori bulunamadı) Altyapı (şema, panel, marka sayfasında belge linkleri, ICERIK-SEMASI) + büyük markalar: Fırat, ECA, Serel, KAS,
     Filli, Baumit, Sika, Fawori, Marshall, İzocam
   - [ ] F6.7b Yapı/tesisat markaları: Aryak, Tesay, Candan, Onduline, Weber, MBT, BTM, UKS, Poelsan, Sumak, Baymak, Teknopomp,
     Türkoğlu, Selsil

@@ -13,3 +13,13 @@ web_sitesi: https://www.marshallboya.com/tr
 sira: 110
 logo: /src/assets/markalar/marshall.webp
 logo_kaynak_url: https://www.marshallboya.com/tr
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.marshallboya.com/content/dam/akzonobel-flourish/marshall/turkey/tu/hakk%C4%B1m%C4%B1zda/24-global_iso-9001-kalite-yonetim-sistemi-belgesi.pdf
+    gecerlilik: 2026-12-31
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.marshallboya.com/content/dam/akzonobel-flourish/marshall/turkey/tu/hakk%C4%B1m%C4%B1zda/24-global-iso-1400-cevre-yonetim-sistemi-belgesi.pdf
+    gecerlilik: 2026-12-31
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://www.marshallboya.com/content/dam/akzonobel-flourish/marshall/turkey/tu/hakk%C4%B1m%C4%B1zda/24-global_iso450-is-salgligi-ve-guvenligi-yonetim-sistemi.pdf
+    gecerlilik: 2026-12-31

@@ -13,3 +13,30 @@ web_sitesi: https://www.izocam.com.tr
 sira: 150
 logo: /src/assets/markalar/izocam.svg
 logo_kaynak_url: https://www.izocam.com.tr/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.izocam.com.tr/images/qualitycertificate/kalite-yonetim-sistemi-belgesi299.pdf
+    gecerlilik: 2027-01-21
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.izocam.com.tr/images/qualitycertificate/cevre-yonetim-sistemi-belgesi94.pdf
+    gecerlilik: 2027-01-21
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://www.izocam.com.tr/images/qualitycertificate/is-sagligi-ve-guvenligi-yonetim-sistemi-belgesi487.pdf
+    gecerlilik: 2027-01-21
+  - ad: ISO 50001 Enerji Yönetimi
+    url: https://www.izocam.com.tr/images/qualitycertificate/enerji-yonetim-sistemleri-belgesi732.pdf
+    gecerlilik: 2029-02-22
+  - ad: TSE – Camyünü
+    url: https://www.izocam.com.tr/pdffiles/certificatepdf/TS%20EN%2013162%20-%20CY%20TSE%20BELGES%C4%B0TS%20EN%2013162%20-%20CY%20TSE%20BELGES%C4%B0794.pdf
+    gecerlilik: 2027-04-24
+  - ad: TSE – XPS Levhalar
+    url: https://www.izocam.com.tr/pdffiles/certificatepdf/TS%20EN%2013164%20-%20XPS%20TSE%20BELGES%C4%B0TS%20EN%2013164%20-%20XPS%20TSE%20BELGES%C4%B0295.pdf
+    gecerlilik: 2027-07-16
+  - ad: CE – Camyünü
+    url: https://www.izocam.com.tr/pdffiles/certificatepdf/EN%2013162%20CY%20CE%20Belgesi13162858.pdf
+  - ad: CE – Taşyünü
+    url: https://www.izocam.com.tr/pdffiles/certificatepdf/TS%20EN%2013162%20CE%20TA%C5%9EY%C3%9CN%C3%9C13162%20311.pdf
+  - ad: EUCEB – Camyünü
+    url: https://www.izocam.com.tr/pdffiles/certificatepdf/EUCEB%20CYEUCEB%20CY311.pdf
+  - ad: Tüm belgeler
+    url: https://www.izocam.com.tr/tr/kurumsal/kalite-belgeleri
