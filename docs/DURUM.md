@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.6 bitti) — sıradaki F6.5 görsel yenileme (F6.4z askıda, kullanıcı "en son")
+- Aktif görev: F6.5a Yanlış marka görselleri
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 

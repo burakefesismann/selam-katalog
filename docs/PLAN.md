@@ -242,6 +242,16 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
 - [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
   eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,
   samir/samir-banyo, firat/genel-urun-katalogu, p100-ek-parca, ust-yapi-2022) — içerik değil, yalnız görsel.
+  2026-11-30 tarama: 95 görselin kaynağı markanın resmi sitesi değil (çoğu dağıtıcı = kabul). Alt görevler:
+  - [ ] F6.5a Yanlış marka görselleri: yer-suzgecleri-ve-dus-kanallari (Mesa kartı, Dömark görseli), uks-singil-shingle (Onduline),
+    cukurova-bitumlu-membranlar (Onduline), diger-marka-bataryalar (Foma, KAS görseli), musluklar-diger-markalar (Hazal, KAS),
+    kombi-ve-radyator-aksesuarlari (Fırat, KAS), sifonlar-ve-kadalar (Fırat, ECA), master-panc-delik-testereleri (Bosch),
+    cekic-keser + olcum-aletleri (Master kartı, İzeltaş görseli — kart çok markalı, kontrol)
+  - [ ] F6.5b Satıcı/pazaryeri görselleri → resmi ya da katalog görseli: gural-klozetler, gural-lavabolar, gural-seramik-karolar,
+    mesa-banyo-aksesuarlari, mesa-dus-setleri, marshall-akrikor, marshall-sentetik-tiner, btm ×3, mbt-seramik-astari,
+    weber-dress, weber-yuzey-sertlestirici, tinerler (DYO), polietilen-su-depolari, drenaj-kanallari
+  - [ ] F6.5c K14 büyütülmüş ve "fotoğraf gerekli" listesi → eski kataloglardaki gömülü görseller (Fırat PPRC/PVC/Triplex, Baumit
+    Basic/Flexo/Flex Uni, ECA çekvalf/flatör/basınç düşürücü, KAS Safir/eviye, Serel gömme/kapak, İzocam, Fırat sifon), Ondulikit kaynak_url
 - [x] **F6.6 PDF katalog yeni düzen** — marka bölümleri, sağ sayfada başlama, sağlı-sollu açılım (F3.11 buna katıldı).
   Kullanıcı 2026-11-30: "şu anki format çok kötü, profesyonel, bize yakışır kaliteli bir katalog" → F6.4z askıda, önce bu.
   - [x] F6.6a (tam 284 · kısa ~204 · vitrin ~152 sayfa; K18: üç sürüm, küçük markalar bir arada) Yapı: kendi sayfalayıcımız (JS, A4 sabit sayfalar), marka bölümleri (sol sayfada açılım, çift sayfaya tamamlama →
