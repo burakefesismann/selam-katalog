@@ -4,3 +4,57 @@ logo: /src/assets/markalar/turkoglu.webp
 logo_kaynak_url: https://www.turkogluvana.com/
 web_sitesi: https://www.turkogluvana.com/
 sira: 610
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.turkogluvana.com/files/sertifikalar/ts_en_331./sensoylar_iso_9001_sertifika_2026.pdf
+    gecerlilik: 2027-11-07
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.turkogluvana.com/files/sertifikalar/ts_en_331./sensoylar_iso_14001_sertifika_2026.pdf
+    gecerlilik: 2027-11-07
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://www.turkogluvana.com/files/sertifikalar/ts_en_331./sensoylar_iso_45001_sertifika_2026.pdf
+    gecerlilik: 2027-11-07
+  - ad: TSE – Su Küresel Vanaları
+    url: https://www.turkogluvana.com/files/sertifikalar/ts_en_13828./sensoylar_ts_en_13828_en.pdf
+    gecerlilik: 2027-09-21
+  - ad: TSE – Doğalgaz Küresel Vanaları
+    url: https://www.turkogluvana.com/files/sertifikalar/ts_en_331./ts_en_331.pdf
+    gecerlilik: 2027-08-21
+  - ad: TSE – Endüstriyel Küresel Vanalar
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_en_13547_tr.pdf
+    gecerlilik: 2027-06-02
+  - ad: TSE – Flanşlı Küresel Vanalar
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts314812122026tr.pdf
+    gecerlilik: 2026-12-12
+  - ad: TSE – Sürgülü (Şiber) Vanalar
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_en_12288_tr.pdf
+    gecerlilik: 2027-02-09
+  - ad: TSE – Kelebek Vanalar
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_en_593_tr.pdf
+    gecerlilik: 2027-01-19
+  - ad: TSE – Pislik Tutucular
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_11494_11112026.pdf
+    gecerlilik: 2026-11-11
+  - ad: TSE – Radyatör Vanaları
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_579_tr_1.pdf
+    gecerlilik: 2026-12-31
+  - ad: TSE – Termostatik Radyatör Vanaları
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/tsen_215_tr.pdf
+    gecerlilik: 2026-12-31
+  - ad: TSE – Kollektörler
+    url: https://www.turkogluvana.com/files/sertifikalar/tsek_534_kollektor./tsek_534_kollektor_turkoglu.pdf
+    gecerlilik: 2027-09-22
+  - ad: TSE – Doğalgaz Flex Hortumları
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_en_14800_19022027_tr.pdf
+    gecerlilik: 2027-02-19
+  - ad: TSE – Gaz Hortumları
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_13890_12122026_tr.pdf
+    gecerlilik: 2026-12-12
+  - ad: TSE – Yangın Hortumu Vanaları
+    url: https://www.turkogluvana.com/files/sertifikalar/genel_sertifikalar/ts_12259_12_12_2026_tr.pdf
+    gecerlilik: 2026-12-12
+  - ad: TSE – Yangın Hortumu Kaplinleri
+    url: https://www.turkogluvana.com/files/sertifikalar/ts_12258./ts_12258_turkoglu.pdf
+    gecerlilik: 2027-10-05
+  - ad: Tüm belgeler
+    url: https://www.turkogluvana.com/tr/sertifikalar

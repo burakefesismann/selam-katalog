@@ -113,7 +113,7 @@ const logoKucuk = !data.logo || typeof data.logo === 'string'
                       rel="noopener"
                       class="inline-flex min-h-8 items-center gap-1 font-semibold text-turuncu-koyu hover:underline"
                     >
-                      {/\.pdf($|[?#])/i.test(b.url) ? (
+                      {/\.(pdf|jpe?g|png|webp)($|[?#])/i.test(b.url) ? (
                         <>
                           <FileCheck size={15} aria-hidden="true" class="shrink-0" />
                           {b.ad}

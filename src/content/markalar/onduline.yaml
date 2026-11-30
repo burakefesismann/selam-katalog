@@ -12,3 +12,39 @@ web_sitesi: https://tr.onduline.com
 sira: 160
 logo: /src/assets/markalar/onduline.svg
 logo_kaynak_url: https://tr.onduline.com/
+belgeler:
+  - ad: TSE – Onduline HR
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-06/onduline_hr_tse_9052027.PDF
+    gecerlilik: 2027-05-09
+  - ad: TSE – Onduline Zigana
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-06/zigana_zigana_tile_tse_09052027.PDF
+    gecerlilik: 2027-05-09
+  - ad: TSE – Onduline Armoline
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-11/onduline_armoline_tse_09102027.pdf
+    gecerlilik: 2027-10-09
+  - ad: TSE – Bituline (TS 11758-1)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-06/bituline_11758-1_tse-11042027.pdf
+    gecerlilik: 2027-04-11
+  - ad: TSE – Bituline (TS EN 13707)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2025-11/bituline_13707_tse_25112026.pdf
+    gecerlilik: 2026-11-25
+  - ad: TSE – Bituline (TS EN 13969)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-08/certicate_tse_bituline-13969_15062027.pdf
+    gecerlilik: 2027-06-15
+  - ad: TSE – Bitusmart (TS EN 13707)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-08/certicate_tse_bitusmart_13707_07072027.pdf
+    gecerlilik: 2027-07-07
+  - ad: TSE – Bitusmart (TS EN 13969)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-08/certicate_tse_bitusmart_13969_07072027.pdf
+    gecerlilik: 2027-07-07
+  - ad: TSE – Isoline
+    url: https://tr.onduline.com/sites/onduline_tr/files/2026-04/isoline_tse_14694_08022027.PDF
+    gecerlilik: 2027-02-08
+  - ad: CE – Membranlar (EN 13707)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2025-01/ce-42f-en-13707_prlist.pdf
+  - ad: CE – Membranlar (EN 13969)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2024-10/bituline_ce_43f-en_13969.pdf
+  - ad: CE – Membranlar (EN 14695)
+    url: https://tr.onduline.com/sites/onduline_tr/files/2024-10/bituline_ce_981f-en_14695.pdf
+  - ad: Tüm belgeler
+    url: https://tr.onduline.com/tr/son-kullanici/planning/sertifikalar

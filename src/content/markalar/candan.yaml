@@ -11,3 +11,6 @@ web_sitesi: https://www.candanmakina.com
 sira: 62
 logo: /src/assets/markalar/candan.webp
 logo_kaynak_url: https://www.candanmakina.com/
+belgeler:
+  - ad: Sertifikalar
+    url: https://www.candanmakina.com/tr/certificates

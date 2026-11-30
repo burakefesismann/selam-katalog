@@ -266,7 +266,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   Kullanıcı 2026-11-30 "başlayalım". ~45 markanın sitesi var → üç parça:
   - [x] F6.7a (95 belge, süresi geçmişler dahil — K19: Fırat 21, ECA 24, Serel 17, Baumit 15, Sika 4, Marshall 3, İzocam 11; KAS/Filli/Fawori bulunamadı) Altyapı (şema, panel, marka sayfasında belge linkleri, ICERIK-SEMASI) + büyük markalar: Fırat, ECA, Serel, KAS,
     Filli, Baumit, Sika, Fawori, Marshall, İzocam
-  - [ ] F6.7b Yapı/tesisat markaları: Aryak, Tesay, Candan, Onduline, Weber, MBT, BTM, UKS, Poelsan, Sumak, Baymak, Teknopomp,
+  - [x] F6.7b (87 belge, 10 marka; Aryak/Weber/Baymak/Selsil bulunamadı) Yapı/tesisat markaları: Aryak, Tesay, Candan, Onduline, Weber, MBT, BTM, UKS, Poelsan, Sumak, Baymak, Teknopomp,
     Türkoğlu, Selsil
   - [ ] F6.7c Banyo/hırdavat markaları: Orka, Samir, Stina, Güral, Yurtbay, Visam, Mesa, Domark, İzeltaş, Bosch, Knipex, KL Pro,
     Wonder, Kale Kilit, Yuma, Yapar, İstanbul Fırça, Beybi

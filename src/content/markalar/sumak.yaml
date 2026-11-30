@@ -4,3 +4,31 @@ logo: /src/assets/markalar/sumak.webp
 logo_kaynak_url: https://sumakpompa.com/
 web_sitesi: https://sumakpompa.com/
 sira: 250
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://sumakpompa.com/wp-content/uploads/2024/10/KALITE-YONETIM-SISTEMI-K-Q-TSE-ISO-9001-1.jpg
+  - ad: TSE – Dalgıç Temiz Su Pompaları
+    url: https://sumakpompa.com/wp-content/uploads/2026/05/DALGIC-TEMIZ-SU.jpg
+    gecerlilik: 2027-08-09
+  - ad: TSE – Pis Su Dalgıç Pompaları
+    url: https://sumakpompa.com/wp-content/uploads/2026/11/DALGIC-PIS-SU-ICIN-TS12599-2026-2027.jpg
+  - ad: TSE – Santrifüj Pompalar
+    url: https://sumakpompa.com/wp-content/uploads/2026/05/SANTRIFUJ-POMPALAR.jpg
+    gecerlilik: 2027-08-09
+  - ad: TSE – Sirkülasyon Pompaları
+    url: https://sumakpompa.com/wp-content/uploads/2026/05/FREKANS-KONTROLLU.jpg
+  - ad: TSE – Hidroforlar
+    url: https://sumakpompa.com/wp-content/uploads/2026/10/HIDROFOR-TSE-K-582-2026-2027.jpg
+  - ad: CE – Dalgıç Pompalar
+    url: https://sumakpompa.com/wp-content/uploads/2026/07/DALGIC-1.jpg
+    gecerlilik: 2031-06-09
+  - ad: CE – Hidroforlar
+    url: https://sumakpompa.com/wp-content/uploads/2026/07/HIDROFOR.jpg
+  - ad: CE – Santrifüj Pompalar
+    url: https://sumakpompa.com/wp-content/uploads/2026/07/SANTRIFUJ.jpg
+  - ad: CE – Sirkülasyon Pompaları
+    url: https://sumakpompa.com/wp-content/uploads/2026/07/SIRKULASYON.jpg
+  - ad: Hizmet Yeterlilik Belgesi
+    url: https://sumakpompa.com/wp-content/uploads/2026/07/HIZMET-YETERLILIK-BELGESI-2026-2027-1.jpg
+  - ad: Tüm belgeler
+    url: https://sumakpompa.com/sertifikalar/

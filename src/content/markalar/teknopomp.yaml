@@ -4,3 +4,34 @@ logo: /src/assets/markalar/teknopomp.webp
 logo_kaynak_url: https://www.teknopomp.com/
 web_sitesi: https://www.teknopomp.com/
 sira: 270
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/ISO-9001-2015-Kalite-Yonetim-Sistemi-Sertifikasi.pdf
+    gecerlilik: 2027-09-28
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/ISO-14001-2015-Cevre-Yonetim-Sistemi-Sertifikasi.pdf
+    gecerlilik: 2027-09-28
+  - ad: TSE – Hidroforlar (TSEK K 582)
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/TSEK-01-03-K-582-Hidroforlar.pdf
+    gecerlilik: 2027-05-18
+  - ad: TSE – MNV Serisi Pompalar
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/TSE-TS-EN-ISO-9908-MNV-Serisi-Pompalar.pdf
+    gecerlilik: 2026-11-11
+  - ad: TSE – Santrifüj Pompalar (EN ISO 9905)
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/TSE-01-02-EN-ISO-9905.pdf
+    gecerlilik: 2027-05-18
+  - ad: TSE – Teknomag Sirkülasyon Pompaları
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/TSE-03-02-TS-EN-16297.pdf
+    gecerlilik: 2027-05-18
+  - ad: CE – Hidroforlar
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/CE-Sertifikasi-Hidroforlar-MNV-ve-AUE-Serisi.pdf
+  - ad: CE – Pompalar
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/CE-Sertifikasi-Pompalar-MNV-TNP-TNL-TNM-TKM-TPSC-TPSS-TKY-TPD.pdf
+  - ad: CE – Teknostar Sirkülasyon Pompası
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/CE-Sertifikasi-Sirkulasyon-Pompasi-Teknostar-Serisi.pdf
+  - ad: Hizmet Yeterlilik Belgesi
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/TSE-HYB-Hizmet-Yeterlilik-Belgesi.pdf
+  - ad: Yerli Malı Belgesi – MNV Hidrofor
+    url: https://www.teknopomp.com/wp-content/uploads/2026/10/Yerli-Mali-Belgesi-MNV-Hidrofor.pdf
+  - ad: Tüm dokümanlar
+    url: https://www.teknopomp.com/dokumanlar/

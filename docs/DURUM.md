@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.7a bitti) — sıradaki F6.7b (yapı/tesisat markalarının belgeleri)
+- Aktif görev: yok (F6.7b bitti) — sıradaki F6.7c (banyo/hırdavat markalarının belgeleri)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- F6.7b marka belgeleri (yapı/tesisat markaları), sonra F6.7c. Diğer açık işler kullanıcı kararı bekliyor: F6.4z askıdaki markalar,
+- F6.7c marka belgeleri (banyo/hırdavat markaları). Diğer açık işler kullanıcı kararı bekliyor: F6.4z askıdaki markalar,
   F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
 ## Kullanıcıdan beklenenler
@@ -465,7 +465,12 @@
   - Bulunamadı: KAS (kas.com.tr Cloudflare ile otomatik erişimi engelliyor — kullanıcı tarayıcıdan belge sayfası adresini verebilir),
     Filli Boya ve Fawori (Betek; sitede yalnız "ISO 9001, 10002, 14001… belgelerine sahiptir" yazısı var, belge dosyası yok).
   - TSE'nin e-imzalı PDF'leri (başında imza zarfı var, %PDF 72. baytta) Chrome/Edge ve MuPDF'te açılıyor; üretici sitesindeki dosyanın aynısı.
-  - F6.7b için: MBT (MBCC) ISO 9001/14001 belgeleri Sika sertifikalar sayfasında ("ISO 9001 MBCC", "ISO 14001 MBCC").
+- F6.7b (2026-11-30): 10 markaya 87 belge — Onduline 13, UKS 10, BTM 5, MBT 2 (Sika sitesindeki MBCC ISO'ları), Poelsan 13,
+  Sumak 12 (belgeler sitede JPG resim; büyük boy adresi = küçük resim adındaki "-212x300" atılmış hali), Teknopomp 12, Türkoğlu 18
+  (üretici Şensoylar Klape), Tesay ve Candan 1'er ("Sertifikalar" sayfası — belgeler başlıksız resim). UKS'de aynı dosya birkaç
+  adla konmuş (Winroof/Winroof Cold, Massimo Extra/Titanium/Dynamic) → tek linkte birleştirildi. PDF ve JPG belge → belge ikonu.
+  - Bulunamadı: Aryak (armusluk.com.tr/medya/urun-sertifikalari kendi sitesinde "Server Error" veriyor), Weber (tr.weber Cloudflare
+    ile otomatik erişimi engelliyor), Baymak ve Selsil (sitede belge yok). Kullanıcı tarayıcıdan adres verirse eklenir.
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -755,6 +760,7 @@
 | 2026-11-30 | F6.5e | Görsel turu: 281 kartın ana görseli kontrol edildi; Sprey Boyalar Napron → Master (Akyüz kataloğu) | F6.5e |
 | 2026-11-30 | F6.7a | Marka belgeleri: şema + panel + marka sayfası; 7 markaya 75 belge (süresi geçmiş 17 belge konmadı) | F6.7a |
 | 2026-11-30 | F6.7a düzeltme | Kullanıcı: süresi geçmişler de olsun (K19) → 20 belge eklendi, toplam 95; gizleme kaldırıldı | F6.7a |
+| 2026-11-30 | F6.7b | Yapı/tesisat markaları: 10 markaya 87 belge (Onduline, UKS, BTM, MBT, Poelsan, Sumak, Teknopomp, Türkoğlu, Tesay, Candan) | F6.7b |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

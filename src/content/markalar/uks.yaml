@@ -8,3 +8,30 @@ sira: 200
 logo: /src/assets/markalar/uks.webp
 logo_kaynak_url: https://www.uksyapi.com/
 web_sitesi: https://www.uksyapi.com/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/ISO%209001-2015.pdf
+  - ad: CE – Su Yalıtım Örtüleri (EN 13969)
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/13969-ce.pdf
+  - ad: CE – Su Yalıtım Örtüleri (EN 13707)
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/13707-ce.pdf
+  - ad: TSE – Winroof Shingle
+    url: https://www.uksyapi.com/storage/app/media/kalite/2025/winroof-shingle-ts-en-544-1.pdf
+    gecerlilik: 2027-02-05
+  - ad: TSE – Winroof ve Winroof Cold
+    url: https://www.uksyapi.com/storage/app/media/kalite/2025/WINROOF%20TS%20EN%2013969.pdf
+    gecerlilik: 2027-01-24
+  - ad: TSE – UKS Proof
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/UKSPROOFTSEN13969new2027.pdf
+    gecerlilik: 2027-11-28
+  - ad: TSE – Massimo ve Titanium (TS 11758-1)
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/uks-ts-11758-1.pdf
+    gecerlilik: 2027-05-18
+  - ad: TSE – Massimo Extra, Titanium, Dynamic (TS EN 13969)
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/UKS%20TS%20EN%2013969%20Massimo%20Extra.pdf
+    gecerlilik: 2027-05-06
+  - ad: TSE – Massimo Extra (TS EN 13707)
+    url: https://www.uksyapi.com/storage/app/media/kalite/2026/UKS%20TS%20EN%2013707%20%20Mayis%2026%20Massimo.pdf
+    gecerlilik: 2027-06-17
+  - ad: Tüm belgeler
+    url: https://www.uksyapi.com/tr/kalite-belgeleri
