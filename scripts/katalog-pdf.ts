@@ -1,7 +1,10 @@
 /**
  * npm run katalog:pdf  (önce npm run build)
- * dist/'i küçük bir yerel sunucuyla açar, /katalog-yazdir/ sayfasını başsız tarayıcıyla A4 PDF'e basar:
- *   dist/selam-insaat-urun-katalogu.pdf  → sitede "Kataloğu indir" linki buna gider.
+ * dist/'i küçük bir yerel sunucuyla açar, katalog sayfalarını başsız tarayıcıyla A4 PDF'e basar (F6.6: üç sürüm):
+ *   /katalog-yazdir/        → dist/selam-insaat-urun-katalogu.pdf        (tam: tüm kod tabloları; "Kataloğu indir")
+ *   /katalog-yazdir/kisa/   → dist/selam-insaat-urun-katalogu-kisa.pdf   (ilk modeller + QR)
+ *   /katalog-yazdir/vitrin/ → dist/selam-insaat-urun-katalogu-vitrin.pdf (kod tablosu yok)
+ * Sayfalama sayfadaki betikle yapılır (src/scripts/katalog-sayfala.ts).
  * Tarayıcı: CHROME_PATH ortam değişkeni; yoksa Linux'ta google-chrome/chromium, Windows'ta Edge/Chrome.
  * GitHub Actions (ubuntu) her yayında çalıştırır (.github/workflows/deploy.yml).
  */
@@ -16,7 +19,11 @@ import { KOK } from './ortak.ts';
 const DIST = join(KOK, 'dist');
 const BASE = '/selam-katalog/'; // astro.config.mjs > base (alan adı bağlanınca "/")
 export const PDF_ADI = 'selam-insaat-urun-katalogu.pdf';
-const CIKTI = join(DIST, PDF_ADI);
+const SURUMLER = [
+  { yol: 'katalog-yazdir/', ad: PDF_ADI },
+  { yol: 'katalog-yazdir/kisa/', ad: 'selam-insaat-urun-katalogu-kisa.pdf' },
+  { yol: 'katalog-yazdir/vitrin/', ad: 'selam-insaat-urun-katalogu-vitrin.pdf' },
+];
 
 if (!existsSync(join(DIST, 'katalog-yazdir', 'index.html'))) {
   console.error('✗ dist/katalog-yazdir bulunamadı. Önce: npm run build');
@@ -80,36 +87,43 @@ const sunucu = createServer((istek, yanit) => {
 await new Promise<void>((tamam) => sunucu.listen(0, '127.0.0.1', () => tamam()));
 const adres = sunucu.address();
 const port = typeof adres === 'object' && adres ? adres.port : 0;
-const sayfa = `http://127.0.0.1:${port}${BASE}katalog-yazdir/`;
-const profil = mkdtempSync(join(tmpdir(), 'selam-pdf-'));
-
+const tarayici = tarayiciBul();
+console.log(`Tarayıcı: ${tarayici}`);
+let hata = false;
 try {
-  const tarayici = tarayiciBul();
-  console.log(`Basılıyor: ${sayfa}\nTarayıcı: ${tarayici}`);
-  // Eşzamansız olmalı: execFileSync Node'u kilitler, yerel sunucu tarayıcıya cevap veremez (zaman aşımı)
-  await promisify(execFile)(
-    tarayici,
-    [
-      '--headless=new',
-      '--disable-gpu',
-      '--no-sandbox',
-      '--no-first-run',
-      `--user-data-dir=${profil}`,
-      '--no-pdf-header-footer',
-      '--run-all-compositor-stages-before-draw',
-      '--virtual-time-budget=20000',
-      `--print-to-pdf=${resolve(CIKTI)}`,
-      sayfa,
-    ],
-    { timeout: 180_000 },
-  );
+  for (const { yol, ad } of SURUMLER) {
+    const sayfa = `http://127.0.0.1:${port}${BASE}${yol}`;
+    const cikti = join(DIST, ad);
+    const profil = mkdtempSync(join(tmpdir(), 'selam-pdf-'));
+    try {
+      // Eşzamansız olmalı: execFileSync Node'u kilitler, yerel sunucu tarayıcıya cevap veremez (zaman aşımı)
+      await promisify(execFile)(
+        tarayici,
+        [
+          '--headless=new',
+          '--disable-gpu',
+          '--no-sandbox',
+          '--no-first-run',
+          `--user-data-dir=${profil}`,
+          '--no-pdf-header-footer',
+          '--run-all-compositor-stages-before-draw',
+          '--virtual-time-budget=60000',
+          `--print-to-pdf=${resolve(cikti)}`,
+          sayfa,
+        ],
+        { timeout: 300_000 },
+      );
+    } finally {
+      rmSync(profil, { recursive: true, force: true });
+    }
+    if (!existsSync(cikti) || statSync(cikti).size < 10_000) {
+      console.error(`✗ ${ad} üretilemedi.`);
+      hata = true;
+    } else {
+      console.log(`✓ ${ad} — ${Math.round(statSync(cikti).size / 1024)} KB`);
+    }
+  }
 } finally {
   sunucu.close();
-  rmSync(profil, { recursive: true, force: true });
 }
-
-if (!existsSync(CIKTI) || statSync(CIKTI).size < 10_000) {
-  console.error('✗ PDF üretilemedi.');
-  process.exit(1);
-}
-console.log(`✓ ${PDF_ADI} — ${Math.round(statSync(CIKTI).size / 1024)} KB`);
+if (hata) process.exit(1);

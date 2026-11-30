@@ -1,0 +1,147 @@
+---
+/**
+ * Basılı katalogda bir ürün bloğu (F6.6): görsel + bilgi (+ QR) ve kod tablosu kaynağı (.mt-kaynak; sayfalayıcı böler).
+ * `serit` verilirse bloğun başına marka şeridi gelir ("Diğer Markalarımız" bölümünde markanın ilk ürünü) — şerit ürünle
+ * birlikte taşınır, sayfa sonunda yalnız kalmaz. `baglam` sayfa üst şeridinde gösterilecek markadır.
+ */
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import type { UrunDetay } from '../../lib/katalog';
+
+export interface KatalogKalemi {
+  d: UrunDetay;
+  anaKategori: string;
+  qr?: string;
+  tablo?: {
+    kod: boolean;
+    model: boolean;
+    olcu: boolean;
+    aciklama: boolean;
+    cift: boolean;
+    satirlar: { kod?: string; ad: string; olcu?: string; aciklama?: string }[];
+    gizli: number;
+  };
+}
+
+interface Props {
+  kalem: KatalogKalemi;
+  serit?: { id: string; ad: string; kisa: string; logoKaynak?: ImageMetadata };
+  baglam?: { ad: string; logo?: string };
+}
+const { kalem, serit, baglam } = Astro.props;
+const { d, anaKategori, tablo, qr } = kalem;
+const u = d.urun.data;
+const g = u.gorseller[0];
+const satirlar: [string, string][] = [
+  ...d.teknikOzellikler
+    .slice(0, 8)
+    .map((t): [string, string] => [t.ozellik.data.ad, t.deger + (t.ozellik.data.birim ? ` ${t.ozellik.data.birim}` : '')]),
+  ...(d.kullanimAlanlari.length ? [['Kullanım', d.kullanimAlanlari.map((a) => a.data.ad).join(', ')] as [string, string]] : []),
+  ...(u.olculer.length && !tablo ? [['Ölçüler', u.olculer.join(' · ')] as [string, string]] : []),
+  ...(u.seriler.length ? [['Seriler', u.seriler.join(', ')] as [string, string]] : []),
+];
+---
+
+<article
+  class={`blok${serit ? ' serit-li' : ''}`}
+  data-id={`u-${d.urun.id}`}
+  data-kategori={anaKategori}
+  data-ad={u.ad}
+  data-marka-id={serit ? `b-${serit.id}` : undefined}
+  data-baglam-ad={baglam?.ad}
+  data-baglam-logo={baglam?.logo}
+>
+  {
+    serit && (
+      <div class="marka-serit">
+        {serit.logoKaynak ? (
+          <div class="ms-logo">
+            <Image src={serit.logoKaynak} alt={serit.ad} height={96} loading="eager" />
+          </div>
+        ) : null}
+        <div class="ms-metin">
+          <h2>{serit.ad}</h2>
+          <p>{serit.kisa}</p>
+        </div>
+      </div>
+    )
+  }
+  <div class={`ub ${qr ? 'qrli' : ''}`}>
+    <div class="ub-gorsel">
+      {
+        g ? (
+          <Image src={g.gorsel} alt={g.alt_metin} width={520} format="jpeg" background="#ffffff" quality={78} loading="eager" />
+        ) : (
+          <span class="gorsel-yok">{d.markalar[0]?.data.ad ?? d.kategori.data.ad}</span>
+        )
+      }
+    </div>
+    <div class="ub-metin">
+      <p class="ub-ust">
+        {d.markalar.map((m) => m.data.ad).join(' · ') || 'Çeşitli markalar'} · {d.kategori.data.ad}
+      </p>
+      <h3>{u.ad}</h3>
+      <p class="ub-kisa">{u.kisa_aciklama}</p>
+      {
+        u.one_cikanlar.length > 0 && (
+          <ul class="cipler">
+            {u.one_cikanlar.slice(0, 5).map((m) => (
+              <li>{m}</li>
+            ))}
+          </ul>
+        )
+      }
+      {
+        satirlar.length > 0 && (
+          <dl class="ozellikler">
+            {satirlar.map(([a, v]) => (
+              <div class={v.length > 24 || satirlar.length <= 2 ? 'genis' : undefined}>
+                <dt>{a}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+        )
+      }
+    </div>
+    {
+      qr && (
+        <div class="ub-qr">
+          <div class="qr" set:html={qr} />
+          <p>{tablo && tablo.gizli > 0 ? `+${tablo.gizli} model daha` : 'Ayrıntılar'}</p>
+        </div>
+      )
+    }
+  </div>
+  {
+    tablo && (
+      <div class="mt-kaynak" data-cift={tablo.cift ? '1' : '0'}>
+        <table class="mt">
+          <thead>
+            <tr>
+              {tablo.kod && <th class="k">Kod</th>}
+              {tablo.model && <th>Model</th>}
+              {tablo.olcu && <th>Ölçü / ambalaj</th>}
+              {tablo.aciklama && <th>Açıklama</th>}
+            </tr>
+          </thead>
+          <tbody>
+            {tablo.satirlar.map((m) => (
+              <tr>
+                {tablo.kod && <td class="k">{m.kod}</td>}
+                {tablo.model && <td>{m.ad}</td>}
+                {tablo.olcu && <td>{m.olcu}</td>}
+                {tablo.aciklama && <td class="a">{m.aciklama}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {tablo.gizli > 0 && (
+          <p class="mt-not">
+            Listede ilk {tablo.satirlar.length} model var; tüm {tablo.satirlar.length + tablo.gizli} model için QR kodu okutun.
+          </p>
+        )}
+      </div>
+    )
+  }
+</article>

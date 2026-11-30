@@ -106,7 +106,9 @@ Kullanıcı `/devam` yazarsa bu adımlar + sıradaki görev yapılır. Diğer ko
   github.com/xinntao/Real-ESRGAN/releases → `realesrgan-ncnn-vulkan-20220424-windows.zip` → içinden
   `realesrgan-ncnn-vulkan.exe`, `vcomp140*.dll` ve `models/realesrgan-x4plus.*` dosyalarını
   `%LOCALAPPDATA%\selam-araclar\realesrgan\` (models alt klasörüyle) içine koy. Intel ekran kartında `-t 128` şart (komut veriyor).
-- `npm run katalog:pdf` — (build sonrası) `/katalog-yazdir/` sayfasını A4 PDF'e basar → `dist/selam-insaat-urun-katalogu.pdf`.
+- `npm run katalog:pdf` — (build sonrası) üç PDF basar (K18): `/katalog-yazdir/` → `dist/selam-insaat-urun-katalogu.pdf` (tam),
+  `/katalog-yazdir/kisa/` → `…-kisa.pdf`, `/katalog-yazdir/vitrin/` → `…-vitrin.pdf`. Tasarım `src/components/katalog/` (Katalog,
+  UrunBlok); sayfalama tarayıcıda `src/scripts/katalog-sayfala.ts` (A4 sabit sayfalar, marka sol sayfada, Notlar dolgusu, tablo bölme).
   Yerel sunucu + başsız Chrome/Edge (`CHROME_PATH`). Actions her yayında çalıştırır. Tarayıcıyı EŞZAMANSIZ çağır (sync → kilitlenir).
 - `npm run katalog:cikar [-- marka ... | urun-kataloglari]` — (F6.3) `kataloglar/*.pdf` ve alt klasörü `ÜRÜN KATALOGLARI/` (F6.3b) → `.katalog-calisma/<marka>/<katalog>/` (ikisi de gitignore):
   `metin/s-NNN.txt` (fiyat/TL/KDV/iskonto satırları ve fiyat biçimli sayılar atılmış), `gorseller/` (sadece PDF'e GÖMÜLÜ

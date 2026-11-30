@@ -1,0 +1,1184 @@
+---
+/**
+ * Basılı ürün kataloğu (F6.6, YENI-YAPI §6). Üç sürüm (kullanıcı 2026-11-30):
+ *   tam    → tüm kod tabloları (sığan yerde iki sütun)
+ *   kisa   → her üründe ilk KISA_SATIR model + "tümü için okutun" QR
+ *   vitrin → kod tablosu yok, her üründe QR
+ * Sayfalama tarayıcıda yapılır (src/scripts/katalog-sayfala.ts): burada yalnız "kaynak" bloklar üretilir; betik bunları A4
+ * sayfalara dağıtır, her markayı SOL (çift numaralı) sayfada açılımla başlatır, gerekirse araya "Notlar" sayfası koyar,
+ * içindekiler / "bu bölümde" sayfa numaralarını doldurur. `npm run katalog:pdf` üç sürümü de PDF'e basar.
+ * FİYAT YOK. Marka adları büyük harfe çevrilmez (CSS uppercase yok).
+ */
+import { Image, getImage } from 'astro:assets';
+import '../../styles/global.css';
+import selamLogo from '../../assets/marka/selam-logo.png';
+import {
+  anaKategoriyeGoreGrupla,
+  getAyarlar,
+  getUrunDetay,
+  getUrunler,
+  icerigiDogrula,
+  markayaGoreGrupla,
+  type UrunDetay,
+} from '../../lib/katalog';
+import { kisaAdres, qrSvg } from '../../lib/qr';
+import { urunUrl } from '../../lib/url';
+import UrunBlok, { type KatalogKalemi } from './UrunBlok.astro';
+
+export type KatalogModu = 'tam' | 'kisa' | 'vitrin';
+interface Props {
+  mod: KatalogModu;
+}
+const { mod } = Astro.props;
+const KISA_SATIR = 12;
+const SURUM_ADI: Record<KatalogModu, string> = {
+  tam: 'Tam sürüm · tüm ürün kodlarıyla',
+  kisa: 'Kısa sürüm · özet kod listeleriyle',
+  vitrin: 'Vitrin sürümü · ürün tanıtımları',
+};
+
+await icerigiDogrula();
+const { firma, subeler, ana_sayfa } = await getAyarlar();
+const siteAdresi = new URL(import.meta.env.BASE_URL, Astro.site).href.replace(/\/?$/, '/');
+const siteQr = await qrSvg(siteAdresi);
+const tarih = new Date().toLocaleDateString('tr-TR', { month: 'long', year: 'numeric' });
+const tarihBas = tarih.charAt(0).toLocaleUpperCase('tr-TR') + tarih.slice(1);
+
+const tumUrunler = await getUrunler();
+const gruplar = await markayaGoreGrupla(tumUrunler);
+
+/** Model satırının "uzunluğu" — iki sütunlu tabloya sığar mı */
+const satirUzunlugu = (m: { kod?: string; ad: string; olcu?: string; aciklama?: string }, adli: boolean) =>
+  [m.kod, adli ? m.ad : '', m.olcu, m.aciklama].filter(Boolean).join(' ').length;
+
+type Kalem = KatalogKalemi;
+
+const markaBolumleri = await Promise.all(
+  gruplar.map(async (g) => {
+    const kategoriGruplari = await anaKategoriyeGoreGrupla(g.urunler);
+    const kalemler: Kalem[] = [];
+    for (const kg of kategoriGruplari) {
+      for (const u of kg.urunler) {
+        const d = await getUrunDetay(u);
+        const modeller = u.data.modeller;
+        let tablo: Kalem['tablo'];
+        if (mod !== 'vitrin' && modeller.length > 0) {
+          const satirlar = mod === 'kisa' ? modeller.slice(0, KISA_SATIR) : modeller;
+          const model = new Set(modeller.map((m) => m.ad)).size > 1;
+          const uzunluk = modeller.map((m) => satirUzunlugu(m, model)).sort((a, b) => a - b);
+          const p90 = uzunluk[Math.floor(uzunluk.length * 0.9)] ?? 0;
+          tablo = {
+            kod: modeller.some((m) => m.kod),
+            model,
+            olcu: modeller.some((m) => m.olcu),
+            aciklama: modeller.some((m) => m.aciklama),
+            cift: modeller.length >= 8 && p90 <= 78,
+            satirlar,
+            gizli: modeller.length - satirlar.length,
+          };
+        }
+        const qr = mod === 'tam' ? undefined : await qrSvg(new URL(urunUrl(u.id), Astro.site).href);
+        kalemler.push({ d, anaKategori: kg.kategori.data.ad, tablo, qr });
+      }
+    }
+    const logo = g.marka?.data.logo
+      ? (await getImage({ src: g.marka.data.logo, height: 96 })).src
+      : undefined;
+    const mozaik = g.marka?.data.one_cikan_gorsel
+      ? [g.marka.data.one_cikan_gorsel]
+      : kalemler.flatMap((k) => k.d.urun.data.gorseller.slice(0, 1).map((x) => x.gorsel)).slice(0, 4);
+    return {
+      id: g.marka?.id ?? 'genel',
+      ad: g.marka?.data.ad ?? 'Genel Ürünler',
+      kisa: g.marka?.data.kisa_aciklama ?? 'Birden çok markadan ya da markasız sunulan ürünlerimiz, ürün gruplarına göre.',
+      web: g.marka?.data.web_sitesi,
+      logo,
+      logoKaynak: g.marka?.data.logo,
+      mozaik,
+      tekGorsel: Boolean(g.marka?.data.one_cikan_gorsel),
+      kalemler,
+    };
+  }),
+);
+/** K18: 4+ ürünlü markalar kendi açılışıyla; küçükler "Diğer Markalarımız"da bir arada; markasızlar en sonda */
+const ESIK = 4;
+type MarkaBolumu = (typeof markaBolumleri)[number];
+const kucukler = markaBolumleri.filter((b) => b.id !== 'genel' && b.kalemler.length < ESIK);
+const genel = markaBolumleri.find((b) => b.id === 'genel');
+const diger: (MarkaBolumu & { alt?: MarkaBolumu[] })[] = kucukler.length
+  ? [
+      {
+        id: 'diger',
+        ad: 'Diğer Markalarımız',
+        kisa: 'Mağazalarımızda bulunan diğer markalar ve ürünleri; her marka kendi başlığıyla.',
+        web: undefined,
+        logo: undefined,
+        logoKaynak: undefined,
+        mozaik: [],
+        tekGorsel: false,
+        kalemler: kucukler.flatMap((k) => k.kalemler),
+        alt: kucukler,
+      },
+    ]
+  : [];
+const bolumler: (MarkaBolumu & { alt?: MarkaBolumu[]; sekme: number })[] = [
+  ...markaBolumleri.filter((b) => b.id !== 'genel' && b.kalemler.length >= ESIK),
+  ...diger,
+  ...(genel ? [genel] : []),
+].map((b, i) => ({ ...b, sekme: i % 7 }));
+const urunSayisi = bolumler.reduce((t, b) => t + b.kalemler.length, 0);
+const kapakGorselleri = bolumler
+  .flatMap((b) => b.kalemler.slice(0, 1).flatMap((k) => k.d.urun.data.gorseller.slice(0, 1).map((x) => x.gorsel)))
+  .slice(0, 6);
+const selamLogoUrl = (await getImage({ src: selamLogo, height: 96 })).src;
+---
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{`Ürün Kataloğu (${tarih}) — ${firma.kisa_ad}`}</title>
+  </head>
+  <body class="katalog-govde" data-mod={mod}>
+    <div class="ekran-bilgi">
+      <p>
+        <strong>{firma.kisa_ad} · Ürün Kataloğu</strong> — {SURUM_ADI[mod]} · {urunSayisi} ürün ·
+        <span data-sayfa-sayisi>…</span> sayfa
+      </p>
+      <button type="button" data-yazdir>Yazdır / PDF olarak kaydet</button>
+    </div>
+
+    <!-- Betik buradaki sayfaları ve blokları #kitap'a dizer -->
+    <div id="kaynak" data-firma={firma.kisa_ad} data-tarih={tarihBas} data-selam-logo={selamLogoUrl}>
+      <!-- 1 · KAPAK (sağ sayfa) -->
+      <section class="pg kapak" data-sabit>
+        <div class="kapak-ust">
+          <Image src={selamLogo} alt={firma.unvan} width={1100} loading="eager" class="kapak-logo" />
+          <h1>Ürün Kataloğu</h1>
+          <p class="kapak-surum">{tarihBas} · {SURUM_ADI[mod]}</p>
+        </div>
+        <div class="kapak-serit"></div>
+        <div class="kapak-alt">
+          <div class="kapak-mozaik">
+            {
+              kapakGorselleri.map((g) => (
+                <div class="kare">
+                  <Image src={g} alt="" width={420} format="jpeg" background="#ffffff" quality={78} loading="eager" />
+                </div>
+              ))
+            }
+          </div>
+          <p class="kapak-slogan">{ana_sayfa.guven_mesaji} · {firma.sehir}</p>
+          <p class="kapak-iletisim">{firma.telefon} · {kisaAdres(firma.web ?? siteAdresi)}</p>
+        </div>
+      </section>
+
+      <!-- 2 · HAKKIMIZDA (sol) -->
+      <section class="pg duz hakkimizda" data-sabit>
+        <div class="duz-ic">
+          <p class="ust-etiket">{firma.unvan}</p>
+          <h2 class="buyuk-baslik">{ana_sayfa.baslik}</h2>
+          <p class="giris">
+            {ana_sayfa.guven_mesaji}. {firma.sehir}'de üç mağazamızla tesisattan boyaya, seramikten hırdavata yapı malzemelerinin
+            en bilinen markalarını sunuyoruz. Bu katalogda mağazalarımızda bulunan ürünleri marka marka bulacaksınız.
+          </p>
+          <h3 class="ara-baslik">Mağazalarımız</h3>
+          <ul class="subeler">
+            {
+              subeler.map((s) => (
+                <li>
+                  <p class="sube-ad">{s.ad}</p>
+                  <p>{s.adres}</p>
+                  {s.telefon && <p class="sube-tel">{s.telefon}</p>}
+                  {s.calisma_saatleri && <p class="sube-saat">{s.calisma_saatleri}</p>}
+                </li>
+              ))
+            }
+          </ul>
+          <h3 class="ara-baslik">Katalog nasıl kullanılır?</h3>
+          <ul class="kullanim">
+            <li><b>Marka marka:</b> her marka sol sayfada kendi açılışıyla başlar; içindekiler bir sonraki sayfada.</li>
+            <li><b>Ürün kodları</b> üreticinin kodlarıdır; siparişte ve sorularınızda kodu söylemeniz yeterli.</li>
+            <li><b>Fiyat ve stok</b> bilgisi katalogda yer almaz; güncel bilgi için mağazalarımızı arayın.</li>
+            <li><b>Görseller</b> tanıtım amaçlıdır; renk ve ambalaj üreticiye göre değişebilir.</li>
+          </ul>
+          <div class="site-qr">
+            <div class="qr" set:html={siteQr} />
+            <p>
+              Tüm ürünler, görseller ve güncel bilgiler sitemizde:<br /><strong>{kisaAdres(siteAdresi)}</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 · İÇİNDEKİLER (sağ) -->
+      <section class="pg duz icindekiler" data-sabit>
+        <div class="duz-ic">
+          <p class="ust-etiket">{urunSayisi} ürün · {markaBolumleri.length - (genel ? 1 : 0)} marka</p>
+          <h2 class="buyuk-baslik">İçindekiler</h2>
+          <ol class="icerik-liste">
+            <li><span>Selam İnşaat ve mağazalarımız</span><i></i><b>2</b></li>
+            {
+              bolumler.map((b) => (
+                <>
+                  <li class={b.alt ? 'grup-bas' : undefined}>
+                    <span>{b.ad}</span>
+                    <i />
+                    <b data-sayfa-of={`b-${b.id}`}>…</b>
+                  </li>
+                  {b.alt?.map((k) => (
+                    <li class="alt">
+                      <span>{k.ad}</span>
+                      <i />
+                      <b data-sayfa-of={`b-${k.id}`}>…</b>
+                    </li>
+                  ))}
+                </>
+              ))
+            }
+          </ol>
+        </div>
+      </section>
+
+      <!-- MARKA BÖLÜMLERİ -->
+      {
+        bolumler.map((b) => (
+          <div class="bolum" data-id={b.id} data-ad={b.ad} data-logo={b.logo} data-sekme={b.sekme}>
+            {b.alt ? (
+              <section class="pg acilis diger" data-acilis>
+                <div class="ac-ust logo-duvari">
+                  {b.alt.map((k) => (
+                    <div class="kare">
+                      {k.logoKaynak ? <Image src={k.logoKaynak} alt={k.ad} height={120} loading="eager" /> : <span>{k.ad}</span>}
+                    </div>
+                  ))}
+                </div>
+                <div class="ac-serit" />
+                <div class="ac-alt">
+                  <h2 class="ac-ad">{b.ad}</h2>
+                  <p class="ac-kisa">{b.kisa}</p>
+                  <p class="ac-bu">Bu bölümde · {b.alt.length} marka · {b.kalemler.length} ürün</p>
+                  <ol class="ac-liste iki">
+                    {b.alt.map((k) => (
+                      <li>
+                        <span>{k.ad}</span>
+                        <i />
+                        <b data-sayfa-of={`b-${k.id}`}>…</b>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </section>
+            ) : (
+              <section class={`pg acilis mozaik-${b.tekGorsel ? 'tek' : b.mozaik.length}`} data-acilis>
+                <div class="ac-ust">
+                  {b.mozaik.length > 0 ? (
+                    b.mozaik.map((g) => (
+                      <div class="kare">
+                        <Image src={g} alt="" width={b.tekGorsel ? 1400 : 700} format="jpeg" background="#ffffff" quality={78} loading="eager" />
+                      </div>
+                    ))
+                  ) : (
+                    <div class="kare bos">{b.ad}</div>
+                  )}
+                </div>
+                <div class="ac-serit" />
+                <div class="ac-alt">
+                  <div class="ac-kimlik">
+                    {b.logoKaynak ? (
+                      <div class="ac-logo">
+                        <Image src={b.logoKaynak} alt={b.ad} height={160} loading="eager" />
+                      </div>
+                    ) : (
+                      <h2 class="ac-ad">{b.ad}</h2>
+                    )}
+                    {b.logoKaynak && <h2 class="ac-ad-kucuk">{b.ad}</h2>}
+                  </div>
+                  <p class="ac-kisa">{b.kisa}</p>
+                  <p class="ac-bu">Bu bölümde · {b.kalemler.length} ürün</p>
+                  <ol class={`ac-liste ${b.kalemler.length > 14 ? 'iki' : ''}`}>
+                    {b.kalemler.map((k) => (
+                      <li>
+                        <span>{k.d.urun.data.ad}</span>
+                        <i />
+                        <b data-sayfa-of={`u-${k.d.urun.id}`}>…</b>
+                      </li>
+                    ))}
+                  </ol>
+                  {b.web && <p class="ac-web">{kisaAdres(b.web)}</p>}
+                </div>
+              </section>
+            )}
+            <div class="akis">
+              {b.alt
+                ? b.alt.flatMap((k) =>
+                    k.kalemler.map((kalem, j) => (
+                      <UrunBlok kalem={kalem} serit={j === 0 ? k : undefined} baglam={{ ad: k.ad, logo: k.logo }} />
+                    )),
+                  )
+                : b.kalemler.map((kalem) => <UrunBlok kalem={kalem} />)}
+            </div>
+          </div>
+        ))
+      }
+
+      <!-- ARKA KAPAK (sol, son sayfa) -->
+      <section class="pg arka-kapak" data-sabit data-son>
+        <div class="ak-ic">
+          <div class="ak-logo"><Image src={selamLogo} alt={firma.unvan} width={900} loading="eager" /></div>
+          <p class="ak-slogan">{ana_sayfa.guven_mesaji}</p>
+          <ul class="ak-subeler">
+            {
+              subeler.map((s) => (
+                <li>
+                  <p class="sube-ad">{s.ad}</p>
+                  <p>{s.adres}</p>
+                  {s.telefon && <p class="sube-tel">{s.telefon}</p>}
+                </li>
+              ))
+            }
+          </ul>
+          <div class="ak-qr">
+            <div class="qr" set:html={siteQr} />
+            <p>
+              Güncel katalog ve tüm ürünler:<br /><strong>{kisaAdres(siteAdresi)}</strong>
+            </p>
+          </div>
+          <p class="ak-not">
+            Bu katalog tanıtım amaçlıdır; fiyat içermez. Ürün bilgileri üreticilerin yayımladığı kaynaklardan derlenmiştir,
+            üreticiler ürünlerinde değişiklik yapabilir. {firma.unvan} · {tarihBas}
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <div id="kitap"></div>
+
+    <script>
+      import '../../scripts/katalog-sayfala';
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  @page {
+    size: 210mm 297mm;
+    margin: 0;
+  }
+  :root {
+    --tur: #ef7f1a;
+    --tur-k: #a8520c;
+    --tur-a: #fdf1e6;
+    --ant: #2b2a29;
+    --ant-k: #1c1b1a;
+    --zemin: #f6f5f3;
+    --cizgi: #e7e5e4;
+    --gri: #78716c;
+  }
+  html,
+  body.katalog-govde {
+    background: #d6d3d1;
+    margin: 0;
+    color: var(--ant-k);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .katalog-govde * {
+    box-sizing: border-box;
+  }
+  #kaynak {
+    position: absolute;
+    left: -10000px;
+    top: 0;
+  }
+  .ekran-bilgi {
+    max-width: 210mm;
+    margin: 6mm auto 0;
+    display: flex;
+    gap: 4mm;
+    align-items: center;
+    justify-content: space-between;
+    font: 500 10pt Barlow, sans-serif;
+  }
+  .ekran-bilgi button {
+    background: var(--tur);
+    color: var(--ant-k);
+    border: 0;
+    border-radius: 2mm;
+    padding: 2.5mm 5mm;
+    font: 600 10pt Barlow, sans-serif;
+    cursor: pointer;
+  }
+
+  /* ── Sayfa ── */
+  .pg {
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background: #fff;
+    font-family: Barlow, sans-serif;
+    font-size: 9pt;
+    line-height: 1.38;
+  }
+  #kitap .pg {
+    margin: 8mm auto;
+    box-shadow: 0 1mm 4mm rgb(0 0 0 / 0.18);
+  }
+  .pg h1,
+  .pg h2,
+  .pg h3 {
+    font-family: 'Barlow Semi Condensed', Barlow, sans-serif;
+    font-weight: 700;
+    margin: 0;
+    color: var(--ant);
+    letter-spacing: -0.01em;
+  }
+  .pg p,
+  .pg ul,
+  .pg ol,
+  .pg dl {
+    margin: 0;
+  }
+  .qr svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* ── İçerik sayfası çerçevesi ── */
+  .pg-govde {
+    position: absolute;
+    top: 21mm;
+    bottom: 18mm;
+    overflow: hidden;
+    contain: strict;
+  }
+  .sag .pg-govde {
+    left: 18mm;
+    right: 17mm;
+  }
+  .sol .pg-govde {
+    left: 17mm;
+    right: 18mm;
+  }
+  .pg-ust {
+    position: absolute;
+    top: 8mm;
+    height: 9mm;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6mm;
+    border-bottom: 0.3mm solid var(--cizgi);
+    padding-bottom: 1.5mm;
+  }
+  .sag .pg-ust {
+    left: 18mm;
+    right: 17mm;
+    flex-direction: row-reverse;
+  }
+  .sol .pg-ust {
+    left: 17mm;
+    right: 18mm;
+  }
+  .pg-ust .marka {
+    display: flex;
+    align-items: center;
+    gap: 2.5mm;
+    font: 700 10pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--ant);
+  }
+  .pg-ust .marka img {
+    height: 6.5mm;
+    width: auto;
+    max-width: 38mm;
+    object-fit: contain;
+  }
+  .pg-ust .grup {
+    font-size: 8pt;
+    font-weight: 600;
+    color: var(--tur-k);
+  }
+  .pg-alt {
+    position: absolute;
+    bottom: 7mm;
+    height: 6mm;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 7.5pt;
+    color: var(--gri);
+  }
+  .sag .pg-alt {
+    left: 18mm;
+    right: 17mm;
+    flex-direction: row-reverse;
+  }
+  .sol .pg-alt {
+    left: 17mm;
+    right: 18mm;
+  }
+  .pg-alt .no {
+    font: 700 11pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--ant);
+    min-width: 9mm;
+    text-align: center;
+    border-top: 1mm solid var(--tur);
+    padding-top: 0.8mm;
+  }
+  /* kenar sekmesi (dış kenarda, marka sırasına göre basamaklı) */
+  .sekme {
+    position: absolute;
+    width: 8mm;
+    height: 32mm;
+    background: var(--tur);
+    color: var(--ant-k);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: 700 8pt 'Barlow Semi Condensed', sans-serif;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .sekme span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 30mm;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transform: translate(-50%, -50%) rotate(-90deg);
+  }
+  .sag .sekme {
+    right: 0;
+    border-radius: 1.5mm 0 0 1.5mm;
+  }
+  .sag .sekme span {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+  .sol .sekme {
+    left: 0;
+    border-radius: 0 1.5mm 1.5mm 0;
+  }
+
+  /* ── Ürün bloğu ── */
+  .blok {
+    padding: 4mm 0 4.5mm;
+    border-bottom: 0.3mm solid var(--cizgi);
+  }
+  .blok:first-child {
+    padding-top: 1mm;
+  }
+  .ub {
+    display: grid;
+    grid-template-columns: 56mm 1fr;
+    gap: 6mm;
+    align-items: start;
+  }
+  .ub.qrli {
+    grid-template-columns: 56mm 1fr 19mm;
+  }
+  .ub-gorsel {
+    width: 56mm;
+    height: 42mm;
+    border: 0.3mm solid var(--cizgi);
+    border-radius: 1.5mm;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .ub-gorsel img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 2mm;
+  }
+  .gorsel-yok {
+    width: 100%;
+    height: 100%;
+    background: var(--zemin);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font: 700 13pt 'Barlow Semi Condensed', sans-serif;
+    color: #a8a29e;
+    padding: 3mm;
+  }
+  .ub-ust {
+    font-size: 7.5pt;
+    font-weight: 600;
+    color: var(--tur-k);
+    margin-bottom: 0.6mm !important;
+  }
+  .ub h3 {
+    font-size: 14.5pt;
+    line-height: 1.08;
+    margin-bottom: 1.4mm;
+  }
+  .ub-kisa {
+    font-size: 8.8pt;
+    color: #44403c;
+  }
+  .cipler {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2mm;
+    margin-top: 2mm !important;
+  }
+  .cipler li {
+    background: var(--tur-a);
+    border-radius: 1mm;
+    padding: 0.5mm 1.8mm;
+    font-size: 7.4pt;
+    font-weight: 500;
+  }
+  .ozellikler {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 5mm;
+    margin-top: 2.2mm !important;
+    font-size: 7.6pt;
+  }
+  .ozellikler div {
+    display: grid;
+    grid-template-columns: 25mm 1fr;
+    gap: 2mm;
+    border-top: 0.2mm solid var(--cizgi);
+    padding: 0.7mm 0;
+  }
+  .ozellikler div.genis {
+    grid-column: 1 / -1;
+    grid-template-columns: 25mm 1fr;
+  }
+  .ozellikler dt {
+    color: var(--gri);
+  }
+  .ozellikler dd {
+    margin: 0;
+    font-weight: 600;
+  }
+  .ub-qr {
+    text-align: center;
+    font-size: 6.5pt;
+    color: var(--gri);
+  }
+  .ub-qr .qr {
+    width: 19mm;
+    height: 19mm;
+    margin-bottom: 1mm;
+  }
+
+  /* ── "Diğer Markalarımız": markanın ilk ürününün başındaki şerit ── */
+  .marka-serit {
+    display: flex;
+    align-items: center;
+    gap: 5mm;
+    background: var(--zemin);
+    border-left: 1.5mm solid var(--tur);
+    border-radius: 0 1.5mm 1.5mm 0;
+    padding: 3mm 4mm;
+    margin: 2mm 0 4mm;
+  }
+  .ms-logo {
+    background: #fff;
+    border-radius: 1mm;
+    padding: 1.5mm 3mm;
+    height: 13mm;
+    display: flex;
+    align-items: center;
+    flex: none;
+  }
+  .ms-logo img {
+    height: 10mm;
+    width: auto;
+    max-width: 45mm;
+    object-fit: contain;
+  }
+  .ms-metin h2 {
+    font-size: 15pt;
+    line-height: 1.1;
+  }
+  .ms-metin p {
+    font-size: 8.5pt;
+    color: #44403c;
+  }
+  .blok.serit-li {
+    padding-top: 2mm;
+  }
+  .logo-duvari {
+    grid-template-columns: repeat(5, 1fr) !important;
+    grid-auto-rows: 1fr;
+    grid-template-rows: none !important;
+    gap: 3mm !important;
+    align-content: center;
+  }
+  .logo-duvari .kare {
+    padding: 2.5mm;
+    font: 700 10pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--ant);
+    text-align: center;
+  }
+  .logo-duvari .kare img {
+    padding: 0;
+    max-height: 13mm;
+  }
+  .icerik-liste li.alt {
+    padding-left: 4mm;
+    font-size: 8.8pt;
+    padding-top: 0.45mm;
+    padding-bottom: 0.45mm;
+  }
+  .icerik-liste li.alt span {
+    font-weight: 500;
+  }
+
+  /* ── Kod tabloları ── */
+  .mt-kaynak {
+    margin-top: 3mm;
+  }
+  .mt-izgara {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5mm;
+    margin-top: 3mm;
+    align-items: start;
+  }
+  .mt-izgara.cift {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mt {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7pt;
+    line-height: 1.25;
+  }
+  .mt th {
+    background: var(--ant);
+    color: #fff;
+    font-weight: 600;
+    text-align: left;
+    padding: 0.9mm 1.4mm;
+    white-space: nowrap;
+  }
+  .mt td {
+    padding: 0.65mm 1.4mm;
+    border-bottom: 0.15mm solid var(--cizgi);
+    vertical-align: top;
+  }
+  .mt tbody tr:nth-child(even) td {
+    background: var(--zemin);
+  }
+  .mt .k {
+    font-weight: 600;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .mt .a {
+    color: #57534e;
+  }
+  .mt-not {
+    margin-top: 1.5mm !important;
+    font-size: 7pt;
+    color: var(--gri);
+  }
+  .devam-bas {
+    font: 700 9.5pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--ant);
+    padding-top: 1mm;
+  }
+  .devam-bas span {
+    color: var(--gri);
+    font-weight: 600;
+  }
+
+  /* ── Marka açılışı (sol sayfa) ── */
+  .acilis {
+    display: flex;
+    flex-direction: column;
+  }
+  .ac-ust {
+    height: 148mm;
+    background: var(--zemin);
+    padding: 14mm 14mm 10mm 20mm;
+    display: grid;
+    gap: 4mm;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+  .mozaik-1 .ac-ust,
+  .mozaik-tek .ac-ust {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+  .mozaik-2 .ac-ust {
+    grid-template-rows: 1fr;
+  }
+  .mozaik-3 .ac-ust .kare:first-child {
+    grid-row: span 2;
+  }
+  .mozaik-tek .ac-ust {
+    padding: 0;
+  }
+  .kare {
+    background: #fff;
+    border-radius: 2mm;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+  }
+  .kare img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 3mm;
+  }
+  .mozaik-tek .kare {
+    border-radius: 0;
+  }
+  .mozaik-tek .kare img {
+    object-fit: cover;
+    padding: 0;
+  }
+  .kare.bos {
+    font: 700 28pt 'Barlow Semi Condensed', sans-serif;
+    color: #d6d3d1;
+  }
+  .ac-serit {
+    height: 3mm;
+    background: var(--tur);
+  }
+  .ac-alt {
+    flex: 1;
+    background: var(--ant);
+    color: #e7e5e4;
+    padding: 11mm 18mm 10mm 20mm;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .ac-kimlik {
+    display: flex;
+    align-items: center;
+    gap: 5mm;
+    margin-bottom: 5mm;
+  }
+  .ac-logo {
+    background: #fff;
+    border-radius: 2mm;
+    height: 20mm;
+    padding: 3mm 5mm;
+    display: flex;
+    align-items: center;
+  }
+  .ac-logo img {
+    height: 14mm;
+    width: auto;
+    max-width: 70mm;
+    object-fit: contain;
+  }
+  .ac-ad {
+    color: #fff !important;
+    font-size: 32pt;
+    line-height: 1;
+  }
+  .ac-ad-kucuk {
+    color: #fff !important;
+    font-size: 20pt;
+  }
+  .ac-kisa {
+    font-size: 10.5pt;
+    line-height: 1.45;
+    max-width: 160mm;
+    color: #f5f5f4;
+  }
+  .ac-bu {
+    margin-top: 6mm !important;
+    margin-bottom: 2mm !important;
+    font: 700 9pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--tur);
+    letter-spacing: 0.02em;
+  }
+  .ac-liste,
+  .icerik-liste {
+    list-style: none;
+    padding: 0;
+  }
+  .ac-liste {
+    font-size: 8.2pt;
+    flex: 1;
+    min-height: 0;
+  }
+  .ac-liste.iki {
+    columns: 2;
+    column-gap: 8mm;
+  }
+  .ac-liste li,
+  .icerik-liste li {
+    display: flex;
+    align-items: baseline;
+    gap: 1.5mm;
+    break-inside: avoid;
+    padding: 0.45mm 0;
+  }
+  .ac-liste span,
+  .icerik-liste span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .ac-liste i,
+  .icerik-liste i {
+    flex: 1;
+    border-bottom: 0.3mm dotted #78716c;
+    min-width: 3mm;
+  }
+  .ac-liste b {
+    color: #fff;
+  }
+  .ac-web {
+    font-size: 8pt;
+    color: #a8a29e;
+    margin-top: 3mm !important;
+  }
+
+  /* ── Düz sayfalar (hakkımızda, içindekiler, notlar) ── */
+  .duz-ic {
+    position: absolute;
+    inset: 22mm 20mm 20mm 20mm;
+  }
+  .ust-etiket {
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: var(--tur-k);
+  }
+  .buyuk-baslik {
+    font-size: 30pt;
+    line-height: 1.05;
+    margin: 1mm 0 6mm !important;
+    padding-bottom: 4mm;
+    border-bottom: 1.2mm solid var(--tur);
+  }
+  .giris {
+    font-size: 11pt;
+    line-height: 1.55;
+    color: #44403c;
+  }
+  .ara-baslik {
+    font-size: 14pt;
+    margin: 9mm 0 3mm !important;
+  }
+  .subeler {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5mm;
+    font-size: 8.8pt;
+  }
+  .subeler li {
+    background: var(--zemin);
+    border-top: 1mm solid var(--tur);
+    border-radius: 1.5mm;
+    padding: 3.5mm;
+  }
+  .sube-ad {
+    font: 700 11.5pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--ant);
+    margin-bottom: 1mm !important;
+  }
+  .sube-tel {
+    font-weight: 600;
+    margin-top: 1mm !important;
+  }
+  .sube-saat {
+    color: var(--gri);
+    font-size: 8pt;
+  }
+  .kullanim {
+    padding-left: 4.5mm;
+    font-size: 9.5pt;
+    line-height: 1.5;
+  }
+  .kullanim li::marker {
+    color: var(--tur);
+  }
+  .site-qr,
+  .ak-qr {
+    display: flex;
+    gap: 5mm;
+    align-items: center;
+    margin-top: 9mm;
+    font-size: 9.5pt;
+  }
+  .site-qr .qr,
+  .ak-qr .qr {
+    width: 26mm;
+    height: 26mm;
+    flex: none;
+  }
+  .icerik-liste {
+    columns: 2;
+    column-gap: 10mm;
+    font-size: 10pt;
+  }
+  .icerik-liste li {
+    padding: 1.15mm 0;
+  }
+  .icerik-liste span {
+    font-weight: 600;
+  }
+  .icerik-liste b {
+    font: 700 10pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--tur-k);
+  }
+  .notlar h2 {
+    font-size: 20pt;
+    margin-bottom: 8mm !important;
+  }
+  .notlar .cizgiler {
+    height: 220mm;
+    background: repeating-linear-gradient(to bottom, transparent 0 9.5mm, #d6d3d1 9.5mm 9.8mm);
+  }
+
+  /* ── Kapak ── */
+  .kapak {
+    display: flex;
+    flex-direction: column;
+  }
+  .kapak-ust {
+    height: 158mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6mm;
+    text-align: center;
+    padding: 0 20mm;
+  }
+  .kapak-logo {
+    width: 150mm;
+    height: auto;
+  }
+  .kapak h1 {
+    font-size: 46pt;
+    line-height: 1;
+    margin-top: 4mm;
+  }
+  .kapak-surum {
+    font-size: 12pt;
+    font-weight: 600;
+    color: var(--tur-k);
+  }
+  .kapak-serit {
+    height: 4mm;
+    background: var(--tur);
+  }
+  .kapak-alt {
+    flex: 1;
+    background: var(--ant);
+    padding: 12mm 18mm 12mm;
+    display: flex;
+    flex-direction: column;
+    color: #f5f5f4;
+  }
+  .kapak-mozaik {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 4mm;
+    min-height: 0;
+  }
+  .kapak-slogan {
+    margin-top: 7mm !important;
+    font: 700 16pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--tur);
+  }
+  .kapak-iletisim {
+    font-size: 10.5pt;
+    margin-top: 1mm !important;
+  }
+
+  /* ── Arka kapak ── */
+  .arka-kapak {
+    background: var(--ant);
+    color: #e7e5e4;
+  }
+  .ak-ic {
+    position: absolute;
+    inset: 30mm 22mm 24mm;
+    display: flex;
+    flex-direction: column;
+  }
+  .ak-logo {
+    background: #fff;
+    border-radius: 3mm;
+    padding: 8mm 10mm;
+    align-self: flex-start;
+  }
+  .ak-logo img {
+    width: 110mm;
+    height: auto;
+    display: block;
+  }
+  .ak-slogan {
+    font: 700 18pt 'Barlow Semi Condensed', sans-serif;
+    color: var(--tur);
+    margin-top: 10mm !important;
+  }
+  .ak-subeler {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6mm;
+    margin-top: 10mm !important;
+    font-size: 9pt;
+  }
+  .ak-subeler .sube-ad {
+    color: #fff;
+  }
+  .ak-qr .qr {
+    background: #fff;
+    padding: 2mm;
+    border-radius: 1.5mm;
+  }
+  .ak-qr {
+    margin-top: 14mm;
+  }
+  .ak-not {
+    margin-top: auto !important;
+    font-size: 7.5pt;
+    color: #a8a29e;
+    line-height: 1.5;
+  }
+
+  @media print {
+    html,
+    body.katalog-govde {
+      background: #fff;
+    }
+    .ekran-bilgi {
+      display: none;
+    }
+    #kitap .pg {
+      margin: 0;
+      box-shadow: none;
+      break-after: page;
+    }
+    #kitap .pg:last-child {
+      break-after: auto;
+    }
+  }
+</style>

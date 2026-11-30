@@ -123,3 +123,9 @@ docs/YENI-YAPI.md: 17 ana ürün grubu (Banyo dağıtıldı: Armatür, Seramik S
 Banyo Mobilyası & Duşakabin, Banyo Aksesuarları & Süzgeçler; yeni "Fırça, Rulo & Boya-Sıva Aletleri"), seri kartı + `modeller`
 (kod satırları), bir kart = bir marka, iki menü (Markalar varsayılan). PDF: her marka **sol sayfada açılımla** başlar, bölüm çift
 sayfaya tamamlanır. **Marka sırası: Fırat, ECA, KAS, Filli Boya, Baumit, Sika**, gerisi ürün alanına göre (YENI-YAPI §6).
+
+## K18 — PDF katalog: üç sürüm, küçük markalar bir arada (2026-11-30, kullanıcı teyitli)
+- PDF üç sürüm üretilir (kullanıcı: "3'ü de seçenek olarak olsun"): **tam** (tüm kod tabloları, sığan yerde iki sütun),
+  **kısa** (her üründe ilk 12 model + "tümü için okutun" QR), **vitrin** (kod tablosu yok, her üründe QR). Sitede üçü de indirilebilir.
+- K17'deki "her marka sol sayfada açılımla" kuralı **4 ve üzeri ürünü olan markalar** için geçerli. Daha küçük markalar
+  "Diğer Markalarımız" bölümünde (kendi açılışıyla) logolu başlık şeridiyle arka arkaya dizilir; markasızlar en sonda "Genel Ürünler".
