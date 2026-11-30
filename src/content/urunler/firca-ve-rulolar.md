@@ -36,6 +36,10 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=244&marid=68&urun=1&tur_id=8901
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=244&marid=68&urun=1&tur_id=8900
+modeller:
+  - ad: Master çanak fırçalar (burgulu, saçaklı, pimli saçaklı)
+    olcu: 65, 80, 100 mm
+    aciklama: Taşlama makinesi için; paslanmaz, pirinç kaplı çelik tel. Pas ve boya sökme, yüzey temizleme.
 ---
 ## Mağazamızdakiler
 - **Boya ruloları (Dekor):** 20 ve 25 cm (sarı, mavi, kırmızı saplı), 10 cm parmak rulo ve yedek ağzı; plastik rulo eleği
@@ -53,3 +57,6 @@ kaynak_sayfalar:
 
 ## Bakım
 Su bazlı boyadan sonra fırça ve ruloyu hemen suyla, yağlı boyadan sonra tinerle temizleyin; boyanın üzerinde kurumasına izin vermeyin.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

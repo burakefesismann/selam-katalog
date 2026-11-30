@@ -29,6 +29,16 @@ gorseller:
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=147&marid=35&urun=1&tur_id=7959
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=147&marid=35&urun=1&tur_id=7959
+modeller:
+  - ad: Master Flap Disk
+    olcu: 115 mm (40, 80 kum) · 180 mm (40, 60, 80 kum)
+    aciklama: Zirkonyum oksit veya alüminyum oksit; metal, döküm ve ahşap yüzeyler için.
+  - ad: Master Cırt Zımpara Tabanı
+    olcu: 115 ve 180 mm
+    aciklama: M14 bağlantı somunlu; yüzeye göre esneyen yumuşak ped.
+  - ad: Master Rulo Sünger Zımpara
+    olcu: 115 mm, 120 kum
+    aciklama: Islak ve kuru kullanıma uygun.
 ---
 ## Mağazamızdakiler
 - **Master flap diskler:** 115 mm (40 ve 80 kum), 180 mm (40, 60 ve 80 kum)
@@ -40,3 +50,6 @@ kaynak_sayfalar:
 Numara küçüldükçe zımpara kabalaşır: 40–60 kum pas, eski boya ve kaynak çapağı için; 80–120 kum yüzey düzeltme için; 150–220 kum boya öncesi son zımpara içindir. Su zımparası ıslatılarak kullanılır, toz yapmaz ve daha ince bir yüzey verir.
 
 Flap diskler avuç taşlamaya takılarak metal yüzeyde düzeltme ve kaynak dikişi temizliğinde kullanılır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

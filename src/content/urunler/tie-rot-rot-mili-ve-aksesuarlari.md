@@ -33,6 +33,13 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7695
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7696
+modeller:
+  - ad: Tie-rot mili (saplama) 17 mm
+    olcu: 100, 120, 150, 200 cm
+  - ad: Tie-rot somunu (kelebek)
+    olcu: 80 mm
+  - ad: Tie-rot aynası
+    olcu: 120 mm
 ---
 ## Mağazamızdakiler
 - **Tie-rot milleri:** 100, 120, 150, 200 cm
@@ -43,3 +50,6 @@ kaynak_sayfalar:
 ## Ne işe yarar?
 - **Tie-rot sistemi** perde ve kolon kalıplarında karşılıklı kalıp yüzlerini birbirine bağlayarak beton basıncına karşı tutar. Mil, kalıbın içinden geçen plastik tie-rot borusunun içine takılır; beton döküldükten sonra mil geri çekilip yeniden kullanılabilir. Somun ve ayna, yükü kalıp yüzeyine dağıtır.
 - **Rot mili** (dişli çubuk), çakmalı rot dübeliyle birlikte asma tavan, tesisat ve kablo tavası askılarında kullanılır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

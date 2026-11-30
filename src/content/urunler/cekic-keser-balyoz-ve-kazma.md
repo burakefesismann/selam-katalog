@@ -33,6 +33,9 @@ gorseller:
   - gorsel: /src/assets/urunler/cekic-keser-balyoz-ve-kazma-1.webp
     alt_metin: İzeltaş ahşap saplı keser
     kaynak_url: https://izeltas.com.tr/en/urunler/keski-ve-cekicler/keserler/6400-keser/
+modeller:
+  - ad: Master Çekiç Ahşap Saplı
+    olcu: 100, 200, 300, 500, 1000, 1500, 2000 g
 ---
 ## Mağazamızdakiler
 - **Master saplı çekiçler:** 100, 200, 300, 500, 1000, 1500, 2000 g
@@ -48,3 +51,6 @@ gorseller:
 - **Söküm demiri:** kalıp sökme, kaldırma ve ayırma.
 
 Sapı çatlak ya da başı gevşemiş aleti kullanmayın; sapını değiştirin.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

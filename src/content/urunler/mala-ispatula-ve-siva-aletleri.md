@@ -39,6 +39,13 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8915
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8922
+modeller:
+  - ad: Master Sıva ve Alçı Teknesi
+    olcu: 35 ve 50 lt
+    aciklama: Esnemeye ve kırılmaya dayanıklı plastik; her türlü sıva ve alçı uygulamasında, temizlik işlerinde.
+  - ad: Master Elastik Kova
+    olcu: 16 lt
+    aciklama: Esnekliği artırılmış plastik; inşaat harcı ve temizlik işlerinde.
 ---
 ## Mağazamızdakiler
 - **Sıvacı malaları (Dekor):** 18, 20, 22, 24, 26 cm; sıvacı küreği 36 cm, serpme küreği 21,5 cm
@@ -55,3 +62,6 @@ Diş büyüklüğü karo ebadıyla birlikte büyür: küçük duvar karolarında
 
 ## Bakım
 Malaları ve ıspatulaları her işten sonra harç ve alçı kurumadan yıkayın; kurumuş harç yüzeyi bozar, sonraki işte iz bırakır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

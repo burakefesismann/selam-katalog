@@ -35,6 +35,10 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=157&marid=68&urun=1&tur_id=9681
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=157&marid=68&urun=1&tur_id=9682
+modeller:
+  - ad: Master Class 60 Seramik Kesme
+    olcu: 60 cm
+    aciklama: Alüminyum gövde, krom kaplı dolu mil; aşınmaya dayanıklı burçlu kızak; düz ve 45° açı cetvelli gönye, seramik destek kolu; elektrostatik boya.
 ---
 ## Mağazamızdakiler
 - **Seramik kesme makineleri:** Master Class 60 cm, Titan 64 cm, Titan Master 94 cm, Herkül açılı 1200 mm
@@ -48,3 +52,6 @@ Makinenin kesme boyu, keseceğiniz en uzun kenardan büyük olmalı. Çapraz kes
 - Çizgiyi tek ve kesintisiz hareketle çekin, ardından kırma ayağıyla karoyu ayırın.
 - Kesme elması aşındığında çizik zayıflar ve karo düzgün kırılmaz; yedek elmas takın.
 - Mermer kesici diskler avuç taşlamaya takılarak mermer, granit ve taşta kullanılır; koruyucu siper, gözlük ve toz maskesiyle çalışın.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4w1 bitti) — sıradaki F6.4w2 Akyüz (kalan hırdavat kartları)
+- Aktif görev: yok (F6.4w bitti) — sıradaki F6.4x Candan
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4w2 — Akyüz** (fırça/rulo, mala, matkap uçları, disk/zımpara, teller, bahçe, el aletleri, el arabası, paspayı/tie-rot, kilit/menteşe, halat/branda, makineler, merdivenler; s.1'deki çalışan telefon/e-postaları ASLA alınmaz). Ardından F6.4x Candan, F6.4q, F6.4r Mesa…
+- **F6.4x — Candan** (YENİ marka; kullanıcı: boru makası, kaynak makinesi paftaları, CM serisi PPRC kaynak makineleri; katalog .katalog-calisma/candan). Ardından F6.4q, F6.4r Mesa, F6.4z…
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -438,6 +438,10 @@
 - w1 (f64w1.cjs): eldiven, ayakkabı/çizme, emniyet kemeri/yağmurluk/alan perdesi, ölçüm aletleri, pas sökücü/MDF/silikon, sprey boya →
   yalnız AÇIK eşleşenler tabloya; "Mağazamızdakiler" listesi olduğu gibi kaldı. Vida, dübel, çivi, bant, tabanca, baret: katalogda
   mağaza ürünü için yeni bilgi yok → dokunulmadı.
+- w2 (f64w2.cjs): 13 kart — Master çanak fırça, tekne/kova, SDS-max keski, somun adaptörü, elmas/seramik kesiciler, flap/cırt/sünger
+  zımpara, Fermo kümes teli (0,57 mm), Master çekiç, ProCut maket bıçağı, paspayları (demir çapı aralıkları), tie-rot 17 mm + somun/ayna,
+  Master asma kilitler, Yakar etriye kolları, Master Class 60 seramik kesme. s.200 sonrası farklı düzen (Kodu|Ürün Adı|Birim|Ebat,
+  sütun sütun) → elle okundu. Markası mağaza listesinde yazmayan ürünler (elektrod, takım çantası, karabina, halat…) eşlenmedi.
 
 ## Yurtbay notları (F6.4v)
 - yurtbay-parse.py (scratchpad): seri adı OZET.md başlığından; tür satırı (SIRLI GRANİT / DUVAR / DEKOR / BORDÜR) + ebat + kalınlık
@@ -669,6 +673,7 @@
 | 2026-11-28 | F6.4u | Onduline: Ondulikit 7 satır, Bituline 25 kod, mahya/aksesuar 6 satır tabloları; yeni Onduline HR çatı levhası kartı (3 görsel) | F6.4u |
 | 2026-11-30 | F6.4v | Yurtbay 2018 kataloğu: güncel sitede olan 91 seri 5 marka-türü kartına tablo (ahşap 12, mermer 15, taş & beton 30, duvar 27, metro/küçük format 7); 6 eski seri alınmadı | F6.4v |
 | 2026-11-30 | F6.4w1 | Akyüz kataloğu: 6 hırdavat kartına mağazadaki ürünlerin tablosu (eldiven 5, ayakkabı/çizme 6, kemer/yağmurluk/perde 4, ölçüm 4, sprey/yapıştırıcı 4, sprey boya 1); F6.4w iki alt göreve bölündü | F6.4w1 |
+| 2026-11-30 | F6.4w2 | Akyüz kataloğu: 13 hırdavat kartına mağazadaki ürünlerin tablosu (paspayı 5, kesiciler 4, zımpara 3, tie-rot 3…); F6.4w tamam | F6.4w2 |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

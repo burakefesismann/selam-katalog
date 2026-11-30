@@ -32,6 +32,10 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=251&marid=38&urun=1&tur_id=8949
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=69&marid=50&urun=1&tur_id=7735
+modeller:
+  - ad: Fermo Kümes Teli
+    olcu: 100 cm (20 m²) · 120 cm (24 m²) · 150 cm (30 m²)
+    aciklama: Tel kalınlığı 0,57 mm.
 ---
 ## Mağazamızdakiler
 - **Kümes teli (Fermo):** 100 cm (20 m²), 120 cm (24 m²), 150 cm (30 m²)
@@ -43,3 +47,6 @@ kaynak_sayfalar:
 - **Rabız teli** sıva taşıyıcı teldir; ahşap ve farklı malzemelerin birleştiği yüzeylerde sıvanın tutunmasını sağlar.
 - **Bağlama teli** inşaat demirlerini birbirine bağlamak için kullanılır; kerpetenle bükülüp kesilir.
 - **Kümes teli** kümes, bahçe ve fide korumada kullanılır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

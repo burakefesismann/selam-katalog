@@ -38,6 +38,12 @@ gorseller:
   - gorsel: /src/assets/urunler/matkap-uclari-sds-hss-agac-cam-seramik-2.webp
     alt_metin: Cam ve seramik delme matkap uçları
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=298&marid=68&urun=1&tur_id=10496
+modeller:
+  - ad: Master SDS-max Keski
+    olcu: 18 × 400 ve 18 × 600 mm (25 mm ağız)
+    aciklama: Yüksek çelik kalitesi, uzun süreli kullanım.
+  - ad: Master Manyetik Somun Adaptörü
+    olcu: 8 × 45 mm
 ---
 ## Mağazamızdakiler
 - **SDS beton uçları:** 5–14 mm arası, 160 ve 210 mm boy; 9x110, 15x210, 14x260, 18x350, 20x350, 22x350 mm
@@ -54,3 +60,6 @@ gorseller:
 - **Seramik ve cam:** cam-seramik ucu ya da elmas delici, darbesiz modda; porselen karoda suyla soğutarak delin.
 - **Ahşap:** sivri uçlu ağaç matkabı, kaçmadan tam yerinden başlar.
 - **Bits:** PH (Phillips) ve PZ (Pozidriv) uçlar farklıdır; vidaya uygun olanı kullanmazsanız vida başı bozulur.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

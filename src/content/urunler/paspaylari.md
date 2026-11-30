@@ -33,6 +33,22 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7692
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7688
+modeller:
+  - ad: Norm tipi paspayı
+    olcu: 25, 30, 50 mm
+    aciklama: Demir çapı 8–24 mm.
+  - ad: Perde-kolon paspayı
+    olcu: 25, 30, 50 mm
+    aciklama: Demir çapı 8–14 mm.
+  - ad: Perde-kolon paspayı
+    olcu: 75 mm
+    aciklama: Demir çapı 10–22 mm.
+  - ad: Mandal tipi paspayı
+    olcu: 25 mm
+    aciklama: Demir çapı 8–18 mm.
+  - ad: Fore kazık paspayı
+    olcu: 50 mm
+    aciklama: Demir çapı 8–12 mm.
 ---
 ## Mağazamızdakiler
 - **Norm paspayı:** 25, 30, 50 mm
@@ -43,3 +59,6 @@ kaynak_sayfalar:
 
 ## Ne işe yarar?
 Paspayı, betonarme demiri ile kalıp arasında betonun örtü kalınlığını (pas payını) sağlar. Demirin kalıba değmesini önler; böylece donatı beton içinde kalarak paslanmaya karşı korunur. Paspayı ölçüsü projede istenen beton örtüsüne göre seçilir: döşeme ve kirişlerde norm tipi, perde ve kolonlarda perde-kolon tipi kullanılır; fore kazık paspayları kazık donatı kafesine takılır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

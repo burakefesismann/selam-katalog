@@ -35,6 +35,19 @@ gorseller:
   - gorsel: /src/assets/urunler/kesici-diskler-elmas-testereler-ve-el-testereleri-2.webp
     alt_metin: Master delikli turbo elmas kesici
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=38&marid=68&urun=1&tur_id=7394
+modeller:
+  - ad: Master Turbo Elmas Kesici
+    olcu: 115 ve 180 mm
+    aciklama: Yüksek kaliteli elmas taneleri; temiz, güvenli ve hızlı, uzun süre kesintisiz kesim.
+  - ad: Master Sürekli Elmas Kesici
+    olcu: 115 ve 180 mm
+    aciklama: Yüksek kaliteli elmas taneleri; temiz, güvenli ve hızlı, uzun süre kesintisiz kesim.
+  - ad: Master Seramik Kesici İnce
+    olcu: 115 ve 180 mm
+    aciklama: Seramik ve fayansta temiz, hassas kesim; düşük titreşim.
+  - ad: Master Ultra İnce Zikzak Elmas Kesici
+    olcu: 180 mm
+    aciklama: Yüksek kaliteli elmas taneleri; temiz, güvenli ve hızlı, uzun süre kesintisiz kesim.
 ---
 ## Mağazamızdakiler
 - **Metal diskleri:** metal kesici 115, 180, 230 mm; ince inox kesici 115 ve 180 mm; metal taşlama 115 ve 180 mm
@@ -52,3 +65,6 @@ gorseller:
 
 ## Güvenlik
 Diskin üzerinde yazan en yüksek devir, makinenin devrinden düşük olmamalı. Sunta testeresi gibi dişli diskler avuç taşlamada geri tepme yapabilir; koruyucu siperle ve iki elle çalışın, gözlük takın.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

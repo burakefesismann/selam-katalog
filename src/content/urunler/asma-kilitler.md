@@ -32,6 +32,13 @@ gorseller:
   - gorsel: /src/assets/urunler/asma-kilitler-1.webp
     alt_metin: Kale pirinç asma kilit
     kaynak_url: https://kalekilit.com.tr/en/kale-locks/hardware-group/padlocks/kale-padlock-brass-40-mm
+modeller:
+  - ad: Master Asma Kilit Sarı Kaplama Uzun
+    olcu: 32 ve 50 mm
+    aciklama: Krom kaplama çelik kanca, paslanmaz yaylar; darbe ve paslanmaya dayanıklı.
+  - ad: Master Asma Kilit Sarı Kaplama
+    olcu: 63 mm
+    aciklama: Krom kaplama çelik kanca, paslanmaz yaylar; darbe ve paslanmaya dayanıklı.
 ---
 ## Mağazamızdakiler
 - **Kale Kilit:** 32, 38, 63 mm
@@ -45,3 +52,6 @@ gorseller:
 
 ## Kale Kilit
 Kale Kilit, ürünlerini Çerkezköy fabrikasında yerli Ar-Ge ile geliştirip ürettiğini ve günde 150.000 kilit, 80.000 silindir ürettiğini belirtir.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

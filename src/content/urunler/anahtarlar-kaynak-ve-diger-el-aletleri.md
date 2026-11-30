@@ -34,6 +34,11 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=90&marid=44&urun=1&tur_id=7561
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=203&marid=58&urun=1&tur_id=8548
+modeller:
+  - ad: Yakar Klasik Etriye Kolu
+    olcu: 10 ve 12 mm
+  - ad: Yakar Makaralı Etriye Kolu
+    olcu: 14–16 mm
 ---
 ## Mağazamızdakiler
 - **Demir bükme anahtarları:** 10, 12, 14, 24 mm
@@ -47,3 +52,6 @@ kaynak_sayfalar:
 - **Demir bükme anahtarı ve etriye kolu:** şantiyede inşaat demirini bükmek ve etriye hazırlamak için; anahtar ölçüsü bükülecek demir çapına göre seçilir.
 - **Elektrod:** ark kaynağında kullanılır; 2,5 mm ince parçalar ve düşük akım, 3,25 mm daha kalın parçalar içindir. Elektrodları kuru yerde saklayın.
 - **Pop perçin tabancası:** kör (pop) perçinle sac ve profilleri tek taraftan birleştirir.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.

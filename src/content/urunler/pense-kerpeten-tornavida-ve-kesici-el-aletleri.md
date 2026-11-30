@@ -42,6 +42,10 @@ gorseller:
   - gorsel: /src/assets/urunler/pense-kerpeten-tornavida-ve-kesici-el-aletleri-1.webp
     alt_metin: İzeltaş opak seri kombine pense
     kaynak_url: https://izeltas.com.tr/en/urunler/boru-anahtarlari-ve-penseler/penseler/3020-kombine-pense-opak-seri/
+modeller:
+  - ad: Master ProCut Maket Bıçağı
+    olcu: 18 mm
+    aciklama: Metal veya plastik gövde; darbeye dayanıklı kasa, kilitlenebilir bıçak.
 ---
 ## Mağazamızdakiler
 - **İzeltaş:** opak pense, opak yan keski, kargaburun, kontrol kalemi, 160 mm pense + 190 mm kontrol kalemi seti, 6" izoleli kurbağacık
@@ -56,3 +60,6 @@ gorseller:
 - Knipex, bu tip kerpetenlerin bağ telini tek hamlede bükmek ve kesmek için tasarlandığını, kesici ağızların yaklaşık 61 HRC sertliğe kadar ek olarak sertleştirildiğini belirtir.
 - Kontrol kalemi yalnızca fazın varlığını gösterir; elektrik işine başlamadan önce sigortayı kapatın.
 - Saplardaki izolasyon tutuş konforu sağlar; gerilim altında çalışmaya uygunluk yalnızca 1000 V (VDE) işaretli aletlerde geçerlidir.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Ölçü stoğu değişebilir, bize sorun.
