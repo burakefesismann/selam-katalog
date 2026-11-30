@@ -53,7 +53,7 @@ const markalar = defineCollection({
       web_sitesi: ops(adres),
       /**
        * Kalite belgeleri (TSE, ISO, CE…) — üreticinin resmi sitesindeki belge/sayfa adresi (F6.7).
-       * `gecerlilik` = belgedeki son geçerlilik tarihi; geçmişse belge sitede gösterilmez (gecerliBelgeler()).
+       * `gecerlilik` = belgedeki son geçerlilik tarihi (bilgi amaçlı; süresi geçmiş belge de gösterilir — K19).
        */
       belgeler: z
         .array(z.object({ ad: metin, url: adres, gecerlilik: ops(z.coerce.date({ message: 'Tarih YYYY-AA-GG olmalı' })) }))

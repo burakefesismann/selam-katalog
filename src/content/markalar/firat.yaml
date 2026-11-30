@@ -31,6 +31,9 @@ belgeler:
     gecerlilik: 2027-09-10
   - ad: ISO 10002 Müşteri Memnuniyeti
     url: https://www.firat.com/cmsfiles/certificates/tse-iso-10002-3.pdf
+  - ad: TSE – PPRC Borular
+    url: https://www.firat.com/cmsfiles/certificates/ts-iso-15874-2-firat-pp-borular.pdf
+    gecerlilik: 2026-10-11
   - ad: TSE – PPRC Ek Parçalar
     url: https://www.firat.com/cmsfiles/certificates/ts-iso-15874-3-pp-boru-ek-parcalari.pdf
     gecerlilik: 2027-10-26
@@ -70,5 +73,8 @@ belgeler:
   - ad: TSE – Yağmur Olukları
     url: https://www.firat.com/cmsfiles/certificates/ts-607-yagmur-oluklari-ve-ekleme-parcalari.pdf
     gecerlilik: 2026-12-31
+  - ad: TSE – Perde Rayları
+    url: https://www.firat.com/cmsfiles/certificates/7456/tsek-3426-perde-rayi-2.pdf
+    gecerlilik: 2016-11-28
   - ad: Tüm belgeler
     url: https://www.firat.com/urunler/kalite-belgeleri-teknik-dokumanlar

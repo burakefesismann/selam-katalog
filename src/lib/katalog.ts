@@ -222,11 +222,6 @@ export async function anaKategoriyeGoreGrupla(urunler: Urun[]): Promise<{ katego
     .filter((g) => g.urunler.length > 0);
 }
 
-/** Markanın süresi geçmemiş belgeleri (F6.7). Derleme anında bakılır; site her yayında yeniden derlenir. */
-export function gecerliBelgeler(marka: Marka, bugun = new Date()) {
-  return marka.data.belgeler.filter((b) => !b.gecerlilik || b.gecerlilik.getTime() >= bugun.setHours(0, 0, 0, 0));
-}
-
 export async function getMarkaUrunleri(markaId: string): Promise<Urun[]> {
   return (await getUrunler()).filter((u) => u.data.markalar.some((m) => m.id === markaId));
 }

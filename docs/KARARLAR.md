@@ -129,3 +129,8 @@ sayfaya tamamlanır. **Marka sırası: Fırat, ECA, KAS, Filli Boya, Baumit, Sik
   **kısa** (her üründe ilk 12 model + "tümü için okutun" QR), **vitrin** (kod tablosu yok, her üründe QR). Sitede üçü de indirilebilir.
 - K17'deki "her marka sol sayfada açılımla" kuralı **4 ve üzeri ürünü olan markalar** için geçerli. Daha küçük markalar
   "Diğer Markalarımız" bölümünde (kendi açılışıyla) logolu başlık şeridiyle arka arkaya dizilir; markasızlar en sonda "Genel Ürünler".
+
+## K19 — Marka belgeleri: süresi geçmiş belgeler de gösterilir (2026-11-30, kullanıcı kararı)
+- Marka sayfasındaki "Belgeler" listesine (F6.7) üreticinin resmi sitesindeki kalite belgeleri (TSE, ISO, CE, garanti…) link olarak
+  konur; belge kopyalanmaz. Kullanıcı: "süresi geçmiş de olsa belgeler ekli olsun" → son geçerlilik tarihi geçmiş belgeler de eklenir
+  ve gösterilir. Tarih `gecerlilik` alanına bilgi olarak yazılır, sitede gizleme yapılmaz.

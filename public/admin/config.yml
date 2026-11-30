@@ -235,7 +235,7 @@ collections:
         fields:
           - { label: Belge adı, name: ad, widget: string, hint: 'Kısa. Ör: TSE Belgesi, ISO 9001, CE Belgesi' }
           - { label: Belge adresi, name: url, widget: string, hint: 'PDF ya da belge sayfası. Ör: https://www.firat.com/belgeler/tse.pdf', pattern: ['^https?://.+', 'https:// ile başlamalı'] }
-          - { label: Son geçerlilik tarihi, name: gecerlilik, widget: datetime, type: date, format: 'YYYY-MM-DD', required: false, hint: 'Belgenin üzerindeki "son geçerlilik tarihi". Bu tarih geçince belge sitede gizlenir. Süresiz belgede boş bırak.' }
+          - { label: Son geçerlilik tarihi, name: gecerlilik, widget: datetime, type: date, format: 'YYYY-MM-DD', required: false, hint: 'Belgenin üzerindeki "son geçerlilik tarihi" (bilgi için; süresi geçse de belge sitede görünür). Süresiz belgede boş bırak.' }
       - label: Sıra
         name: sira
         widget: number
