@@ -35,11 +35,8 @@ kaynak_sayfalar:
 sira: 30
 gorseller:
   - gorsel: /src/assets/urunler/firat-gediz-pvc-atik-su-borulari-1.webp
-    alt_metin: Fırat contalı PVC atık su boruları
-    kaynak_url: https://www.firat.com/pvc-boru-atik-su-sistemleri/pvc-dublex-boru-ve-ek-parcalari
-  - gorsel: /src/assets/urunler/firat-gediz-pvc-atik-su-borulari-2.webp
-    alt_metin: Fırat contalı PVC atık su borusu
-    kaynak_url: https://www.firat.com/pvc-boru-atik-su-sistemleri/pvc-dublex-boru-ve-ek-parcalari
+    alt_metin: Mavi çizgili Fırat Gediz PVC atık su borusu
+    kaynak_url: https://www.firat.com/cmsfiles/certificates/firatboru-genel-urun-katalogu.pdf
 modeller:
   - kod: "7026050050"
     ad: Fıratboru 2.2 mm PVC Atık Su Boruları

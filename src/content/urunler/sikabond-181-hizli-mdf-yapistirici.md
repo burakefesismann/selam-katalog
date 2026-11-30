@@ -34,11 +34,8 @@ kaynak_sayfalar:
 sira: 20
 gorseller:
   - gorsel: /src/assets/urunler/sikabond-181-hizli-mdf-yapistirici-1.webp
-    alt_metin: "Hızlı MDF yapıştırıcı seti: siyanoakrilat yapıştırıcı ve aktivatör sprey"
-    kaynak_url: https://irl.sika.com/en/diy-markets/adhesives/superglue-activators/everbuild-mitre-fast.html
-  - gorsel: /src/assets/urunler/sikabond-181-hizli-mdf-yapistirici-2.webp
-    alt_metin: MDF pervaz köşesinin hızlı yapıştırıcı setiyle birleştirilmesi
-    kaynak_url: https://irl.sika.com/en/diy-markets/adhesives/superglue-activators/everbuild-mitre-fast.html
+    alt_metin: "SikaBond-181 hızlı yapıştırıcı seti: yapıştırıcı ve aktivatör sprey"
+    kaynak_url: https://tur.sika.com/dms/getdocument.get/42c8de55-228a-4650-a410-11bb09b1d734/abc_katalog_2026.pdf
 ---
 ## Nasıl çalışır?
 Set, jel kıvamında siyanoakrilat yapıştırıcı ile sprey aktivatörden oluşur. Genellikle yapıştırıcı bir yüzeye sürülür, aktivatör karşı yüzeye püskürtülür; parçalar birleştirildiğinde yapıştırıcı çok hızlı sertleşir. Mobilya montajında MDF parçaların hızlıca birleştirilmesinde yaygın olarak kullanılır.

@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.5 bitti) — sıradaki için kullanıcıya sorulacak (bkz. Sıradaki)
+- Aktif görev: yok (F6.5d bitti) — sıradaki F6.5e görsel turu devamı (diğer markalar)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,10 +173,8 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- PLAN'daki açık işlerin hepsi kullanıcıdan bir şey bekliyor → /devam'da KULLANICIYA SOR, hangisiyle devam edilecek:
-  F6.4z askıdaki markalar (Nesil Vana, Tellioğlu, ECA banyo dolabı — kullanıcı "en son"), F4.5 çözüm sayfaları (Mantolama içeriği
-  beyin takımından), F4.1 sihirbaz (kurallar beyin takımından), F4.4 WhatsApp (numara), F5.1 alan adı (DNS), mağaza fotoğrafları
-  (Kullanıcıdan beklenenler listesi).
+- **F6.5e — Görsel turu devamı**: kalan markaların kart görsellerini toplu kontrol (ECA, KAS, Baumit, Filli, Serel… model/marka
+  uyuşmazlığı; kontakt.cjs ile 30'arlı sayfa). Sonra kullanıcıya sorulacak işler: F6.4z askıdaki markalar, F4.5, F4.1, F4.4, F5.1.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -203,6 +201,9 @@
   YANLIŞ MARKA GÖRSELİ KALDIRILDI (F6.5a, 2026-11-30): Diğer Marka Bataryalar (Foma Voyage — resmi site yok; KAS görseli vardı),
   Diğer Marka Musluklar (Hazal — resmi site yok; KAS görseli), Kombi & Radyatör Aksesuarları (Fırat kombi seti — Fırat sitesinde
   yok; KAS görseli), Sifonlar & Kadalar (Fırat/Visam — sitelerde yok; ECA görseli).
+  F6.5d (kullanıcı turu): Sika Hızlı Priz Alan Harçlar / MonoPlug (MonoTop-108 torbası vardı; Sika sayfalarında görsel yok),
+  Tinerler (Genç — resmi site yok; DYO görseli vardı) → görselsiz. Fırat PPRC küresel vana (plastik gövde) görseli yok (kartta
+  pirinç vana + radyatör vanası görseli var, onlar da kartta).
 - [ ] (İsteğe bağlı) 18 markanın logosu internetten uygun boyutta bulunamadı: AKY, Baykara, BTM, Çukurova, Dekor, Foma, Genç,
   Gezer, Hazal, KAS, KBS, Knipex, Master, MBT, Samtel, Saraylı, Weber, Yakar. Tedarikçiden/katalogdan logo dosyası gelirse eklenir.
 - [ ] docs/FIRMA.md'deki ⚠ işaretli bilgilerin teyidi (özellikle Güneysu Depo telefonu, e-posta)
@@ -450,6 +451,9 @@
 - F6.5c: eski kataloglardan yalnız Serel klozet kapakları (2026-1 listesi s.27: Irmak Slim = x423, Pelin Slim = x425; görsel ↔ başlık
   eşleşmesi pymupdf get_image_rects ile konumdan). Baumit katalog görselleri ≤350 px; ECA teknik s.2 ve KAS görselleri grup kolajı;
   Fırat 2022 koruge görseli mavi iç yüzeyli (bizimki turuncu) → kullanılmadı. Ondulikit kaynak_url boş = kullanıcı fotoğrafı (doğru).
+- F6.5d: Gediz = firat/genel-urun-katalogu s.65 (333×144, mavi çizgili, K14). SikaBond-181 = Sika TR "ABC katalog 2026"
+  (tur.sika.com …/abc_katalog_2026.pdf s.16, 254×426, K14). Toplu kontrol: kontakt.cjs ile marka kartlarının 1. görselleri tek
+  sayfada → Fırat + Sika bitti (Sikafloor-2 SynTop görseli doğru: kartta model var). Diğer markalar F6.5e.
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -735,6 +739,7 @@
 | 2026-11-30 | F6.5a | Yanlış marka görselleri: Mesa Arte süzgeç (2, kırpıldı), UKS Winroof şıngıl (3), Master panç (3); Foma, Hazal, Fırat kombi, sifon kartlarından başka marka görselleri kaldırıldı (mağaza fotoğrafı bekliyor) | F6.5a |
 | 2026-11-30 | F6.5b | Satıcı görselleri → resmi: Güral Jade klozet (2) + Arya lavabo, Marshall tiner + Protect, BTM BTR 200 / Ekobit / Elasto Dry Roof | F6.5b |
 | 2026-11-30 | F6.5c | Eski kataloglar tarandı: Serel klozet kapakları → resmi Irmak Slim / Pelin Slim (K14); diğerlerinde daha iyi görsel yok (mağaza fotoğrafı listesi); F6.5 tamam | F6.5c |
+| 2026-11-30 | F6.5d | Kullanıcı turu: Gediz mavi çizgili, SikaBond-181 Sika TR ambalajı; MonoPlug ve Tinerler yanlış ürün görselleri kaldırıldı; Fırat + Sika tüm kartlar kontrol | F6.5d |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |
