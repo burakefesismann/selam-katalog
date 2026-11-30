@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4x bitti) — sıradaki F6.4q
+- Aktif görev: yok (F6.4q bitti) — sıradaki F6.4r Mesa
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4q — Katalogsuz mevcut markaların gözden geçirilmesi** (görselsiz kartlar: Visam iç takım, Visam ara kesme, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri, Sika ıslak hacim bantları; PLAN F6.4q). Ardından F6.4r Mesa, F6.4z sorulacak markalar.
+- **F6.4r — Mesa** (katalog: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK, .katalog-calisma/mesa). Ardından F6.4z sorulacak markalar (Nesil Vana, Tellioğlu, ECA banyo dolabı), F6.5 görsel yenileme.
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -193,11 +193,14 @@
   Mağazada çekilebilir ya da üreticiden yüksek çözünürlüklü görsel istenebilir. Güncel liste: `npm run gorsel:rapor`.
 - [ ] Şu ürünlerin fotoğrafı gerekli — mağazada çekilebilir ya da üreticiden istenebilir (resmi sitede görsel yok):
   Flatörler (ECA sayfası liste, görsel yok), Basınç düşürücü ECA modeli (KAS görseli kullanıldı), Serel Klozet Kapakları
-  (Blaze Slim sayfası yok), Rezervuar İç Takımları & Klozet Kapakları (Visam/Aryak), KAS Eviye Bataryaları (Berilyum sayfası yok),
+  (Blaze Slim sayfası yok), KAS Eviye Bataryaları (Berilyum sayfası yok),
   İzocam Maxibord XPS ve Terrawool (doğru ambalaj
   belirsiz),
   Weber Dress ince sıva (bayi görseli 768 px, küçük), BTM Elasto DryRoof (görsel eski "Dry Roof" ambalajı), Beybi/AKY iş eldivenleri (resmi
   görsel renk uyuşmuyor), Fırat sifon-kada (resmi sayfa yok).
+  GÖRSELSİZ (F6.4q, 2026-11-30): Stina Duş Tekneleri (Stina sitesi ve güncel kataloğu artık yalnız duşakabin), Sika Islak Hacim
+  Su Yalıtım Bantları (hiçbir Sika ülke sitesinde ürün fotoğrafı yok, PDF'lerde de yok), Doğalgaz Boru Kelepçeleri & Tüpgaz
+  Hortumu (Baykara'nın resmi sitesi yok; yalnız pazaryeri ilanları).
 - [ ] (İsteğe bağlı) 18 markanın logosu internetten uygun boyutta bulunamadı: AKY, Baykara, BTM, Çukurova, Dekor, Foma, Genç,
   Gezer, Hazal, KAS, KBS, Knipex, Master, MBT, Samtel, Saraylı, Weber, Yakar. Tedarikçiden/katalogdan logo dosyası gelirse eklenir.
 - [ ] docs/FIRMA.md'deki ⚠ işaretli bilgilerin teyidi (özellikle Güneysu Depo telefonu, e-posta)
@@ -430,6 +433,12 @@
 - Ortak dus-tekneleri kartı → Stina Duş Tekneleri (görselsiz, F6.4q); Samir oval tekne görseli samir-dus-tekneleri-1 oldu.
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
+
+## Görselsiz kartlar notu (F6.4q)
+- Visam: ürün listesi JS'siz HTML'de: /urunler/<id>/<ad>.htm; görsel /Dosyalar/Urun/<ad>_<no>.jpg (_thumb'sız = 1600 px veya ~470 px).
+  Ankastre stop valf = ara kesme valfi (yuvarlak/yıldız/kare volanlı). Teos (roket flotörlü) iç takım, Leylak kapak (469 px → K14).
+- Türkoğlu: ürün sayfası og:image yanlış olabilir; asıl görsel files/products/<grup>/<ad>_vys.jpg (800 px, çok beyaz boşluk →
+  sharp trim + 20 px kenar + K14). PN16 büyük çap küresel vanada hangi tip (ekonomik/endüstriyel) olduğu belli değil → görsel alınmadı.
 
 ## Candan notları (F6.4x)
 - Yeni marka candan (logo candanmakina.com/images/logo.gif). Görseller panel.candanmakina.com/uploads/?folder=products&width=1024&resize=0&file=<hash>.jpg
@@ -680,6 +689,7 @@
 | 2026-11-30 | F6.4w1 | Akyüz kataloğu: 6 hırdavat kartına mağazadaki ürünlerin tablosu (eldiven 5, ayakkabı/çizme 6, kemer/yağmurluk/perde 4, ölçüm 4, sprey/yapıştırıcı 4, sprey boya 1); F6.4w iki alt göreve bölündü | F6.4w1 |
 | 2026-11-30 | F6.4w2 | Akyüz kataloğu: 13 hırdavat kartına mağazadaki ürünlerin tablosu (paspayı 5, kesiciler 4, zımpara 3, tie-rot 3…); F6.4w tamam | F6.4w2 |
 | 2026-11-30 | F6.4x | Candan yeni marka + logo; 3 kart (PPRC kaynak makineleri 13 model, kaynak paftaları 14, plastik boru makası 2), 6 resmi görsel | F6.4x |
+| 2026-11-30 | F6.4q | Görselsiz 6 karttan 3'ü resmi sitelerden görsellendi (Visam ara kesme 3, Visam iç takım+kapak 2, Türkoğlu yangın 2); Stina tekne, Sika bant, Baykara kelepçe → mağaza fotoğrafı | F6.4q |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

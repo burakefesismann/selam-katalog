@@ -19,9 +19,17 @@ ilgili_urunler:
   - serel-klozetler
   - eca-musluklar-ve-taharet-musluklari
   - serel-rezervuar-ic-takimlari
-kaynak_sayfalar: []
+kaynak_sayfalar:
+  - https://www.visam.com.tr/urunler/34/basmali-sistem-rezervuar-ic-takimlari.htm
+  - https://www.visam.com.tr/urunler/41/termoplast-klozet-kapaklari.htm
 sira: 30
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/rezervuar-ic-takimlari-ve-klozet-kapaklari-1.webp
+    alt_metin: Visam Teos basmalı rezervuar iç takımı (flotör ve boşaltma valfi)
+    kaynak_url: https://www.visam.com.tr/urunler/34/basmali-sistem-rezervuar-ic-takimlari.htm
+  - gorsel: /src/assets/urunler/rezervuar-ic-takimlari-ve-klozet-kapaklari-2.webp
+    alt_metin: Visam Leylak yavaş kapanan klozet kapağı
+    kaynak_url: https://www.visam.com.tr/urunler/41/termoplast-klozet-kapaklari.htm
 ---
 ## Mağazamızdakiler
 - **Klozet kapakları:** Visam Leylak yavaş kapanan, Visam Melisa termoplast

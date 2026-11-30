@@ -23,9 +23,19 @@ ilgili_urunler:
   - kas-ankastre-ara-musluklari
   - eca-musluklar-ve-taharet-musluklari
   - aryak-musluklar-ve-ara-kesme-valfleri
-kaynak_sayfalar: []
+kaynak_sayfalar:
+  - https://www.visam.com.tr/urunler/105/ankastre-stop-valfler.htm
 sira: 10
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/ara-kesme-valfleri-1.webp
+    alt_metin: Visam yuvarlak volanlı ankastre stop valf (ara kesme valfi)
+    kaynak_url: https://www.visam.com.tr/urunler/105/ankastre-stop-valfler.htm
+  - gorsel: /src/assets/urunler/ara-kesme-valfleri-2.webp
+    alt_metin: Visam yıldız volanlı ankastre stop valf
+    kaynak_url: https://www.visam.com.tr/urunler/105/ankastre-stop-valfler.htm
+  - gorsel: /src/assets/urunler/ara-kesme-valfleri-3.webp
+    alt_metin: Visam kare volanlı ankastre stop valf
+    kaynak_url: https://www.visam.com.tr/urunler/105/ankastre-stop-valfler.htm
 ---
 ## Mağazamızdaki modeller
 - E.C.A. ve Aryak ara kesme valfleri kendi kartlarında (ECA Ara Musluklar & Taharet, Aryak Musluklar & Ara Kesme Valfleri, KAS Ankastre Ara Muslukları).

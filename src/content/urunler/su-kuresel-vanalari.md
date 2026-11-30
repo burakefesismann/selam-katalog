@@ -25,9 +25,17 @@ ilgili_urunler:
   - kas-su-kuresel-vanalari
   - eca-su-kuresel-vanalari
   - galvaniz-boru-ve-ek-parcalari
-kaynak_sayfalar: []
+kaynak_sayfalar:
+  - https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/yangin-vanasi-2-1-dusuruculu
+  - https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/itfaiye-baglanti-agzi
 sira: 30
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/su-kuresel-vanalari-1.webp
+    alt_metin: Türkoğlu düşürücülü yangın vanası, rakorlu
+    kaynak_url: https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/yangin-vanasi-2-1-dusuruculu
+  - gorsel: /src/assets/urunler/su-kuresel-vanalari-2.webp
+    alt_metin: Türkoğlu itfaiye bağlantı ağzı
+    kaynak_url: https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/itfaiye-baglanti-agzi
 ---
 ## Mağazamızdakiler
 - **Türkoğlu PN16:** 2-1/2", 3" ve 4"
