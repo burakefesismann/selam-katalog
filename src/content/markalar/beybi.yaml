@@ -10,3 +10,6 @@ web_sitesi: https://beybi.com.tr
 sira: 750
 logo: /src/assets/markalar/beybi.svg
 logo_kaynak_url: https://beybi.com.tr/
+belgeler:
+  - ad: Sertifikalar
+    url: https://beybi.com.tr/sertifikalar

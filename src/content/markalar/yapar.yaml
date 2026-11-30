@@ -9,3 +9,6 @@ sira: 710
 logo: /src/assets/markalar/yapar.svg
 logo_kaynak_url: https://www.yaparlar.com/
 web_sitesi: https://www.yaparlar.com/
+belgeler:
+  - ad: Sertifikalar
+    url: https://yaparlar.com/sertifikalar/

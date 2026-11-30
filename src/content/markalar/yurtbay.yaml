@@ -13,3 +13,25 @@ web_sitesi: https://www.yurtbayseramik.com
 sira: 350
 logo: /src/assets/markalar/yurtbay.svg
 logo_kaynak_url: https://www.yurtbayseramik.com/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.yurtbayseramik.com/uploads/2026/04/iso-9001-2015-kys-tr.pdf
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.yurtbayseramik.com/uploads/2026/04/iso-14001-2015-cys-tr.pdf
+  - ad: ISO 50001 Enerji Yönetimi
+    url: https://www.yurtbayseramik.com/uploads/2025/11/iso-50001-2018-enys-belgesi-2025.pdf
+    gecerlilik: 2028-10-16
+  - ad: ISO 27001 Bilgi Güvenliği
+    url: https://www.yurtbayseramik.com/uploads/2025/07/iso-27001-2022-bgys-2025.pdf
+  - ad: TSE – Seramik Karolar (TS EN 14411)
+    url: https://www.yurtbayseramik.com/uploads/2026/11/ts-en-14411-2016-urun-uygunluk-bel-2026-rev1.pdf
+  - ad: Çevre Etiketi Belgesi
+    url: https://www.yurtbayseramik.com/uploads/2025/01/cevre-etiketi-belgesi-tr-2025.pdf
+  - ad: EPD – Duvar Karosu
+    url: https://www.yurtbayseramik.com/uploads/2022/12/epd-cevresel-urun-beyani-duvar-karosu-rev1.pdf
+  - ad: EPD – Sırlı Porselen Karo
+    url: https://www.yurtbayseramik.com/uploads/2022/12/epd-cevresel-urun-beyani-sirli-porselen-karo-rev1.pdf
+  - ad: Sıfır Atık Belgesi
+    url: https://www.yurtbayseramik.com/uploads/2025/09/sifir-atik-belgesi-2025.pdf
+  - ad: Tüm belgeler
+    url: https://www.yurtbayseramik.com/tr/kalite

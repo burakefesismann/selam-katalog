@@ -9,3 +9,31 @@ web_sitesi: https://www.kalekilit.com.tr
 sira: 500
 logo: /src/assets/markalar/kale-kilit.svg
 logo_kaynak_url: https://www.kalekilit.com.tr/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2025-03/scan.pdf
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2025-07/iso_14001_2015_tr.pdf
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2025-07/iso_45001_2018_tr.pdf
+  - ad: ISO 50001 Enerji Yönetimi
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2024-01/iso_50001_enys.pdf
+  - ad: ISO 10002 Müşteri Memnuniyeti
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2025-02/iso_10002_2018_musteri_memnuniyeti_yonetimi_sertifikasi_3.pdf
+  - ad: ISO 27001 Bilgi Güvenliği
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2026-09/ts-en-iso-27001-bilgi-guvenligi-yonetim-sistemi-belgesi.pdf
+  - ad: TSE – Kapı Kilitleri (TS EN 12209)
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2026-08/EN_12209-TR.PDF
+    gecerlilik: 2027-07-06
+  - ad: TSE – Silindirler (TS EN 1303)
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2026-09/kale-kilit-09-05-tr.pdf
+    gecerlilik: 2027-09-19
+  - ad: TSE – Elektromekanik Kilitler (TS EN 14846)
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2025-05/b-019_12_ts_en_14846_urun_belgesi_2.pdf
+    gecerlilik: 2026-04-04
+  - ad: Kitemark Sertifikası
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2020-12/kitemark-sertifikasi-732561.pdf
+  - ad: Hizmet Yeterlilik Belgesi
+    url: https://www.kalekilit.com.tr/sites/kalekilit.com.tr/files/2024-01/hizmet_yeterlilik_belgesi.pdf
+  - ad: Tüm belgeler
+    url: https://www.kalekilit.com.tr/tr/sertifikalar/kilit

@@ -9,3 +9,21 @@ web_sitesi: https://www.orkabanyo.com
 sira: 300
 logo: /src/assets/markalar/orka.svg
 logo_kaynak_url: https://www.orkabanyo.com/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://www.orkabanyo.com/uploads/2026/04/iso-9001-turkce.pdf
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://www.orkabanyo.com/uploads/2026/04/iso-14001-turkce.pdf
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://www.orkabanyo.com/uploads/2026/04/iso-45001-turkce.pdf
+  - ad: ISO 10002 Müşteri Memnuniyeti
+    url: https://www.orkabanyo.com/uploads/2026/04/iso-10002-turkce.pdf
+  - ad: ISO 27001 Bilgi Güvenliği
+    url: https://www.orkabanyo.com/uploads/2025/09/orka-27001.pdf
+  - ad: TSE – Banyo Mobilyaları (TS EN 14749)
+    url: https://www.orkabanyo.com/uploads/2026/06/ts-en-14749-urun-yeterlilik-belgesi-tr.pdf
+    gecerlilik: 2026-11-12
+  - ad: Hizmet Yeterlilik Belgesi
+    url: https://www.orkabanyo.com/uploads/2026/06/12487-hizmet-yeterlilik-belgesi.pdf
+  - ad: Tüm belgeler
+    url: https://www.orkabanyo.com/tr/kalite/kalite-belgeleri

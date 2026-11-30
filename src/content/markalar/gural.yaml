@@ -11,3 +11,6 @@ web_sitesi: https://guralvit.com.tr
 sira: 330
 logo: /src/assets/markalar/gural.svg
 logo_kaynak_url: https://guralvit.com.tr/
+belgeler:
+  - ad: Sertifikalar
+    url: https://guralvit.com.tr/sertifikalar

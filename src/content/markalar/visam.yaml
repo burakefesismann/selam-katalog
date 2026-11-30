@@ -4,3 +4,6 @@ logo: /src/assets/markalar/visam.webp
 logo_kaynak_url: https://www.visam.com.tr/
 web_sitesi: https://www.visam.com.tr/
 sira: 380
+belgeler:
+  - ad: Belgeler
+    url: https://www.visam.com.tr/belgelerimiz.htm

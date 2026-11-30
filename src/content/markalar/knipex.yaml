@@ -7,3 +7,8 @@ aciklama: |-
   - 280 mm kerpeten (bağ telini bükme ve kesme)
 web_sitesi: https://www.knipex.com
 sira: 450
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://web-assets.knipex.com/sites/default/files/documents/10575398/certificate-din-en-iso-9001-2015.pdf
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://web-assets.knipex.com/sites/default/files/documents/10530000/certificate-din-en-iso-14001-2015.pdf

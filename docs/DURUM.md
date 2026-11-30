@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.7b bitti) — sıradaki F6.7c (banyo/hırdavat markalarının belgeleri)
+- Aktif görev: yok (F6.7 bitti) — sıradaki için kullanıcıya sor (F6.4z, F4.x, F5.1, mağaza fotoğrafları)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- F6.7c marka belgeleri (banyo/hırdavat markaları). Diğer açık işler kullanıcı kararı bekliyor: F6.4z askıdaki markalar,
+- Açık işlerin hepsi kullanıcı kararı bekliyor → /devam'da SOR: F6.4z askıdaki markalar,
   F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
 ## Kullanıcıdan beklenenler
@@ -472,8 +472,13 @@
   - Bulunamadı: Aryak (armusluk.com.tr/medya/urun-sertifikalari kendi sitesinde "Server Error" veriyor), Weber (tr.weber Cloudflare
     ile otomatik erişimi engelliyor), Baymak ve Selsil (sitede belge yok — kullanıcı 2026-11-30: "boşver", ARANMAZ).
   - Kullanıcı adresleri verdi: Weber https://www.tr.weber/search-document, KAS https://kas.com.tr/category/belgeler/ — ikisi de
-    curl'e ve web okuma aracına 403 (Cloudflare). Tarayıcıyı taklit ederek aşmak YASAK (izin verilmedi). Yol: kullanıcı sayfayı
-    tarayıcıda "Farklı kaydet → Web sayfası, yalnızca HTML" ile kaydedip dosyayı verir → linkler dosyadan çıkarılır.
+    curl'e ve web okuma aracına 403 (Cloudflare). Tarayıcıyı taklit ederek aşmak YASAK (izin verilmedi). Kullanıcı: "o sitelere
+    yönlendirsin yeterli" → ikisine tek "Tüm belgeler" linki kondu (tek tek belge yok).
+- F6.7c (2026-11-30): 10 markaya 38 belge — Orka 8, Yurtbay 10 (karo + ISO; yapı kimyasalı TSE'leri mağazada yok, alınmadı),
+  Kale Kilit 12, Knipex 2 (ISO 9001/14001); Güral, Visam, Yuma, Yaparlar, Beybi, Samir 1'er (belge sayfası — belgeler sitede resim).
+  - Bulunamadı: Stina, Mesa, Dömark, İzeltaş, Bosch, KL Pro, Wonder (sitede belge sayfası yok).
+  - DİKKAT: istanbulfirca.com.tr ana sayfasında casino reklam linkleri var (site ele geçirilmiş olabilir) — kullanıcıya söylendi;
+    marka sayfasındaki web sitesi linki kaldırılsın mı kararı kullanıcıda.
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -764,6 +769,7 @@
 | 2026-11-30 | F6.7a | Marka belgeleri: şema + panel + marka sayfası; 7 markaya 75 belge (süresi geçmiş 17 belge konmadı) | F6.7a |
 | 2026-11-30 | F6.7a düzeltme | Kullanıcı: süresi geçmişler de olsun (K19) → 20 belge eklendi, toplam 95; gizleme kaldırıldı | F6.7a |
 | 2026-11-30 | F6.7b | Yapı/tesisat markaları: 10 markaya 87 belge (Onduline, UKS, BTM, MBT, Poelsan, Sumak, Teknopomp, Türkoğlu, Tesay, Candan) | F6.7b |
+| 2026-11-30 | F6.7c | Banyo/hırdavat: 10 markaya 38 belge (Orka, Yurtbay, Kale Kilit, Knipex + 6 belge sayfası); Weber ve KAS'a belge sayfası linki | F6.7c |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |
