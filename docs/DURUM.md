@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4r bitti) — sıradaki F6.4z sorulacak markalar
+- Aktif görev: F6.6a PDF katalog yeni düzen — yapı ve sayfalayıcı (kullanıcı 2026-11-30: F6.4z askıda, önce PDF)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
