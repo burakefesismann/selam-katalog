@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4w Akyüz — taslak → onay → kartlar
+- Aktif görev: F6.4w1 Akyüz (iş güvenliği, ölçüm, vida/dübel/çivi, bant, tabanca, silikon/sprey)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 

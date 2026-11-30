@@ -1,6 +1,6 @@
 # Akyüz (AKY) — taslak (F6.4w)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Akyüzler Nalburiye ürün kataloğu (Eylül 2021, 370 s.; fiyat yok). Çok markalı toptancı
+> Durum: **ONAYLANDI 2026-11-30 — yalnız mağazadakiler (Önerilen). İki alt görev: F6.4w1, F6.4w2 (PLAN).** Kaynak: Akyüzler Nalburiye ürün kataloğu (Eylül 2021, 370 s.; fiyat yok). Çok markalı toptancı
 > kataloğu: AKY, Master, Rulomas, Akbant, Aktel, Spring Garden, Cobra, Yaparlar, Gezer, Kale, Yuma, Mano, Magmaweld, Meridyen…
 > Tablolar: ürün adı + "Art. No" + ebat + birim/kutu/koli. Sayısal Art. No'lar (506116 gibi) toptancının kendi stok numarası →
 > alınmaz; Master'ın harfli kodları (FMN316 gibi) ürün kodu → alınabilir. **s.1'deki çalışan telefon/e-postaları ASLA alınmaz.**
