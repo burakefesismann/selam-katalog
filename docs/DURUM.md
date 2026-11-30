@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.5b bitti) — sıradaki F6.5c büyütülmüş/fotoğraf gerekli görseller
+- Aktif görev: yok (F6.5 bitti) — sıradaki için kullanıcıya sorulacak (bkz. Sıradaki)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,9 +173,10 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.5c — Büyütülmüş ve "fotoğraf gerekli" görseller** → eski kataloglardaki gömülü görseller (PLAN listesi: Fırat PPRC/PVC/Triplex,
-  Baumit Basic/Flexo/Flex Uni, ECA çekvalf/flatör/basınç düşürücü, KAS Safir/eviye, Serel gömme/kapak, İzocam, Ondulikit kaynak_url).
-  Sonra F6.4z (askıda, en son).
+- PLAN'daki açık işlerin hepsi kullanıcıdan bir şey bekliyor → /devam'da KULLANICIYA SOR, hangisiyle devam edilecek:
+  F6.4z askıdaki markalar (Nesil Vana, Tellioğlu, ECA banyo dolabı — kullanıcı "en son"), F4.5 çözüm sayfaları (Mantolama içeriği
+  beyin takımından), F4.1 sihirbaz (kurallar beyin takımından), F4.4 WhatsApp (numara), F5.1 alan adı (DNS), mağaza fotoğrafları
+  (Kullanıcıdan beklenenler listesi).
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -446,6 +447,9 @@
   Resmi kaynakta uygun görsel YOK (satıcı görseli kaldı): Mesa aksesuar + duş seti (Karlim sitesinde yalnız logolu ürün kartları
   930 px / yazılı afişler), MBT P 303 (mbcc.sika.com'da görsel yok), Weber ×2 (bot koruması), Güral Seramik, tinerler (Genç),
   polietilen depo, drenaj kanalları (markasız).
+- F6.5c: eski kataloglardan yalnız Serel klozet kapakları (2026-1 listesi s.27: Irmak Slim = x423, Pelin Slim = x425; görsel ↔ başlık
+  eşleşmesi pymupdf get_image_rects ile konumdan). Baumit katalog görselleri ≤350 px; ECA teknik s.2 ve KAS görselleri grup kolajı;
+  Fırat 2022 koruge görseli mavi iç yüzeyli (bizimki turuncu) → kullanılmadı. Ondulikit kaynak_url boş = kullanıcı fotoğrafı (doğru).
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -730,6 +734,7 @@
 | 2026-11-30 | F6.6b | PDF cila: yeni kapak (mozaik + marka logoları) ve arka kapak (ürün grupları, mağazalar, QR); daha sıkı ürün blokları (tam 272 / kısa 176 / vitrin 130 s); footer ve Ürünler sayfasında üç PDF bağlantısı | F6.6b |
 | 2026-11-30 | F6.5a | Yanlış marka görselleri: Mesa Arte süzgeç (2, kırpıldı), UKS Winroof şıngıl (3), Master panç (3); Foma, Hazal, Fırat kombi, sifon kartlarından başka marka görselleri kaldırıldı (mağaza fotoğrafı bekliyor) | F6.5a |
 | 2026-11-30 | F6.5b | Satıcı görselleri → resmi: Güral Jade klozet (2) + Arya lavabo, Marshall tiner + Protect, BTM BTR 200 / Ekobit / Elasto Dry Roof | F6.5b |
+| 2026-11-30 | F6.5c | Eski kataloglar tarandı: Serel klozet kapakları → resmi Irmak Slim / Pelin Slim (K14); diğerlerinde daha iyi görsel yok (mağaza fotoğrafı listesi); F6.5 tamam | F6.5c |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

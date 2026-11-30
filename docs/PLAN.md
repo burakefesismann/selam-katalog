@@ -239,7 +239,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4q (3/6 görsellendi; kalan 3 → mağaza fotoğrafı, DURUM) Katalogsuz mevcut markaların gözden geçirilmesi (görselsiz kalanlar: Visam iç takım, Visam ara kesme valfleri, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri, Sika ıslak hacim bantları — F6.4b/d1'de yanlış marka görselleri kaldırıldı)
   - [x] F6.4r Mesa (katalog geldi: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK — F6.3b)
   - [ ] F6.4z Sorulacak markalar (kullanıcı: en son bakılacak): Nesil Vana, Tellioğlu (sac çatı ürünleri), ECA banyo dolabı kataloğu (taranmış)
-- [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
+- [x] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
   eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,
   samir/samir-banyo, firat/genel-urun-katalogu, p100-ek-parca, ust-yapi-2022) — içerik değil, yalnız görsel.
   2026-11-30 tarama: 95 görselin kaynağı markanın resmi sitesi değil (çoğu dağıtıcı = kabul). Alt görevler:
@@ -250,7 +250,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.5b (7 kart resmi görsele geçti: Güral klozet/lavabo, Marshall tiner + Protect, BTM ×3; kalanların resmi kaynağında uygun görsel yok → satıcı görseli kaldı, DURUM) Satıcı/pazaryeri görselleri → resmi ya da katalog görseli: gural-klozetler, gural-lavabolar, gural-seramik-karolar,
     mesa-banyo-aksesuarlari, mesa-dus-setleri, marshall-akrikor, marshall-sentetik-tiner, btm ×3, mbt-seramik-astari,
     weber-dress, weber-yuzey-sertlestirici, tinerler (DYO), polietilen-su-depolari, drenaj-kanallari
-  - [ ] F6.5c K14 büyütülmüş ve "fotoğraf gerekli" listesi → eski kataloglardaki gömülü görseller (Fırat PPRC/PVC/Triplex, Baumit
+  - [x] F6.5c (Serel klozet kapakları → katalogdaki Irmak Slim / Pelin Slim; diğerlerinin eski kataloglarında daha iyi görsel yok: Baumit ≤350 px, ECA/KAS yalnız kolaj, Fırat koruge başka ürün → mağaza fotoğrafı) K14 büyütülmüş ve "fotoğraf gerekli" listesi → eski kataloglardaki gömülü görseller (Fırat PPRC/PVC/Triplex, Baumit
     Basic/Flexo/Flex Uni, ECA çekvalf/flatör/basınç düşürücü, KAS Safir/eviye, Serel gömme/kapak, İzocam, Fırat sifon), Ondulikit kaynak_url
 - [x] **F6.6 PDF katalog yeni düzen** — marka bölümleri, sağ sayfada başlama, sağlı-sollu açılım (F3.11 buna katıldı).
   Kullanıcı 2026-11-30: "şu anki format çok kötü, profesyonel, bize yakışır kaliteli bir katalog" → F6.4z askıda, önce bu.

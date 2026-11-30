@@ -28,14 +28,11 @@ kaynak_sayfalar:
 sira: 13
 gorseller:
   - gorsel: /src/assets/urunler/serel-klozet-kapaklari-1.webp
-    alt_metin: Serel yavaş kapanan ince (slim) klozet kapağı
-    kaynak_url: https://eca.com.tr/urun/leona-slim-klozet-kapagi
+    alt_metin: Serel Irmak Slim yavaş kapanan klozet kapağı
+    kaynak_url: https://eca.com.tr/yapi/seramik-saglik-gerecleri
   - gorsel: /src/assets/urunler/serel-klozet-kapaklari-2.webp
-    alt_metin: Serel slim yavaş kapanan klozet kapağı
-    kaynak_url: https://www.eca.com.tr
-  - gorsel: /src/assets/urunler/serel-klozet-kapaklari-3.webp
-    alt_metin: Serel yavaş kapanan klozet kapağı
-    kaynak_url: https://www.eca.com.tr
+    alt_metin: Serel Pelin Slim yavaş kapanan klozet kapağı
+    kaynak_url: https://eca.com.tr/yapi/seramik-saglik-gerecleri
 modeller:
   - kod: "150400120038"
     ad: Leona Slim Yavaş Kapanan Klozet Kapağı
