@@ -41,9 +41,15 @@ let sira = 0;
           baslik="Ürün Grupları"
           aciklama={`Aynı tür ürünler bir arada: ${bolumler.length} grup, ${toplam} ürün.`}
         />
-        <Buton href={katalogPdfUrl()} tur="cerceve" boyut="kucuk" class="mb-5">
-          <FileDown size={16} aria-hidden="true" /> Kataloğu indir (PDF)
-        </Buton>
+        <div class="mb-5 flex flex-wrap items-center gap-2">
+          <Buton href={katalogPdfUrl()} tur="cerceve" boyut="kucuk">
+            <FileDown size={16} aria-hidden="true" /> Kataloğu indir (PDF)
+          </Buton>
+          <span class="text-sm text-stone-600">
+            ya da <a href={katalogPdfUrl('kisa')} class="font-semibold text-turuncu-koyu underline">kısa</a> ·
+            <a href={katalogPdfUrl('vitrin')} class="font-semibold text-turuncu-koyu underline">vitrin</a> sürümü
+          </span>
+        </div>
       </div>
       <nav aria-label="Ürün gruplarına git">
         <ul class="flex flex-wrap gap-2">

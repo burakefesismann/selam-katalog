@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.6a bitti) — sıradaki F6.6b PDF cila (F6.4z askıda, kullanıcı 2026-11-30)
+- Aktif görev: yok (F6.6 bitti) — sıradaki F6.5 görsel yenileme (F6.4z askıda, kullanıcı "en son")
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,13 +173,8 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.6b — PDF cila**: kapak (daha etkileyici), sayfa altı boşlukları (ürün bloğu yüksekliği: görsel 42 mm → küçült, 4 blok/sayfa),
-  sitede üç PDF'in indirme bağlantıları (footer + /urunler: şimdi yalnız tam sürüm), PDF boyutu (tam 25 MB), son sayfa kontrolü,
-  ekran önizlemesi. Ardından F6.4z (askıda: Nesil Vana, Tellioğlu, ECA banyo dolabı — kullanıcı "en son"), F6.5 görsel yenileme.
-- **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
-  (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
-- Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
-  takımından). Beklemede: F4.1 (sihirbaz kuralları), F4.4 (WhatsApp, kullanıcı atladı). F3.x paketler araya girer.
+- **F6.5 — Görsel yenileme**: geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste: Yarım kalan + Kullanıcıdan
+  beklenenler; `npm run gorsel:rapor`). F6.4z (Nesil Vana, Tellioğlu, ECA banyo dolabı) kullanıcı isteğiyle EN SONA kaldı.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -442,7 +437,9 @@
   çift = sol; marka açılışı sol sayfada (gerekirse önce "Notlar"), arka kapak çift sayfa; .pg-govde taşma = scrollHeight >
   clientHeight; kod tabloları satır satır bölünür (en az 3 satır yoksa blok yeni sayfaya), iki sütun: kalan satırlar sığıyorsa dengeli.
   Sayfa no'lar [data-sayfa-of] (b-<marka>, u-<ürün>) en sonda doldurulur. Tüm satırlarda model adı aynıysa "Model" sütunu gizlenir.
-- Görseller JPEG (format="jpeg" background="#fff"), yoksa Chrome PNG gömüyor (98 MB → 25 MB).
+- Görseller JPEG (format="jpeg" background="#fff"), yoksa Chrome PNG gömüyor (98 MB → 25 MB). F6.6b: ürün görseli 400 px,
+  blok görseli 48×36 mm → tam 272 s / 23 MB, kısa 176 s / 15 MB, vitrin 130 s / 11 MB. Kapak: logo + "Ürün Kataloğu {yıl}",
+  8 ürün mozaiği, 10 marka logosu; arka kapak: ürün grupları, mağazalar (saatler), QR. Sitede üç bağlantı: url.ts > KATALOG_SURUMLERI.
 - K18: 4+ ürünlü 20 marka açılışlı; küçükler "Diğer Markalarımız" (logo duvarı açılışı, her markanın ilk ürününde marka şeridi,
   üst şeritte bloğun kendi markası: data-baglam-ad/logo); markasızlar "Genel Ürünler" en sonda.
 
@@ -714,6 +711,7 @@
 | 2026-11-30 | F6.4q | Görselsiz 6 karttan 3'ü resmi sitelerden görsellendi (Visam ara kesme 3, Visam iç takım+kapak 2, Türkoğlu yangın 2); Stina tekne, Sika bant, Baykara kelepçe → mağaza fotoğrafı | F6.4q |
 | 2026-11-30 | F6.4r | Mesa: şifreli katalog yazı tipi çözüldü; banyo aksesuarlarına 66 satır kod tablosu (6 seri + titan set); yer süzgeçleri kartı Mesa markasına (Arte MTS 515/517) | F6.4r |
 | 2026-11-30 | F6.6a | PDF yeni düzen: kendi sayfalayıcı, marka açılışları sol sayfada, üst şerit/sekme/sayfa no, bölünen kod tabloları; üç sürüm (tam/kısa/vitrin, K18), küçük markalar "Diğer Markalarımız" | F6.6a |
+| 2026-11-30 | F6.6b | PDF cila: yeni kapak (mozaik + marka logoları) ve arka kapak (ürün grupları, mağazalar, QR); daha sıkı ürün blokları (tam 272 / kısa 176 / vitrin 130 s); footer ve Ürünler sayfasında üç PDF bağlantısı | F6.6b |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

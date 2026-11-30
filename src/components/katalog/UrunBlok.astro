@@ -70,7 +70,7 @@ const satirlar: [string, string][] = [
     <div class="ub-gorsel">
       {
         g ? (
-          <Image src={g.gorsel} alt={g.alt_metin} width={520} format="jpeg" background="#ffffff" quality={78} loading="eager" />
+          <Image src={g.gorsel} alt={g.alt_metin} width={400} format="jpeg" background="#ffffff" quality={78} loading="eager" />
         ) : (
           <span class="gorsel-yok">{d.markalar[0]?.data.ad ?? d.kategori.data.ad}</span>
         )

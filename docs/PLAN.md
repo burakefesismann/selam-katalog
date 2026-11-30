@@ -242,12 +242,12 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
 - [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
   eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,
   samir/samir-banyo, firat/genel-urun-katalogu, p100-ek-parca, ust-yapi-2022) — içerik değil, yalnız görsel.
-- [ ] **F6.6 PDF katalog yeni düzen** — marka bölümleri, sağ sayfada başlama, sağlı-sollu açılım (F3.11 buna katıldı).
+- [x] **F6.6 PDF katalog yeni düzen** — marka bölümleri, sağ sayfada başlama, sağlı-sollu açılım (F3.11 buna katıldı).
   Kullanıcı 2026-11-30: "şu anki format çok kötü, profesyonel, bize yakışır kaliteli bir katalog" → F6.4z askıda, önce bu.
   - [x] F6.6a (tam 284 · kısa ~204 · vitrin ~152 sayfa; K18: üç sürüm, küçük markalar bir arada) Yapı: kendi sayfalayıcımız (JS, A4 sabit sayfalar), marka bölümleri (sol sayfada açılım, çift sayfaya tamamlama →
     "Notlar" sayfası), sayfa çerçevesi (üst şerit marka + ürün grubu, kenar sekmesi, sayfa no), ürün blokları + bölünen kod
     tabloları, içindekiler sayfa numaraları, Genel Ürünler bölümü
-  - [ ] F6.6b Cila: kapak, hakkımızda/mağazalar, arka kapak, görsel kalitesi ve PDF boyutu, ince ayar (boşluklar, uzun tablolar)
+  - [x] F6.6b (yeni kapak + arka kapak; bloklar sıkı: tam 272 · kısa 176 · vitrin 130 sayfa; sitede üç PDF bağlantısı) Cila: kapak, hakkımızda/mağazalar, arka kapak, görsel kalitesi ve PDF boyutu, ince ayar (boşluklar, uzun tablolar)
 
 ---
 
