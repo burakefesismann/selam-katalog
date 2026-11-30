@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.4r Mesa — taslak → onay → kartlar
+- Aktif görev: yok (F6.4r bitti) — sıradaki F6.4z sorulacak markalar
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4r — Mesa** (katalog: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK, .katalog-calisma/mesa). Ardından F6.4z sorulacak markalar (Nesil Vana, Tellioğlu, ECA banyo dolabı), F6.5 görsel yenileme.
+- **F6.4z — Sorulacak markalar** (kullanıcıya sorulacak: Nesil Vana, Tellioğlu sac çatı ürünleri, ECA banyo dolabı kataloğu — taranmış). Ardından F6.5 görsel yenileme.
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -434,6 +434,16 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Mesa notları (F6.4r)
+- MESA.pdf yazı tipi kaydırılmış: DINBold +0x20 (á=boşluk, Þ=İ, a=Ç…), DIN-Light +0x1D (=boşluk, ù=ş, Ö=ı, o=ç, ÷=ğ, ú=İ,
+  =ü, =Ø). mesa-coz.py (scratchpad) → .katalog-calisma/mesa/mesa-cozulmus.txt; fiyat sütunu x≥500 OKUNMAZ.
+  mesa-tablo.py → aksesuar.tsv. Kod sonu -K = kutulu sevkiyat (-P diğer ambalaj, alınmadı); önek rengi verir (Dİ krom, DİG gold,
+  DİT titan, PH/PHG/PHT/PHK, ML/MLS mat siyah/ML.AG antik altın/ML.AB antik bakır, NA/NAS).
+- Mesa Banyo Aksesuarları: 66 satır (Dicle, Phaselis, Kaçkar, Truva, Milet, Name + Dicle titan 3'lü set). Galya ve Dicle mat siyah
+  katalogda yok. "Millet" → "Milet" düzeltildi. Duş setleri (Point, Soft Black, Neta Point) katalogda yok.
+- Kullanıcı: yalnız Yer Süzgeçleri & Duş Kanalları Mesa → marka eklendi + Arte MTS 515/517; drenaj kanalları ve rögar markasız.
+  MESA TEKNİK fiyat listesi taranmış, okunmadı (gerek kalmadı).
+
 ## Görselsiz kartlar notu (F6.4q)
 - Visam: ürün listesi JS'siz HTML'de: /urunler/<id>/<ad>.htm; görsel /Dosyalar/Urun/<ad>_<no>.jpg (_thumb'sız = 1600 px veya ~470 px).
   Ankastre stop valf = ara kesme valfi (yuvarlak/yıldız/kare volanlı). Teos (roket flotörlü) iç takım, Leylak kapak (469 px → K14).
@@ -690,6 +700,7 @@
 | 2026-11-30 | F6.4w2 | Akyüz kataloğu: 13 hırdavat kartına mağazadaki ürünlerin tablosu (paspayı 5, kesiciler 4, zımpara 3, tie-rot 3…); F6.4w tamam | F6.4w2 |
 | 2026-11-30 | F6.4x | Candan yeni marka + logo; 3 kart (PPRC kaynak makineleri 13 model, kaynak paftaları 14, plastik boru makası 2), 6 resmi görsel | F6.4x |
 | 2026-11-30 | F6.4q | Görselsiz 6 karttan 3'ü resmi sitelerden görsellendi (Visam ara kesme 3, Visam iç takım+kapak 2, Türkoğlu yangın 2); Stina tekne, Sika bant, Baykara kelepçe → mağaza fotoğrafı | F6.4q |
+| 2026-11-30 | F6.4r | Mesa: şifreli katalog yazı tipi çözüldü; banyo aksesuarlarına 66 satır kod tablosu (6 seri + titan set); yer süzgeçleri kartı Mesa markasına (Arte MTS 515/517) | F6.4r |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

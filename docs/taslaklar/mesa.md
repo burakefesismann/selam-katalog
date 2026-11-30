@@ -1,6 +1,6 @@
 # Mesa — taslak (F6.4r)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: MESA.pdf (84 s.; yazı tipi şifreli → mesa-coz.py ile çözüldü, fiyat sütunu x≥500 okunmadı) +
+> Durum: **İŞLENDİ (F6.4r, 2026-11-30). Kullanıcı: aksesuarlarda mağazadaki seriler; yalnız yer süzgeçleri kartı Mesa (drenaj ve rögar markasız kalır).** Kaynak: MESA.pdf (84 s.; yazı tipi şifreli → mesa-coz.py ile çözüldü, fiyat sütunu x≥500 okunmadı) +
 > MESA TEKNİK fiyat listesi (36 s., taranmış). Ürün kodları var (ör. Dİ 35001-K).
 
 ## Bugün (2 kart)

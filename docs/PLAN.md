@@ -237,7 +237,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     - [x] F6.4w2 (13 karta tablo; hortum, bahçe aletleri, el arabası, menteşe, halat, kelepçe/karabina, sapan, merdiven, makineler, boya yardımcıları: mağaza ürünü katalogla açıkça eşleşmedi → değişmedi) Fırça/rulo, mala, matkap uçları, kesici disk/zımpara, teller, bahçe, el aletleri, el arabası, paspayı/tie-rot, kilit/menteşe, halat/branda, makineler, merdivenler
   - [x] F6.4x Candan (YENİ marka; kullanıcı 2026-11-28: boru makası, kaynak makinesi paftaları, CM serisi PPRC boru kaynak makineleri)
   - [x] F6.4q (3/6 görsellendi; kalan 3 → mağaza fotoğrafı, DURUM) Katalogsuz mevcut markaların gözden geçirilmesi (görselsiz kalanlar: Visam iç takım, Visam ara kesme valfleri, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri, Sika ıslak hacim bantları — F6.4b/d1'de yanlış marka görselleri kaldırıldı)
-  - [ ] F6.4r Mesa (katalog geldi: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK — F6.3b)
+  - [x] F6.4r Mesa (katalog geldi: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK — F6.3b)
   - [ ] F6.4z Sorulacak markalar (kullanıcı: en son bakılacak): Nesil Vana, Tellioğlu (sac çatı ürünleri), ECA banyo dolabı kataloğu (taranmış)
 - [ ] **F6.5 Görsel yenileme** — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
   eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,

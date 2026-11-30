@@ -25,7 +25,8 @@ ilgili_urunler:
   - sifonlar-ve-kadalar
   - firat-pvc-atik-su-ek-parcalari
 sira: 30
-markalar: []
+markalar:
+  - mesa
 gorseller:
   - gorsel: /src/assets/urunler/yer-suzgecleri-ve-dus-kanallari-1.webp
     alt_metin: Membran bağlantılı paslanmaz ızgaralı yer süzgeçleri
@@ -35,6 +36,15 @@ gorseller:
     kaynak_url: https://www.edomark.com/yer-sifonlari
 kaynak_sayfalar:
   - https://www.edomark.com/yer-sifonlari
+modeller:
+  - kod: MTS 515
+    ad: Mesa Arte yer süzgeci 15x15
+    olcu: Ø 70 mm, yandan çıkışlı
+    aciklama: Plastik taslı, 304 kalite paslanmaz ızgaralı; gövde yüksekliği 7 cm.
+  - kod: MTS 517
+    ad: Mesa Arte yer süzgeci 15x15
+    olcu: Ø 70 mm, alttan çıkışlı
+    aciklama: Plastik taslı, 304 kalite paslanmaz ızgaralı; gövde yüksekliği 7 cm.
 ---
 ## Mağazamızdaki modeller
 - **10x10 cm:** Ø32 ve Ø50 çıkışlı; krom, üstü krom gri ve yan çıkışlı modeller
@@ -50,3 +60,6 @@ kaynak_sayfalar:
 - **Alttan çıkış**, döşemenin altından geçen gidere; **yandan çıkış**, şap içinde yatay ilerleyen gidere bağlanır.
 - **Fileli ya da membran bağlantılı** süzgeçler, ıslak hacimde sürme yalıtım veya membran ile süzgeç arasında sızdırmaz bir birleşim kurulmasını kolaylaştırır.
 - **Duş kanalı**, duş alanında suyu tek bir hat boyunca toplar; zemin eğimi kanala doğru verilir.
+
+## Katalog bilgisi
+- Mağazadaki süzgeçler Mesa markasıdır (kullanıcı, 2026-11-30). Tabloya yalnız katalogda modeli kesin eşleşen Arte serisi eklenmiştir.

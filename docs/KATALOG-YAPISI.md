@@ -47,6 +47,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 
 
+
 ## 1. Tesisat Boruları & Ek Parçalar (23 kart)
 
 ### Altyapı & Drenaj
@@ -279,7 +280,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 ### Yer Süzgeçleri & Duş Kanalları
 - Dömark Paslanmaz Süzgeçler — `marka_tur` — Dömark
-- Yer Süzgeçleri & Duş Kanalları — `grup` — çeşitli
+- Yer Süzgeçleri & Duş Kanalları — `grup` — Mesa
 
 ## 10. Pompa & Su Deposu (8 kart)
 
