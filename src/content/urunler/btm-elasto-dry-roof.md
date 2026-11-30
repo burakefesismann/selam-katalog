@@ -32,11 +32,12 @@ kaynak_sayfalar:
   - https://btm.co/en/btmseal-elasto-dryroof
   - https://www.btm.co/uploads/documents-en/tds/yap%C4%B1%20kimyasallar%C4%B1%20tds%20ing/elastodry_roof_ing.pdf
   - https://suyalitimcozumleri.com/su_yalitim_cozumleri/btmseal-dryroof-2/
+  - https://www.btm.co/tr/urunler/su-yalitimi/yeni-nesil-su-yalitim-urunleri/
 sira: 30
 gorseller:
   - gorsel: /src/assets/urunler/btm-elasto-dry-roof-1.webp
-    alt_metin: BTM Seal Dry Roof çatı ve teras su yalıtım malzemesi 20 kg kova
-    kaynak_url: https://suyalitimcozumleri.com/su_yalitim_cozumleri/btmseal-dryroof-2/
+    alt_metin: BTM Seal Elasto Dry Roof çatı ve teras su yalıtım malzemesi kovaları
+    kaynak_url: https://www.btm.co/tr/urunler/su-yalitimi/yeni-nesil-su-yalitim-urunleri/
 ---
 ## Ne işe yarar?
 Teras, eğimli betonarme çatı, dere ve oluk gibi yüzeylere sürülerek derzsiz ve esnek bir su yalıtım katmanı oluşturur. Beyaz rengi güneş ışınlarını yansıtır ve UV'ye karşı dayanıklıdır.

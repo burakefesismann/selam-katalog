@@ -247,7 +247,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     cukurova-bitumlu-membranlar (Onduline), diger-marka-bataryalar (Foma, KAS görseli), musluklar-diger-markalar (Hazal, KAS),
     kombi-ve-radyator-aksesuarlari (Fırat, KAS), sifonlar-ve-kadalar (Fırat, ECA), master-panc-delik-testereleri (Bosch),
     cekic-keser + olcum-aletleri (Master kartı, İzeltaş görseli — kart çok markalı, kontrol)
-  - [ ] F6.5b Satıcı/pazaryeri görselleri → resmi ya da katalog görseli: gural-klozetler, gural-lavabolar, gural-seramik-karolar,
+  - [x] F6.5b (7 kart resmi görsele geçti: Güral klozet/lavabo, Marshall tiner + Protect, BTM ×3; kalanların resmi kaynağında uygun görsel yok → satıcı görseli kaldı, DURUM) Satıcı/pazaryeri görselleri → resmi ya da katalog görseli: gural-klozetler, gural-lavabolar, gural-seramik-karolar,
     mesa-banyo-aksesuarlari, mesa-dus-setleri, marshall-akrikor, marshall-sentetik-tiner, btm ×3, mbt-seramik-astari,
     weber-dress, weber-yuzey-sertlestirici, tinerler (DYO), polietilen-su-depolari, drenaj-kanallari
   - [ ] F6.5c K14 büyütülmüş ve "fotoğraf gerekli" listesi → eski kataloglardaki gömülü görseller (Fırat PPRC/PVC/Triplex, Baumit

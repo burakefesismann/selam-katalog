@@ -27,11 +27,12 @@ ilgili_urunler:
 kaynak_sayfalar:
   - https://www.marshallboya.com/tr/products-listing/filters/p_%C4%B0%C3%A7-Cephe
   - https://fiyatdeposu.com/marshall-boya-sentetik-tiner
+  - https://www.marshallboya.com/tr/products-listing/tiner-sentetik
 sira: 70
 gorseller:
   - gorsel: /src/assets/urunler/marshall-sentetik-tiner-1.webp
-    alt_metin: Marshall sentetik tiner tenekesi
-    kaynak_url: https://fiyatdeposu.com/marshall-boya-sentetik-tiner
+    alt_metin: Marshall Tiner Sentetik 15 L teneke
+    kaynak_url: https://www.marshallboya.com/tr/products-listing/tiner-sentetik
 modeller:
   - ad: Marshall Tiner Sentetik
     olcu: 0,5 L, 1 L, 2,5 L, 15 L

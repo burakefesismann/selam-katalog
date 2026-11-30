@@ -32,17 +32,16 @@ kaynak_sayfalar:
   - https://guralvit.com.tr/banyo-takimlari/engelli-serisi
   - https://www.sozerisi.com/urun/219/gural-uno-siyah-asma-klozet.html
   - https://www.sozerisi.com/kategori/20/gural-vit.html
+  - https://www.guralvit.com.tr/vitrifiye/renkli-ve-dekorlu-urunler/klozetler/jade-ja19dak009940
+  - https://www.guralvit.com.tr/vitrifiye/renkli-ve-dekorlu-urunler/klozetler/jade-ja19dak001200
 sira: 20
 gorseller:
   - gorsel: /src/assets/urunler/gural-klozetler-1.webp
-    alt_metin: Güral Uno siyah asma klozet
-    kaynak_url: https://www.sozerisi.com/urun/219/gural-uno-siyah-asma-klozet.html
+    alt_metin: Güral Jade beyaz altın şeritli asma klozet
+    kaynak_url: https://www.guralvit.com.tr/vitrifiye/renkli-ve-dekorlu-urunler/klozetler/jade-ja19dak009940
   - gorsel: /src/assets/urunler/gural-klozetler-2.webp
-    alt_metin: Güral Jade altın şeritli asma klozet
-    kaynak_url: https://www.sozerisi.com/kategori/20/gural-vit.html
-  - gorsel: /src/assets/urunler/gural-klozetler-3.webp
     alt_metin: Güral Jade kırmızı asma klozet
-    kaynak_url: https://www.sozerisi.com/kategori/20/gural-vit.html
+    kaynak_url: https://www.guralvit.com.tr/vitrifiye/renkli-ve-dekorlu-urunler/klozetler/jade-ja19dak001200
 ---
 ## Mağazamızdaki modeller
 - **Carmina:** asma klozet; bedensel engelli klozet + rezervuar
