@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.5e bitti) — sıradaki için kullanıcıya sor (F6.7 belgeler bekliyor, F6.4z, F4.x, F5.1)
+- Aktif görev: F6.7a — marka belgeleri altyapısı + büyük markalar
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
