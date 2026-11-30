@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4w bitti) — sıradaki F6.4x Candan
+- Aktif görev: yok (F6.4x bitti) — sıradaki F6.4q
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4x — Candan** (YENİ marka; kullanıcı: boru makası, kaynak makinesi paftaları, CM serisi PPRC kaynak makineleri; katalog .katalog-calisma/candan). Ardından F6.4q, F6.4r Mesa, F6.4z…
+- **F6.4q — Katalogsuz mevcut markaların gözden geçirilmesi** (görselsiz kartlar: Visam iç takım, Visam ara kesme, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri, Sika ıslak hacim bantları; PLAN F6.4q). Ardından F6.4r Mesa, F6.4z sorulacak markalar.
 - **F6.4 — Marka marka içerik** (K16/K17): ilk ECA. `.katalog-calisma/eca/` (OZET.md + metin) → yakın serilerin taslak listesi
   (kod tablosuyla) → kullanıcı onayı → içe aktar → katalog görselleri. Sonra Serel, Aryak, Borel, KAS, Fırat…
 - Sonra F4.5 — Çözüm sayfaları (K13): `cozumler` koleksiyonu + panel + ana sayfa alanı; ilk sayfa Mantolama (içerik beyin
@@ -431,6 +431,11 @@
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
 
+## Candan notları (F6.4x)
+- Yeni marka candan (logo candanmakina.com/images/logo.gif). Görseller panel.candanmakina.com/uploads/?folder=products&width=1024&resize=0&file=<hash>.jpg
+  (width olmadan veya 1600 ile BOŞ döner; 1024 isteğinde orijinal boyut geliyor). Ürün sayfası: /tr/products/candan-makina/<grup>/<model>/.
+- 2020 listesi + güncel site karşılaştırıldı (CM 05 TEK bugün "CM-05 ONLY Biggest"). CM PPC 42 aralığı katalogda çelişkili (16–42 / 16–40) → yazılmadı.
+
 ## Akyüz notları (F6.4w)
 - Kullanıcı: yalnız kartların "Mağazamızdakiler" listesindeki ürünler. aky-parse.py (scratchpad) → .katalog-calisma/aky/satirlar.tsv
   (sayfa, başlık, ad, Art. No, ebat; ebat sütunu bazen Birim'e kayıyor → elle kontrol). Sayısal Art. No = toptancı stok no → ALINMAZ;
@@ -674,6 +679,7 @@
 | 2026-11-30 | F6.4v | Yurtbay 2018 kataloğu: güncel sitede olan 91 seri 5 marka-türü kartına tablo (ahşap 12, mermer 15, taş & beton 30, duvar 27, metro/küçük format 7); 6 eski seri alınmadı | F6.4v |
 | 2026-11-30 | F6.4w1 | Akyüz kataloğu: 6 hırdavat kartına mağazadaki ürünlerin tablosu (eldiven 5, ayakkabı/çizme 6, kemer/yağmurluk/perde 4, ölçüm 4, sprey/yapıştırıcı 4, sprey boya 1); F6.4w iki alt göreve bölündü | F6.4w1 |
 | 2026-11-30 | F6.4w2 | Akyüz kataloğu: 13 hırdavat kartına mağazadaki ürünlerin tablosu (paspayı 5, kesiciler 4, zımpara 3, tie-rot 3…); F6.4w tamam | F6.4w2 |
+| 2026-11-30 | F6.4x | Candan yeni marka + logo; 3 kart (PPRC kaynak makineleri 13 model, kaynak paftaları 14, plastik boru makası 2), 6 resmi görsel | F6.4x |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |
