@@ -29,13 +29,14 @@ markalar:
   - mesa
 gorseller:
   - gorsel: /src/assets/urunler/yer-suzgecleri-ve-dus-kanallari-1.webp
-    alt_metin: Membran bağlantılı paslanmaz ızgaralı yer süzgeçleri
-    kaynak_url: https://www.edomark.com/yer-sifonlari
+    alt_metin: Mesa Arte 15x15 cm paslanmaz ızgaralı yer süzgeci, Ø70 yandan çıkışlı (MTS 515)
+    kaynak_url: https://www.mesateknik.com/tr/urunler/mts-510-arte-serisi-15-cm-tesisat-suzgeci
   - gorsel: /src/assets/urunler/yer-suzgecleri-ve-dus-kanallari-2.webp
-    alt_metin: Yandan ve alttan çıkışlı yer süzgeçleri
-    kaynak_url: https://www.edomark.com/yer-sifonlari
+    alt_metin: Mesa Arte 15x15 cm paslanmaz ızgaralı yer süzgeci, Ø70 alttan çıkışlı (MTS 517)
+    kaynak_url: https://www.mesateknik.com/tr/urunler/mts-510-arte-serisi-15-cm-tesisat-suzgeci
 kaynak_sayfalar:
   - https://www.edomark.com/yer-sifonlari
+  - https://www.mesateknik.com/tr/urunler/mts-510-arte-serisi-15-cm-tesisat-suzgeci
 modeller:
   - kod: MTS 515
     ad: Mesa Arte yer süzgeci 15x15

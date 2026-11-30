@@ -22,10 +22,7 @@ ilgili_urunler:
   - eca-tiera-serisi
   - kas-antoryum-serisi
 sira: 17
-gorseller:
-  - gorsel: /src/assets/urunler/diger-marka-bataryalar-1.webp
-    alt_metin: Krom banyo bataryası
-    kaynak_url: https://kas.com.tr/product/lilyum-banyo-bataryasi/
+gorseller: []
 kaynak_sayfalar:
   - https://kas.com.tr/product/lilyum-banyo-bataryasi/
 ---

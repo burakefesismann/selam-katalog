@@ -25,8 +25,14 @@ ilgili_urunler:
 sira: 30
 gorseller:
   - gorsel: /src/assets/urunler/master-panc-delik-testereleri-1.webp
-    alt_metin: Bi-metal panç (delik açma testeresi) seti, adaptör ve matkap uçlarıyla çantada
-    kaynak_url: https://www.bosch-professional.com/tr/tr/standart-adaptorler-icin-bim-delik-acma-testeresi-setleri-ecoline-2868000-ocs-ac/
+    alt_metin: Master bi-metal panç (delik açma testeresi)
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=299&marid=68&urun=1&tur_id=9665
+  - gorsel: /src/assets/urunler/master-panc-delik-testereleri-2.webp
+    alt_metin: Master beton delme pançı
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=299&marid=68&urun=1&tur_id=9668
+  - gorsel: /src/assets/urunler/master-panc-delik-testereleri-3.webp
+    alt_metin: Master ahşap panç seti 8 parça, çantasında
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=299&marid=68&urun=1&tur_id=9548
 kaynak_sayfalar:
   - https://www.bosch-professional.com/tr/tr/standart-adaptorler-icin-bim-delik-acma-testeresi-setleri-ecoline-2868000-ocs-ac/
 ---

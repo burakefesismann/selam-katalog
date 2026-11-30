@@ -21,10 +21,7 @@ ilgili_urunler:
   - eca-musluklar-ve-taharet-musluklari
   - kas-musluklar-ve-taharet-musluklari
 sira: 12
-gorseller:
-  - gorsel: /src/assets/urunler/musluklar-diger-markalar-1.webp
-    alt_metin: Siyah taharet musluğu
-    kaynak_url: https://kas.com.tr/product/taharet-muslugu-derya/
+gorseller: []
 kaynak_sayfalar:
   - https://kas.com.tr/product/taharet-muslugu-derya/
 ---

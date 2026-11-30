@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: F6.5a Yanlış marka görselleri
+- Aktif görev: yok (F6.5a bitti) — sıradaki F6.5b satıcı/pazaryeri görselleri
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,8 +173,8 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.5 — Görsel yenileme**: geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste: Yarım kalan + Kullanıcıdan
-  beklenenler; `npm run gorsel:rapor`). F6.4z (Nesil Vana, Tellioğlu, ECA banyo dolabı) kullanıcı isteğiyle EN SONA kaldı.
+- **F6.5b — Satıcı/pazaryeri görselleri** → resmi ya da katalog görseli (PLAN'daki liste: Güral ×3, Mesa aksesuar/duş seti,
+  Marshall ×2, BTM ×3, MBT, Weber ×2, tinerler, polietilen depo, drenaj kanalları). Ardından F6.5c; F6.4z en sonda.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -198,6 +198,9 @@
   GÖRSELSİZ (F6.4q, 2026-11-30): Stina Duş Tekneleri (Stina sitesi ve güncel kataloğu artık yalnız duşakabin), Sika Islak Hacim
   Su Yalıtım Bantları (hiçbir Sika ülke sitesinde ürün fotoğrafı yok, PDF'lerde de yok), Doğalgaz Boru Kelepçeleri & Tüpgaz
   Hortumu (Baykara'nın resmi sitesi yok; yalnız pazaryeri ilanları).
+  YANLIŞ MARKA GÖRSELİ KALDIRILDI (F6.5a, 2026-11-30): Diğer Marka Bataryalar (Foma Voyage — resmi site yok; KAS görseli vardı),
+  Diğer Marka Musluklar (Hazal — resmi site yok; KAS görseli), Kombi & Radyatör Aksesuarları (Fırat kombi seti — Fırat sitesinde
+  yok; KAS görseli), Sifonlar & Kadalar (Fırat/Visam — sitelerde yok; ECA görseli).
 - [ ] (İsteğe bağlı) 18 markanın logosu internetten uygun boyutta bulunamadı: AKY, Baykara, BTM, Çukurova, Dekor, Foma, Genç,
   Gezer, Hazal, KAS, KBS, Knipex, Master, MBT, Samtel, Saraylı, Weber, Yakar. Tedarikçiden/katalogdan logo dosyası gelirse eklenir.
 - [ ] docs/FIRMA.md'deki ⚠ işaretli bilgilerin teyidi (özellikle Güneysu Depo telefonu, e-posta)
@@ -430,6 +433,13 @@
 - Ortak dus-tekneleri kartı → Stina Duş Tekneleri (görselsiz, F6.4q); Samir oval tekne görseli samir-dus-tekneleri-1 oldu.
   samir-dusakabinler eski görselleri Stina sitesindendi → katalog görselleriyle değiştirildi.
 - Alınmadı: özel küvetler (s.98, isimler yalnız görselde), menfezler (s.102), cam desenleri (s.89–91).
+
+## Görsel yenileme notları (F6.5)
+- Kaynak taraması: kartın ilk markasının web_sitesi alan adı ↔ görsel kaynak_url alan adı (95 uyuşmazlık; çoğu dağıtıcı = kabul).
+- Mesa (mesateknik.com): kategori sayfası → ürün sayfaları /tr/urunler/mts-...; görseller panel.mesateknik.com/images/uploads/F241/*
+  (yalnız http) — ürün KARTI biçiminde (drainer/ARTE başlığı, Mesateknik logosu) → piksel profiliyle ürün bölgesi kırpıldı.
+- UKS (uksyapi.com): şıngıl = Winroof Petek/Yonca (K/Y/GR); görseller /storage/app/media/*.jpg (600 px → K14).
+- Master panç: Akyüzler dizini (First Master > Pançlar).
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -712,6 +722,7 @@
 | 2026-11-30 | F6.4r | Mesa: şifreli katalog yazı tipi çözüldü; banyo aksesuarlarına 66 satır kod tablosu (6 seri + titan set); yer süzgeçleri kartı Mesa markasına (Arte MTS 515/517) | F6.4r |
 | 2026-11-30 | F6.6a | PDF yeni düzen: kendi sayfalayıcı, marka açılışları sol sayfada, üst şerit/sekme/sayfa no, bölünen kod tabloları; üç sürüm (tam/kısa/vitrin, K18), küçük markalar "Diğer Markalarımız" | F6.6a |
 | 2026-11-30 | F6.6b | PDF cila: yeni kapak (mozaik + marka logoları) ve arka kapak (ürün grupları, mağazalar, QR); daha sıkı ürün blokları (tam 272 / kısa 176 / vitrin 130 s); footer ve Ürünler sayfasında üç PDF bağlantısı | F6.6b |
+| 2026-11-30 | F6.5a | Yanlış marka görselleri: Mesa Arte süzgeç (2, kırpıldı), UKS Winroof şıngıl (3), Master panç (3); Foma, Hazal, Fırat kombi, sifon kartlarından başka marka görselleri kaldırıldı (mağaza fotoğrafı bekliyor) | F6.5a |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

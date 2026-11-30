@@ -27,16 +27,19 @@ ilgili_urunler:
 sira: 20
 gorseller:
   - gorsel: /src/assets/urunler/uks-singil-shingle-1.webp
-    alt_metin: Kırmızı tonlu bitümlü şıngıl (shingle) çatı kaplama levhası
-    kaynak_url: https://ph.onduline.com/en/homeowner/products/roof/bardoline
+    alt_metin: UKS Winroof kırmızı bitümlü şıngıl (shingle) levhaları
+    kaynak_url: https://www.uksyapi.com/tr/urun/winroof-petek-k
   - gorsel: /src/assets/urunler/uks-singil-shingle-2.webp
-    alt_metin: Yeşil bitümlü şıngıl (shingle) çatı kaplama levhası
-    kaynak_url: https://ph.onduline.com/en/homeowner/products/roof/bardoline
+    alt_metin: UKS Winroof yeşil bitümlü şıngıl (shingle) levhaları
+    kaynak_url: https://www.uksyapi.com/tr/urun/winroof-petek-y
   - gorsel: /src/assets/urunler/uks-singil-shingle-3.webp
-    alt_metin: Gri şıngıl kaplanmış konut çatısı
-    kaynak_url: https://ph.onduline.com/en/homeowner/products/roof/bardoline
+    alt_metin: UKS Winroof gri bitümlü şıngıl (shingle) levhaları
+    kaynak_url: https://www.uksyapi.com/tr/urun/winroof-petek-gr
 kaynak_sayfalar:
   - https://ph.onduline.com/en/homeowner/products/roof/bardoline
+  - https://www.uksyapi.com/tr/urun/winroof-petek-k
+  - https://www.uksyapi.com/tr/urun/winroof-petek-y
+  - https://www.uksyapi.com/tr/urun/winroof-petek-gr
 ---
 ## Mağazamızdakiler
 - UKS şıngıl — gri, kırmızı, yeşil

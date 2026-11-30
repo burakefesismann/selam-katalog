@@ -243,7 +243,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,
   samir/samir-banyo, firat/genel-urun-katalogu, p100-ek-parca, ust-yapi-2022) — içerik değil, yalnız görsel.
   2026-11-30 tarama: 95 görselin kaynağı markanın resmi sitesi değil (çoğu dağıtıcı = kabul). Alt görevler:
-  - [ ] F6.5a Yanlış marka görselleri: yer-suzgecleri-ve-dus-kanallari (Mesa kartı, Dömark görseli), uks-singil-shingle (Onduline),
+  - [x] F6.5a (3 kart doğru marka görseli: Mesa Arte, UKS Winroof, Master panç; 4 kartın yanlış marka görseli kaldırıldı; çok markalı kartlar zaten doğru) Yanlış marka görselleri: yer-suzgecleri-ve-dus-kanallari (Mesa kartı, Dömark görseli), uks-singil-shingle (Onduline),
     cukurova-bitumlu-membranlar (Onduline), diger-marka-bataryalar (Foma, KAS görseli), musluklar-diger-markalar (Hazal, KAS),
     kombi-ve-radyator-aksesuarlari (Fırat, KAS), sifonlar-ve-kadalar (Fırat, ECA), master-panc-delik-testereleri (Bosch),
     cekic-keser + olcum-aletleri (Master kartı, İzeltaş görseli — kart çok markalı, kontrol)
