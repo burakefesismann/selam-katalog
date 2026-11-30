@@ -24,8 +24,8 @@ ilgili_urunler:
 sira: 10
 gorseller:
   - gorsel: /src/assets/urunler/sprey-boyalar-1.webp
-    alt_metin: 400 ml sprey boya kutuları
-    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=154&marid=130&urun=1&tur_id=10555
+    alt_metin: Master akrilik sprey boya 400 ml
+    kaynak_url: https://www.akyuzlernalburiye.com.tr
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=154&marid=130&urun=1&tur_id=10555
 modeller:

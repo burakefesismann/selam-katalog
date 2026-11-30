@@ -240,7 +240,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4r Mesa (katalog geldi: ÜRÜN KATALOGLARI/MESA.pdf + MESA TEKNİK — F6.3b)
   - [ ] F6.4z Sorulacak markalar (kullanıcı: en son bakılacak): Nesil Vana, Tellioğlu (sac çatı ürünleri), ECA banyo dolabı kataloğu (taranmış)
 - [x] **F6.5 Görsel yenileme**
-  - [ ] F6.5e Görsel turu devamı: diğer markaların ana görselleri toplu kontrol (model/marka uyuşmazlığı)
+  - [x] F6.5e (281 kartın ana görseli 10 sayfada kontrol; tek düzeltme: Sprey Boyalar Napron → Master kutusu, Akyüz kataloğundan) Görsel turu devamı: diğer markaların ana görselleri toplu kontrol (model/marka uyuşmazlığı)
   - [x] F6.5d (Gediz → mavi çizgili katalog görseli, SikaBond-181 → Sika TR ambalajı; MonoPlug (MonoTop-108 torbası) ve Tinerler (DYO) görselleri kaldırıldı; Fırat + Sika tüm kartlar gözden geçirildi) Görsel turu (kullanıcı 2026-11-30): yanlış model görselleri — Fırat Gediz (mavi çizgili olmalı, dublex görseli var), Sika hızlı yapıştırıcı (ürün o değil), DURUM'daki "başka model" listesi — geçici/zayıf/başka model görsellerini katalog görselleriyle değiştir (liste DURUM'da). Ek kaynak (F6.3b):
   eski sürüm kataloglar (eca/*-2021, aryak/armatur-2021, serel/seramik-saglik-2021, kas/fiyat-listesi-2021, poelsan/katalog-2021,
   samir/samir-banyo, firat/genel-urun-katalogu, p100-ek-parca, ust-yapi-2022) — içerik değil, yalnız görsel.
