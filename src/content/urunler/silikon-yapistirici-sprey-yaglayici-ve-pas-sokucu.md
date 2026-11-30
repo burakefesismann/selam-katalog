@@ -39,6 +39,19 @@ kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=347&marid=68&urun=1&tur_id=10430
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=21&marid=68&urun=1&tur_id=7316
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=19&marid=68&urun=1&tur_id=7319
+modeller:
+  - kod: PS20 / PS40
+    ad: Master Pas Sökücü Yağlayıcı
+    olcu: 200 ve 400 ml
+    aciklama: Metal yüzey ve parçaları pastan korur, suyu uzaklaştırıp neme karşı korur; sürtünmeyi, sesi ve aşınmayı azaltır.
+  - kod: BS-500
+    ad: Master Fren Balata Temizleyici
+    aciklama: Balata üzerindeki tozları temizler, fren sesini azaltmaya yardımcı olur; metallerde korozyon yapmaz, leke bırakmaz.
+  - ad: Master MDF Kit Hızlı Yapıştırıcı
+    olcu: 200 ve 400 ml
+    aciklama: Çift bileşenli profesyonel hızlı yapıştırıcı; ahşap, MDF, deri, metal ve plastik.
+  - ad: Master Universal Tüp Silikon (şeffaf)
+    olcu: 50 ml
 ---
 ## Mağazamızdakiler
 - **Spreyler:** Master pas sökücü 200 ve 400 ml, Master sıvı gres SG 400 ml, zincir yağlayıcı 400 ml, fren balata temizleyici
@@ -50,3 +63,6 @@ kaynak_sayfalar:
 - Sıvı gres sprey olarak uygulanır, yerleştikten sonra koyulaşarak menteşe, ray ve zincirde uzun süre kalır.
 - Hızlı MDF yapıştırıcılar genellikle yapıştırıcı ve aktivatör sprey olarak birlikte gelir: yapıştırıcı bir yüzeye, aktivatör diğerine uygulanıp parçalar hemen bastırılır.
 - Fren balata temizleyici yağ ve kiri çözer, kalıntı bırakmadan buharlaşır; metal parça temizliğinde de kullanılır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Numara/ölçü stoğu değişebilir, bize sorun.

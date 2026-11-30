@@ -44,6 +44,7 @@ KBS Çiroz → El Aletleri (Tesisatçı Aletleri ikiye ayrıldı → 214 kart), 
 
 
 
+
 ## 1. Tesisat Boruları & Ek Parçalar (23 kart)
 
 ### Altyapı & Drenaj

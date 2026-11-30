@@ -28,6 +28,10 @@ gorseller:
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=154&marid=130&urun=1&tur_id=10555
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=154&marid=130&urun=1&tur_id=10555
+modeller:
+  - ad: Master Akrilik Sprey Boya
+    olcu: 400 ml
+    aciklama: "Mağazadaki renkler: gümüş gri, kırmızı, mavi, siyah, trafik beyazı, trafik sarısı, çimen yeşili."
 ---
 ## Mağazamızdakiler
 - **Master sprey boya, 400 ml:** gümüş gri, kırmızı, mavi, siyah, trafik beyazı, trafik sarısı, çimen yeşili
@@ -42,3 +46,6 @@ Metal, ahşap ve bazı plastik eşyalarda küçük boyama ve rötuş işleri, i�
 - Yüzey temiz, kuru ve yağsız olmalı; parlak yüzeyler hafifçe zımparalanmalıdır.
 - Yaklaşık 20–30 cm mesafeden, kalın tek kat yerine ince birkaç kat uygulayın.
 - Rüzgârsız ve iyi havalandırılan bir ortamda çalışın; sprey yanıcıdır.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Numara/ölçü stoğu değişebilir, bize sorun.

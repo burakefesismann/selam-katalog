@@ -30,6 +30,15 @@ gorseller:
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=210&marid=68&urun=1&tur_id=8935
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=209&marid=85&urun=1&tur_id=8601
+modeller:
+  - ad: Master Tam Vücut (Paraşüt Tipi) Bel Destekli Emniyet Kemeri
+    aciklama: Sırtta 1 D halka; bel yanlarında yüksekte pozisyon almak için 2 D halka; oturma kayışı, ayarlanabilir bacak ve bel kayışları, bel desteği.
+  - ad: Master Bel Tipi Bel Destekli Emniyet Kemeri
+  - ad: Master Astarlı Pardesü Yağmurluk (lacivert)
+    aciklama: PVC, polyester astarlı; su geçirmez, kolay temizlenir. Ön kapama fermuar ve çıtçıtlı, ensede sabit kapşon, 2 ön cep, lastikli kol bilekleri.
+  - ad: Lionstar Emniyet Alan Perdesi
+    olcu: 70 gr
+    aciklama: Turuncu; elektrik işlerinde ve şantiyelerde alanı çevirmek için. Olumsuz hava koşullarına, ısıya ve UV ışınlarına dayanıklı.
 ---
 ## Mağazamızdakiler
 - **Emniyet kemerleri:** paraşüt tipi bel destekli, bel tipi bel destekli
@@ -41,3 +50,6 @@ kaynak_sayfalar:
 - Yüksekte çalışırken paraşüt tipi (tam vücut) emniyet kemeri kullanılmalı ve sağlam bir bağlantı noktasına bağlanmalıdır. Bel tipi kemer düşmeyi durdurmak için değil, çalışma pozisyonunda tutmak içindir.
 - İkaz yeleği trafik ve şantiye alanlarında görünür olmanızı sağlar.
 - Gölgelik filedeki yüzde, filenin gölgeleme oranını gösterir.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Numara/ölçü stoğu değişebilir, bize sorun.

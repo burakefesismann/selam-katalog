@@ -33,6 +33,17 @@ gorseller:
   - gorsel: /src/assets/urunler/olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi-1.webp
     alt_metin: İzeltaş 5 m şerit metre
     kaynak_url: https://izeltas.com.tr/en/urunler/kategori/genel-el-aletleri/olcu-aletleri/
+modeller:
+  - ad: Master Çelik Şerit Metre
+    olcu: 3, 5 ve 10 m
+    aciklama: 2 sabitleme kilidi, sıfır konumlu kanca, yumuşak geri sarma; baskılı çelik şerit, darbeye dayanıklı plastik kasa.
+  - ad: Master Saplı (Arazi) Metre
+    olcu: 30 ve 50 m
+    aciklama: Darbeye dayanıklı kasa, baskılı çelik şerit, sıfır konumlu kanca, yumuşak geri sarma.
+  - ad: Master Boyalı Çırpı İpi (kırmızı)
+    aciklama: 30 m ip, 3,5 kat hızlı sarım.
+  - ad: Master Gönye
+    olcu: 600 mm
 ---
 ## Mağazamızdakiler
 - **Şerit metreler:** Master 3, 5 ve 10 m; İzeltaş 3 ve 5 m; Dekor 5 ve 10 m
@@ -46,3 +57,6 @@ gorseller:
 - Su terazisini düzenli olarak kontrol edin: bir yüzeye koyup okuyun, 180° çevirip aynı yere tekrar koyun; kabarcık iki seferde aynı yerde olmalı.
 - Çırpı ipi, toz boyayla duvar ve zemine uzun, düz çizgi atmak için kullanılır; seramik ve alçıpan işlerinde hizayı belirler.
 - Şakul düşeyi gösterir: duvar örerken ve kapı-pencere kasası yerleştirirken.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Numara/ölçü stoğu değişebilir, bize sorun.

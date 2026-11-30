@@ -33,6 +33,18 @@ gorseller:
   - gorsel: /src/assets/urunler/is-eldivenleri-2.webp
     alt_metin: Sarı nitril kaplı pamuklu iş eldiveni
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=15&marid=30&urun=1&tur_id=10015
+modeller:
+  - ad: AKY Classic Nitril Eldiven (sarı)
+    olcu: Universal
+    aciklama: 3/4 sarı nitril kaplama, silikonsuz anatomik tasarım; %100 pamuk interlok astar, likralı örgü bileklik.
+  - ad: AKY Double Polyester Eldiven Sarı-Siyah
+    aciklama: Sarı nitril üzerine siyah köpük kaplama; polyester likra astar, anatomik tasarım; yüksek sürtünme ve aşınma direnci.
+  - ad: AKY Orange Master Eldiven (turuncu nitril)
+    olcu: 10 no
+  - ad: AKY Kırmızı-Siyah Eldiven
+    olcu: 10 no
+  - ad: AKY Microfoam Mikro Köpük Eldiven (siyah)
+    olcu: 10 no
 ---
 ## Mağazamızdakiler
 - **AKY:** nitril klasik sarı (universal), nitril turuncu (10 no), double polyester sarı-siyah, kırmızı-siyah (10 no), mikro köpük siyah (10 no)
@@ -45,3 +57,6 @@ gorseller:
 - **Lastik eldiven** su, deterjan ve harçla temas eden işlerde eli ıslanmaktan korur.
 
 Beybi, 1949'dan bu yana eldiven ürettiğini ve Türkiye'nin ilk steril eldiven üreticisi olduğunu belirtir.
+
+## Katalog bilgisi
+- Tablodaki özellikler Akyüzler Nalburiye ürün kataloğundan (2021) alınmıştır; yalnız mağazamızda bulunan ürünler eklenmiştir. Numara/ölçü stoğu değişebilir, bize sorun.
