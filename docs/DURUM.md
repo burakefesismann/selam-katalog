@@ -470,7 +470,10 @@
   (üretici Şensoylar Klape), Tesay ve Candan 1'er ("Sertifikalar" sayfası — belgeler başlıksız resim). UKS'de aynı dosya birkaç
   adla konmuş (Winroof/Winroof Cold, Massimo Extra/Titanium/Dynamic) → tek linkte birleştirildi. PDF ve JPG belge → belge ikonu.
   - Bulunamadı: Aryak (armusluk.com.tr/medya/urun-sertifikalari kendi sitesinde "Server Error" veriyor), Weber (tr.weber Cloudflare
-    ile otomatik erişimi engelliyor), Baymak ve Selsil (sitede belge yok). Kullanıcı tarayıcıdan adres verirse eklenir.
+    ile otomatik erişimi engelliyor), Baymak ve Selsil (sitede belge yok — kullanıcı 2026-11-30: "boşver", ARANMAZ).
+  - Kullanıcı adresleri verdi: Weber https://www.tr.weber/search-document, KAS https://kas.com.tr/category/belgeler/ — ikisi de
+    curl'e ve web okuma aracına 403 (Cloudflare). Tarayıcıyı taklit ederek aşmak YASAK (izin verilmedi). Yol: kullanıcı sayfayı
+    tarayıcıda "Farklı kaydet → Web sayfası, yalnızca HTML" ile kaydedip dosyayı verir → linkler dosyadan çıkarılır.
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
