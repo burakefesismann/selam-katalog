@@ -231,7 +231,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.4p Tesay Bu + Işık (profiller)
   - [x] F6.4t Marshall (2018 listesi, güncel siteyle karşılaştırıldı)
   - [x] F6.4u Onduline (3 broşür, taranmış; Ondulikit, Bituline, HR levha + aksesuarlar)
-  - [ ] F6.4v Yurtbay (katalog 2018, 122 s)
+  - [x] F6.4v Yurtbay (katalog 2018, 122 s; güncel sitede olan 91 seri 5 karta tablo)
   - [ ] F6.4w Akyüz (aky; 370 s ürün kataloğu)
   - [ ] F6.4x Candan (YENİ marka; kullanıcı 2026-11-28: boru makası, kaynak makinesi paftaları, CM serisi PPRC boru kaynak makineleri)
   - [ ] F6.4q Katalogsuz mevcut markaların gözden geçirilmesi (görselsiz kalanlar: Visam iç takım, Visam ara kesme valfleri, Türkoğlu büyük çap vanalar, doğalgaz kelepçe/tüpgaz, Stina duş tekneleri, Sika ıslak hacim bantları — F6.4b/d1'de yanlış marka görselleri kaldırıldı)

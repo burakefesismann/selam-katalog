@@ -1,6 +1,6 @@
 # Yurtbay — taslak (F6.4v)
 
-> Durum: **ONAY BEKLİYOR.** Kaynak: Yurtbay Seramik kataloğu 2018 (122 s.; ESKİ, fiyat yok). Ürün kodu yok → satır = seri +
+> Durum: **İŞLENDİ (F6.4v, 2026-11-30). Kullanıcı: hepsi tablo olsun.** Kaynak: Yurtbay Seramik kataloğu 2018 (122 s.; ESKİ, fiyat yok). Ürün kodu yok → satır = seri +
 > ebatlar + tür/yüzey/renkler (katalogda yazan). Seriler yurtbayseramik.com/en/products/<seri> ile denendi: 6'sı artık yok
 > (Little Wood, Meltdown, Rainstone, Armada, Firewood, Samatya) → alınmaz.
 

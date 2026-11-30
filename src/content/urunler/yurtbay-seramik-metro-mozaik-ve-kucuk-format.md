@@ -7,8 +7,13 @@ markalar:
 seriler:
   - Aster
   - Avenue
+  - Brick Stone
   - King Metro
+  - Little Barkod
+  - Little Cement
+  - Little Stone
   - Nikea
+  - Nikea Sephia
   - Solid
   - Stamp
   - Swan
@@ -51,6 +56,28 @@ gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-metro-mozaik-ve-kucuk-format-2.webp
     alt_metin: Yurtbay Avenue desenli küçük format zemin seramiği
     kaynak_url: https://www.yurtbayseramik.com/en/products/avenue
+modeller:
+  - ad: Yurtbay Brick Stone
+    olcu: 6x25 cm
+    aciklama: "Sırlı granit, mat, parlak; 10 mm. Renkler: antrasit, rust, cotto mix, beyaz."
+  - ad: Yurtbay King Metro
+    olcu: 7,5x15, 10x20 cm
+    aciklama: "Duvar karosu, parlak; 7,0–7,3 mm. Renkler: beyaz, kırmızı, fildişi, siyah."
+  - ad: Yurtbay Little Barkod
+    olcu: 6x25 cm
+    aciklama: "Sırlı granit, mat; 10 mm. Renkler: siyah. Dekor ve bordürler: Siyah Dekor."
+  - ad: Yurtbay Little Cement
+    olcu: 6x25 cm
+    aciklama: "Sırlı granit, mat; 10 mm. Renkler: gri, fildişi. Dekor ve bordürler: Gri Dekor, Fildişi Dekor."
+  - ad: Yurtbay Little Stone
+    olcu: 6x25 cm
+    aciklama: "Sırlı granit, mat; 10 mm. Renkler: kahve, antrasit, siyah."
+  - ad: Yurtbay Nikea
+    olcu: 20x20 cm
+    aciklama: "Sırlı granit, mat, parlak; 7 mm. Renkler: multi."
+  - ad: Yurtbay Nikea Sephia
+    olcu: 20x20 cm
+    aciklama: "Sırlı granit, mat, parlak; 7 mm. Renkler: multi."
 ---
 ## Mağazamızdakiler
 - **7,5x15 metro:** King Metro Siyah
@@ -64,3 +91,6 @@ gorseller:
 
 ## Kutu etiketindeki kodlar
 Yurtbay, kutu etiketindeki **kalibre** (W1, W2, W3) ve **ton** (T ile başlayan) kodlarının aynı olduğu karoların aynı alanda kullanılmasını ister; farklı kalibre ya da tondaki karolar yan yana döşenmemelidir. Hasarlı karoları döşemeden önce ayırın ve ileride tamir için birkaç yedek karo saklayın.
+
+## Katalog bilgisi
+- Tablodaki seriler Yurtbay Seramik 2018 kataloğundan alınmıştır; yalnız bugün Yurtbay sitesinde de yer alan seriler eklenmiştir. Ebat, renk ve yüzey seçenekleri değişmiş olabilir; güncel durum için bize danışın.

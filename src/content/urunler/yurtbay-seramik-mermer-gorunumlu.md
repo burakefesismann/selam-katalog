@@ -5,23 +5,31 @@ kategori: seramik
 markalar:
   - yurtbay
 seriler:
+  - Alpin
   - Anderson
   - Arabescato
   - Atlantic
   - Aurello
+  - Bola
   - Emparador
   - Invisible
   - Jupiter
   - Karen
   - Kios
+  - Kristal
   - Layra
+  - Madra
   - Maison
   - Meis
+  - Mozart
   - Nuvolato Onyx
   - Osso
+  - Paloda
   - Panda Marble
   - Pasific
   - Royal Marble
+  - Santa Fe
+  - Skyline
   - Statuario Nuovo
   - The Marble
 kisa_aciklama: "Mermer görünümlü Yurtbay karoları: 60x60, 60x120 ve 30x90 ebatlarında parlak (polished), lappato, satinato ve mat yüzeyler."
@@ -61,6 +69,52 @@ gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-mermer-gorunumlu-1.webp
     alt_metin: Yurtbay Anderson mermer görünümlü parlak zemin seramiği, salon uygulaması
     kaynak_url: https://www.yurtbayseramik.com/en/products/anderson
+modeller:
+  - ad: Yurtbay Alpin
+    olcu: 60x60, 45x90 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 9,3–10 mm. Renkler: siyah, cappucino, classico, krem, gri, sand."
+  - ad: Yurtbay Anderson
+    olcu: 60x120 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 10,5 mm. Renkler: beyaz."
+  - ad: Yurtbay Bola
+    olcu: 60x60 cm
+    aciklama: "Sırlı granit; 9,3 mm. Renkler: bej."
+  - ad: Yurtbay Emparador
+    olcu: 30x60, 60x60 cm
+    aciklama: "Sırlı granit; 8,4–9,3 mm. Renkler: siyah, kahve, bej, gold."
+  - ad: Yurtbay Jupiter
+    olcu: Duvar karosu 30x90 · Bordür 10x30 · Sırlı granit 60x60 cm
+    aciklama: "Duvar karosu + bordür + sırlı granit yer karosu, parlak, rektifiyeli; 8,9–10,3 mm. Renkler: bej, açık flora, kahve, flora."
+  - ad: Yurtbay Karen
+    olcu: 60x120 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 10,5 mm. Renkler: natura, beyaz, bej."
+  - ad: Yurtbay Kios
+    olcu: Duvar karosu 30x90 · Dekor 30x90 · Sırlı granit 60x60 cm
+    aciklama: "Duvar karosu + dekor + sırlı granit yer karosu, parlak, rektifiyeli; 9,3–10,3 mm. Renkler: vizon, fildişi, kahve. Dekor ve bordürler: Labirent Fildişi Dekor."
+  - ad: Yurtbay Kristal
+    olcu: 60x60 cm
+    aciklama: "Sırlı granit, parlak; 9,3 mm. Renkler: kemik."
+  - ad: Yurtbay Madra
+    olcu: 30x60, 60x60 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 8,4–9,3 mm. Renkler: fildişi, honey. Dekor ve bordürler: Fildişi Dekor, Honey Dekor."
+  - ad: Yurtbay Maison
+    olcu: 60x120 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 10,5 mm. Renkler: gri, kemik."
+  - ad: Yurtbay Mozart
+    olcu: 45x90 cm
+    aciklama: "Sırlı granit, mat, rektifiyeli; 10 mm. Renkler: füme, siyah."
+  - ad: Yurtbay Paloda
+    olcu: 60x60 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 9,3 mm. Renkler: krem, gri."
+  - ad: Yurtbay Royal Marble
+    olcu: 60x60, 45x90 cm
+    aciklama: "Sırlı granit, mat, polish, rektifiyeli; 9,3–10 mm. Renkler: beyaz."
+  - ad: Yurtbay Santa Fe
+    olcu: 60x120 cm
+    aciklama: "Sırlı granit, polish, rektifiyeli; 10,5 mm. Renkler: sand, kemik."
+  - ad: Yurtbay Skyline
+    olcu: 80x80 cm
+    aciklama: "Sırlı granit, mat polish, polish, rektifiyeli; 11,5 mm. Renkler: gri, bej."
 ---
 ## Mağazamızdakiler
 - **60x120:** Anderson Beyaz (parlak), Atlantic Koyu Mavi, Aurello Gold, Invisible Book-A, Invisible Gri (satinato), Karen Beyaz (lappato), Layra Bianco, Maison Gri ve Maison Kemik (lappato), Meis Bej, Nuvolato Onyx Beyaz (satinato), Osso Bej, Panda Marble Beyaz (parlak), Pasific Beyaz, Statuario Nuovo (parlak)
@@ -82,3 +136,6 @@ Rektifiye ya da "rekt." yazan karoların kenarları fabrikada hassas biçimde ke
 
 ## Kutu etiketindeki kodlar
 Yurtbay, kutu etiketindeki **kalibre** (W1, W2, W3) ve **ton** (T ile başlayan) kodlarının aynı olduğu karoların aynı alanda kullanılmasını ister; farklı kalibre ya da tondaki karolar yan yana döşenmemelidir. Hasarlı karoları döşemeden önce ayırın ve ileride tamir için birkaç yedek karo saklayın.
+
+## Katalog bilgisi
+- Tablodaki seriler Yurtbay Seramik 2018 kataloğundan alınmıştır; yalnız bugün Yurtbay sitesinde de yer alan seriler eklenmiştir. Ebat, renk ve yüzey seçenekleri değişmiş olabilir; güncel durum için bize danışın.
