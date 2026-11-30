@@ -260,6 +260,9 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     "Notlar" sayfası), sayfa çerçevesi (üst şerit marka + ürün grubu, kenar sekmesi, sayfa no), ürün blokları + bölünen kod
     tabloları, içindekiler sayfa numaraları, Genel Ürünler bölümü
   - [x] F6.6b (yeni kapak + arka kapak; bloklar sıkı: tam 272 · kısa 176 · vitrin 130 sayfa; sitede üç PDF bağlantısı) Cila: kapak, hakkımızda/mağazalar, arka kapak, görsel kalitesi ve PDF boyutu, ince ayar (boşluklar, uzun tablolar)
+- [ ] **F6.7 Marka belgeleri** (kullanıcı 2026-11-30, SIRADA BEKLİYOR — kullanıcı "başla" deyince): her markanın kalite belgeleri
+  (TSE, ISO, CE, garanti belgeleri vb.) marka sayfasında, web sitesi linkinin yanında link gibi sıralanır; tıklayınca belge açılır.
+  Belgeler markaların resmi sitelerinden bulunur (PDF/sayfa linki). Şema: markalar > `belgeler[]` {ad, url} + panel alanı.
 
 ---
 

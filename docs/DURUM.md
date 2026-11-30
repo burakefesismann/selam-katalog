@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.5d bitti) — sıradaki F6.5e görsel turu devamı (diğer markalar)
+- Aktif görev: yok — KULLANICI "ŞİMDİLİK BEKLE" DEDİ (2026-11-30); /devam gelince ne yapılacağını sor (F6.5e, F6.7 belgeler…)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
