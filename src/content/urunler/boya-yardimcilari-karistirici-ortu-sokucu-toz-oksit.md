@@ -1,6 +1,7 @@
 ---
 ad: Boya Yardımcıları (karıştırıcı, örtü, sökücü, toz oksit)
 kart_tipi: grup
+kolaj: true
 kategori: boya-yardimcilari
 markalar: []
 kisa_aciklama: Matkap ucu boya karıştırıcılar, naylon koruma örtüsü (20 ve 30 m²), boya sökücü sprey, alüminyum soba boyası ve kırmızı-sarı toz oksit.
@@ -25,8 +26,12 @@ gorseller:
   - gorsel: /src/assets/urunler/boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit-1.webp
     alt_metin: Boya ve alçı karıştırıcı (mikser) ucu
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=29&marid=68&urun=1&tur_id=9221
+  - gorsel: /src/assets/urunler/boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit-2.webp
+    alt_metin: Alüminyum soba boyası
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=161&marid=77&urun=1&tur_id=7804
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=29&marid=68&urun=1&tur_id=9221
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=161&marid=77&urun=1&tur_id=7804
 ---
 ## Mağazamızdakiler
 - **Boya karıştırıcılar:** Mega 120 mm (M14), segmanlı ve standart karıştırıcı uçlar

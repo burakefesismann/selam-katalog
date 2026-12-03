@@ -1,6 +1,7 @@
 ---
 ad: Çatı & Yalıtım Yardımcı Malzemeleri
 kart_tipi: grup
+kolaj: true
 kategori: cati
 markalar: []
 kisa_aciklama: Asmolen dolgu bloğu, keçeli PP 400 membran, 250 g geotekstil keçe, 90 g nem bariyeri ve radyatör arkası yalıtım levhası.

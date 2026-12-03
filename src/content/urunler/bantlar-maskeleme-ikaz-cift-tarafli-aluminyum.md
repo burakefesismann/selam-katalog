@@ -1,6 +1,7 @@
 ---
 ad: Bantlar (maskeleme, ikaz, çift taraflı, alüminyum)
 kart_tipi: grup
+kolaj: true
 kategori: bant-ve-yapistirici
 markalar:
   - master
@@ -31,9 +32,17 @@ gorseller:
   - gorsel: /src/assets/urunler/bantlar-maskeleme-ikaz-cift-tarafli-aluminyum-2.webp
     alt_metin: Siyah kaydırmaz bant
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=248&marid=41&urun=1&tur_id=8947
+  - gorsel: /src/assets/urunler/bantlar-maskeleme-ikaz-cift-tarafli-aluminyum-3.webp
+    alt_metin: Kırmızı-beyaz emniyet ikaz bandı
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=64&marid=41&urun=1&tur_id=7453
+  - gorsel: /src/assets/urunler/bantlar-maskeleme-ikaz-cift-tarafli-aluminyum-4.webp
+    alt_metin: Alüminyum folyolu bant
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=67&marid=41&urun=1&tur_id=7455
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=65&marid=41&urun=1&tur_id=7454
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=248&marid=41&urun=1&tur_id=8947
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=64&marid=41&urun=1&tur_id=7453
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=67&marid=41&urun=1&tur_id=7455
 ---
 ## Mağazamızdakiler
 - Maskeleme bandı 36 ve 48 mm

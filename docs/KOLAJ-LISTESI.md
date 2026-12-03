@@ -19,16 +19,16 @@
 
 ## F6.8c
 
-- [ ] Bantlar (maskeleme, ikaz, çift taraflı, alüminyum) — `bantlar-maskeleme-ikaz-cift-tarafli-aluminyum` (bant-ve-yapistirici, 2 görsel)
+- [x] Bantlar (maskeleme, ikaz, çift taraflı, alüminyum) — `bantlar-maskeleme-ikaz-cift-tarafli-aluminyum` (bant-ve-yapistirici, 2 görsel)
 - [x] Silikon, Yapıştırıcı, Sprey Yağlayıcı & Pas Sökücü — `silikon-yapistirici-sprey-yaglayici-ve-pas-sokucu` (bant-ve-yapistirici, 3 görsel)
-- [ ] Banyo Aksesuarları (diğer markalar) — `banyo-aksesuarlari-diger-markalar` (banyo-aksesuarlari, 1 görsel)
+- [-] Banyo Aksesuarları (diğer markalar) — `banyo-aksesuarlari-diger-markalar` (banyo-aksesuarlari, 1 görsel) — markalar belirsiz; başka marka görseli konmaz → mağaza fotoğrafı
 - [x] Dömark Banyo Aksesuarları — `domark-banyo-aksesuarlari` (banyo-aksesuarlari, 3 görsel)
 - [ ] Mesa Banyo Aksesuarları — `mesa-banyo-aksesuarlari` (banyo-aksesuarlari, 1 görsel)
-- [ ] Diğer Marka Bataryalar — `diger-marka-bataryalar` (banyo-bataryalari, 0 görsel)
-- [ ] Boya Yardımcıları (karıştırıcı, örtü, sökücü, toz oksit) — `boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit` (boya-yardimcilari, 1 görsel)
+- [-] Diğer Marka Bataryalar — `diger-marka-bataryalar` (banyo-bataryalari, 0 görsel) — Foma resmi sitesi yok → mağaza fotoğrafı
+- [x] Boya Yardımcıları (karıştırıcı, örtü, sökücü, toz oksit) — `boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit` (boya-yardimcilari, 1 görsel)
 - [ ] Sprey Boyalar — `sprey-boyalar` (boya-yardimcilari, 1 görsel)
-- [ ] Tinerler — `tinerler` (boya-yardimcilari, 0 görsel)
-- [ ] Çatı & Yalıtım Yardımcı Malzemeleri — `cati-ve-yalitim-yardimci-malzemeleri` (cati, 2 görsel)
+- [-] Tinerler — `tinerler` (boya-yardimcilari, 0 görsel) — Genç tiner görseli yok → mağaza fotoğrafı
+- [x] Çatı & Yalıtım Yardımcı Malzemeleri — `cati-ve-yalitim-yardimci-malzemeleri` (cati, 2 görsel)
 
 ## F6.8d
 
