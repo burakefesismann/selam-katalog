@@ -1,6 +1,7 @@
 ---
 ad: Çiviler
 kart_tipi: grup
+kolaj: true
 kategori: baglanti-elemanlari
 markalar: []
 kisa_aciklama: İnşaat çivileri (5–15 cm), çelik çivi 2x30, cam çivisi, sarı tel çivi ve körüklü branda çivi önlüğü.
@@ -27,9 +28,17 @@ gorseller:
   - gorsel: /src/assets/urunler/civiler-2.webp
     alt_metin: Çeliksan sarı vernikli çelik çivi paketleri
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=13&urun=1&tur_id=7710
+  - gorsel: /src/assets/urunler/civiler-3.webp
+    alt_metin: Cam çivisi
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=23&urun=1&tur_id=7706
+  - gorsel: /src/assets/urunler/civiler-4.webp
+    alt_metin: Tel çivi
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=23&urun=1&tur_id=7705
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=23&urun=1&tur_id=7704
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=13&urun=1&tur_id=7710
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=23&urun=1&tur_id=7706
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=50&marid=23&urun=1&tur_id=7705
 ---
 ## Mağazamızdakiler
 - İnşaat çivileri: 5, 6, 10, 12, 15 cm

@@ -1,6 +1,7 @@
 ---
 ad: Civata, Somun, Pul & Klemens
 kart_tipi: grup
+kolaj: true
 kategori: baglanti-elemanlari
 markalar: []
 kisa_aciklama: Çelik cıvata ve somunlar (M8–M18), pullar, tel halat klemensleri (6–15 mm) ve gerdirmeler (1/4"–7/8").
@@ -26,8 +27,12 @@ gorseller:
   - gorsel: /src/assets/urunler/civata-somun-pul-ve-klemens-1.webp
     alt_metin: Galvaniz çelik halat klemensi
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=361&marid=68&urun=1&tur_id=10549
+  - gorsel: /src/assets/urunler/civata-somun-pul-ve-klemens-2.webp
+    alt_metin: Master çektirme gerdirme
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=361&marid=68&urun=1&tur_id=10548
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=361&marid=68&urun=1&tur_id=10549
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=361&marid=68&urun=1&tur_id=10548
 ---
 ## Mağazamızdakiler
 - **Çelik somunlar:** M8, M10, M12, M18

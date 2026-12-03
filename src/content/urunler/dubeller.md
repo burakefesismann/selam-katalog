@@ -1,6 +1,7 @@
 ---
 ad: Dübeller
 kart_tipi: grup
+kolaj: true
 kategori: baglanti-elemanlari
 markalar: []
 kisa_aciklama: Plastik dübeller (6–12 mm), roket ve boşluk dübelleri, çelik gömlekli, kancalı, S tipi çekmeli ve çakmalı dübeller; mantolama dübelleri.
@@ -28,8 +29,20 @@ gorseller:
   - gorsel: /src/assets/urunler/dubeller-1.webp
     alt_metin: 8 mm plastik dübel
     kaynak_url: https://commons.wikimedia.org/wiki/File:S-Plug_8mm.jpg
+  - gorsel: /src/assets/urunler/dubeller-2.webp
+    alt_metin: Master gömlekli çelik dübel
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=187&marid=68&urun=1&tur_id=9450
+  - gorsel: /src/assets/urunler/dubeller-3.webp
+    alt_metin: Master açık kancalı çelik dübel
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=187&marid=68&urun=1&tur_id=9451
+  - gorsel: /src/assets/urunler/dubeller-4.webp
+    alt_metin: Master turuncu strafor (mantolama) dübeli
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=337&marid=68&urun=1&tur_id=10068
 kaynak_sayfalar:
   - https://commons.wikimedia.org/wiki/File:S-Plug_8mm.jpg
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=187&marid=68&urun=1&tur_id=9450
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=187&marid=68&urun=1&tur_id=9451
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=337&marid=68&urun=1&tur_id=10068
 ---
 ## Mağazamızdakiler
 - **Plastik dübeller:** 6, 7, 8 mm (1000'li), 10 ve 12 mm (500'lü); sarı roket dübel 10 mm (500'lü); boşluk dübeli 10 mm (500'lü); korniş del-çak dübeli

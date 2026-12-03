@@ -1,6 +1,7 @@
 ---
 ad: Hortumlar & Hortum Bağlantıları
 kart_tipi: grup
+kolaj: true
 kategori: bahce
 markalar: []
 kisa_aciklama: Bahçe hortumları (soft, örgülü, termo bezli), şeffaf hortumlar, makine giriş-tahliye hortumları; hortum ekleri, kelepçeler, su tabancaları.
@@ -29,9 +30,17 @@ gorseller:
   - gorsel: /src/assets/urunler/hortumlar-ve-hortum-baglantilari-2.webp
     alt_metin: 1/2 inç hortum eki
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=79&marid=51&urun=1&tur_id=7503
+  - gorsel: /src/assets/urunler/hortumlar-ve-hortum-baglantilari-3.webp
+    alt_metin: Örgülü kalın soft bahçe hortumu
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=123&marid=17&urun=1&tur_id=8760
+  - gorsel: /src/assets/urunler/hortumlar-ve-hortum-baglantilari-4.webp
+    alt_metin: Şeffaf terazi hortumu
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=123&marid=17&urun=1&tur_id=8764
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=77&marid=51&urun=1&tur_id=7505
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=79&marid=51&urun=1&tur_id=7503
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=123&marid=17&urun=1&tur_id=8760
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=123&marid=17&urun=1&tur_id=8764
 ---
 ## Mağazamızdakiler
 - **Bahçe hortumları:** Eko Soft, Soft ve New Garden 1/2"; termo bezli 1/2", 3/4", 1", 1-1/4" (yeşil seçenekli); örgülü 1/2", 3/4", 1", 1-1/4"; çift örgülü kırmızı ve sarı 1/2"; örgülü şeffaf 1/2" (25 m)

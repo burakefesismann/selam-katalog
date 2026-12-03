@@ -1,6 +1,7 @@
 ---
 ad: Bahçe Aletleri (makas, tırmık, kürek)
 kart_tipi: grup
+kolaj: true
 kategori: bahce
 markalar:
   - master
@@ -28,9 +29,13 @@ gorseller:
   - gorsel: /src/assets/urunler/bahce-aletleri-makas-tirmik-kurek-2.webp
     alt_metin: Master bağ makası
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=82&marid=68&urun=1&tur_id=7527
+  - gorsel: /src/assets/urunler/bahce-aletleri-makas-tirmik-kurek-3.webp
+    alt_metin: Feza demir bel küreği
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=97&marid=48&urun=1&tur_id=7627
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=221&marid=46&urun=1&tur_id=8783
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=82&marid=68&urun=1&tur_id=7527
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=97&marid=48&urun=1&tur_id=7627
 ---
 ## Mağazamızdakiler
 - **Kürekler:** Feza sivri bel küreği, Yapar 4160 inşaat küreği, plastik kar küreği, geniş soba küreği

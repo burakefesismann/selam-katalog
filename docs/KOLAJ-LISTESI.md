@@ -2,20 +2,20 @@
 
 > Her kart: içindeki ürün türlerinden 3–4 tanesinin ayrı fotoğrafı bulunur (/gorsel kuralları: resmi kaynak önce, filigransız,
 > doğru ürün), `gorseller` başına sıralanır (uygulama/mekân fotoğrafı sona), kartta `kolaj: true` yapılır.
-> Kutu işaretli = kolaj açık. Sütun: kartın şu anki görsel sayısı. Liste ürün alt kategorisine göre sıralı.
+> [x] = kolaj açık · [-] = yapılmadı (gerekçe satırda). Sütun: kartın şu anki görsel sayısı. Liste ürün alt kategorisine göre sıralı.
 
 ## F6.8b
 
-- [ ] Drenaj Kanalları & Izgaralar — `drenaj-kanallari-ve-izgaralar` (altyapi, 1 görsel)
-- [ ] Rögar Setleri — `rogar-setleri` (altyapi, 1 görsel)
-- [ ] Civata, Somun, Pul & Klemens — `civata-somun-pul-ve-klemens` (baglanti-elemanlari, 1 görsel)
-- [ ] Çiviler — `civiler` (baglanti-elemanlari, 2 görsel)
-- [ ] Dübeller — `dubeller` (baglanti-elemanlari, 1 görsel)
-- [ ] Vidalar — `vidalar` (baglanti-elemanlari, 2 görsel)
-- [ ] Bahçe Aletleri (makas, tırmık, kürek) — `bahce-aletleri-makas-tirmik-kurek` (bahce, 2 görsel)
-- [ ] Bahçe Telleri — `bahce-telleri` (bahce, 2 görsel)
-- [ ] El Arabası & Tekerlekler — `el-arabasi-ve-tekerlekler` (bahce, 2 görsel)
-- [ ] Hortumlar & Hortum Bağlantıları — `hortumlar-ve-hortum-baglantilari` (bahce, 2 görsel)
+- [-] Drenaj Kanalları & Izgaralar — `drenaj-kanallari-ve-izgaralar` (altyapi, 1 görsel) — yazısız görsel bulunamadı (Mesa görselleri yazılı) → mağaza fotoğrafı
+- [-] Rögar Setleri — `rogar-setleri` (altyapi, 1 görsel) — kolaja uygun değil (aynı ürünün ölçüleri)
+- [x] Civata, Somun, Pul & Klemens — `civata-somun-pul-ve-klemens` (baglanti-elemanlari, 1 görsel)
+- [x] Çiviler — `civiler` (baglanti-elemanlari, 2 görsel)
+- [x] Dübeller — `dubeller` (baglanti-elemanlari, 1 görsel)
+- [x] Vidalar — `vidalar` (baglanti-elemanlari, 2 görsel)
+- [x] Bahçe Aletleri (makas, tırmık, kürek) — `bahce-aletleri-makas-tirmik-kurek` (bahce, 2 görsel)
+- [-] Bahçe Telleri — `bahce-telleri` (bahce, 2 görsel) — kolaja uygun değil (iki görsel aynı ürün; çimli tel görseli yok)
+- [x] El Arabası & Tekerlekler — `el-arabasi-ve-tekerlekler` (bahce, 2 görsel)
+- [x] Hortumlar & Hortum Bağlantıları — `hortumlar-ve-hortum-baglantilari` (bahce, 2 görsel)
 
 ## F6.8c
 

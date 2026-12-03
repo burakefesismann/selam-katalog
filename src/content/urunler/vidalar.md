@@ -1,6 +1,7 @@
 ---
 ad: Vidalar
 kart_tipi: grup
+kolaj: true
 kategori: baglanti-elemanlari
 markalar: []
 kisa_aciklama: Sunta vidaları (4x50 – 6x100), Buldex kasa montaj vidaları (7,5x60 – 7,5x150), siyah alçıpan vidası ve halkalı vidalar.
@@ -31,9 +32,17 @@ gorseller:
   - gorsel: /src/assets/urunler/vidalar-2.webp
     alt_metin: Siyah alçıpan vidaları
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=290&marid=68&urun=1&tur_id=10054
+  - gorsel: /src/assets/urunler/vidalar-3.webp
+    alt_metin: Master Buldeks kasa montaj vidası
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=290&marid=68&urun=1&tur_id=10060
+  - gorsel: /src/assets/urunler/vidalar-4.webp
+    alt_metin: Halkalı vidalar
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=143&marid=31&urun=1&tur_id=7916
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=290&marid=68&urun=1&tur_id=10053
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=290&marid=68&urun=1&tur_id=10054
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=290&marid=68&urun=1&tur_id=10060
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=143&marid=31&urun=1&tur_id=7916
 ---
 ## Mağazamızdakiler
 - **Sunta vidaları:** 4x50 (500'lü), 4x60; 5x50, 5x60, 5x70, 5x80, 5x100; 6x50, 6x60, 6x70, 6x80, 6x100
