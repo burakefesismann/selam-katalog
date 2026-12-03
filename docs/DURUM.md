@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.7 bitti) — sıradaki F6.4z (kullanıcı 2026-12-03 seçti)
+- Aktif görev: yok (F6.4z bitti) — sıradaki için kullanıcıya sor
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,8 +173,8 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.4z askıdaki markalar** (kullanıcı 2026-12-03 seçti): Nesil Vana, Tellioğlu (sac çatı), ECA banyo dolabı kataloğu (taranmış).
-  Önce kataloglara bak, kart listesini kullanıcıya sor. Diğer açık işler (F4.5, F4.1, F4.4, F5.1, mağaza fotoğrafları) kullanıcı kararı bekliyor.
+- Açık işlerin hepsi kullanıcı kararı bekliyor → /devam'da SOR: F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp,
+  F5.1 alan adı, mağaza fotoğrafları (Kullanıcıdan beklenenler).
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -624,7 +624,9 @@
   p100-ek-parca (taranmış), ust-yapi-2022, tunel-tipi, eca/banyo-dolabi (taranmış).
 - Candan (yeni marka, kullanıcı): mağazada boru makası, kaynak makinesi paftaları ve CM serisi (CM 01/02/03 set/tek) PPRC boru
   kaynak makineleri var → F6.4x. candan/fiyat-listesi-2020: kaynak makineleri, boru makasları, test pompası, tesisat, flatör, regülatör.
-- Nesil Vana, Tellioğlu, ECA banyo dolabı: kullanıcı "en son bakarız" → F6.4z.
+- Nesil Vana, Tellioğlu, ECA banyo dolabı (F6.4z, kullanıcı 2026-12-03): EKLENMEZ. Nesil Vana = şebeke/sanayi döküm vanaları, satılmıyor.
+  Tellioğlu marka olarak açılmaz, Trapez Saç + Trapez Aksesuarları kartları markasız kalır. "ECA BANYO DOL" = Serel Banyo Mobilyaları 2021
+  (Rita, Moon, Diana, Purity, Hera…); güncel eca.com.tr/yapi altında banyo mobilyası yok.
 - aky/urun-katalogu s.1'de çalışanların kişisel telefon/e-postası var → .katalog-calisma'da kalır, depoya/siteye ASLA girmez.
 
 ## Sika notları (F6.4j)
@@ -770,6 +772,7 @@
 | 2026-11-30 | F6.7a düzeltme | Kullanıcı: süresi geçmişler de olsun (K19) → 20 belge eklendi, toplam 95; gizleme kaldırıldı | F6.7a |
 | 2026-11-30 | F6.7b | Yapı/tesisat markaları: 10 markaya 87 belge (Onduline, UKS, BTM, MBT, Poelsan, Sumak, Teknopomp, Türkoğlu, Tesay, Candan) | F6.7b |
 | 2026-11-30 | F6.7c | Banyo/hırdavat: 10 markaya 38 belge (Orka, Yurtbay, Kale Kilit, Knipex + 6 belge sayfası); Weber ve KAS'a belge sayfası linki | F6.7c |
+| 2026-12-03 | F6.4z | Askıdaki 3 katalog incelendi, kullanıcı kararıyla hiçbiri eklenmedi (Nesil Vana satılmıyor; Tellioğlu marka açılmaz; banyo dolabı = Serel 2021, satıştan kalkmış). F6.4 tamam | F6.4z |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |
