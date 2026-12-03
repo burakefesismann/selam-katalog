@@ -46,6 +46,12 @@ const GRUPLAR: { baslik: string; aciklama: string; uyar: (ad: string) => boolean
     sirala: true,
   },
   {
+    baslik: 'Çevresel ürün beyanları (EPD)',
+    aciklama: 'Ürünün hammaddeden üretime çevreye etkisini gösteren, bağımsız kuruluşça doğrulanmış beyanlar.',
+    uyar: (ad) => /^EPD\b/.test(ad),
+    sirala: true,
+  },
+  {
     baslik: 'Garanti belgeleri',
     aciklama: '',
     uyar: (ad) => /^Garanti\b/.test(ad),

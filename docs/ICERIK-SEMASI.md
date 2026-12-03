@@ -155,7 +155,7 @@ gorseller:
 | `logo_kaynak_url` | – | Logonun alındığı resmi sayfa. |
 | `one_cikan_gorsel` | – | Marka sayfası açılışı ve PDF marka açılımı için büyük ambiyans/ürün görseli (K17). |
 | `web_sitesi` | – | Resmi site. |
-| `belgeler` | – | Kalite belgeleri listesi (F6.7): `- {ad: TSE – PPRC Borular, url: https://..., gecerlilik: 2027-10-26}`. Marka sayfasında tek "Belgeler ve sertifikalar" linki → `/markalar/<slug>/belgeler` sayfası (adın başına göre gruplar: `ISO …` yönetim sistemi, `TSE|CE|Kitemark|DVGW|KIWA|EUCEB|Performans Beyanı|Hijyen …` ürün, `Garanti …`, diğer). Yalnız belge sayfası linki (PDF/görsel değil) olan markada link doğrudan üreticiye gider. Adres üreticinin resmi sitesinden (PDF ya da belge sayfası); belge kopyalanmaz. `gecerlilik` (ops.) belgedeki son geçerlilik tarihi — bilgi amaçlı; süresi geçmiş belge de eklenir ve gösterilir (K19). |
+| `belgeler` | – | Kalite belgeleri listesi (F6.7): `- {ad: TSE – PPRC Borular, url: https://..., gecerlilik: 2027-10-26}`. Marka sayfasında tek "Belgeler ve sertifikalar" linki → `/markalar/<slug>/belgeler` sayfası (adın başına göre gruplar: `ISO …` yönetim sistemi, `TSE|CE|Kitemark|DVGW|KIWA|EUCEB|Performans Beyanı|Hijyen …` ürün, `EPD …` çevresel ürün beyanı, `Garanti …`, diğer). Yalnız belge sayfası linki (PDF/görsel değil) olan markada link doğrudan üreticiye gider. Adres üreticinin resmi sitesinden (PDF ya da belge sayfası); belge kopyalanmaz. `gecerlilik` (ops.) belgedeki son geçerlilik tarihi — bilgi amaçlı; süresi geçmiş belge de eklenir ve gösterilir (K19). |
 | `sira` | – | Markalar sayfası, marka şeridi ve PDF sırası (K17): Fırat 10, ECA 20, Serel 25, KAS 50, Filli 60, Baumit 70, Sika 80, diğerleri ürün alanına göre. |
 | `yayinda` | – | Varsayılan `true`. |
 

@@ -231,7 +231,7 @@ collections:
         required: false
         label_singular: Belge
         summary: '{{fields.ad}}'
-        hint: Kalite belgeleri (TSE, ISO, CE…). Marka sayfasında "Belgeler ve sertifikalar" linki çıkar; liste ayrı sayfada, adın başına göre gruplanır (ISO… / TSE – … / CE – … / Garanti – … / diğer). Adres üreticinin resmi sitesinden olmalı.
+        hint: Kalite belgeleri (TSE, ISO, CE…). Marka sayfasında "Belgeler ve sertifikalar" linki çıkar; liste ayrı sayfada, adın başına göre gruplanır (ISO… / TSE – … / CE – … / EPD – … / Garanti – … / diğer). Adres üreticinin resmi sitesinden olmalı.
         fields:
           - { label: Belge adı, name: ad, widget: string, hint: 'Kısa, gruplama için başı önemli. Ör: ISO 9001 Kalite Yönetimi · TSE – PPRC Borular · CE – Membranlar · Garanti – Pisuvarlar' }
           - { label: Belge adresi, name: url, widget: string, hint: 'PDF ya da belge sayfası. Ör: https://www.firat.com/belgeler/tse.pdf', pattern: ['^https?://.+', 'https:// ile başlamalı'] }

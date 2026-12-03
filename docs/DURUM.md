@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.4z bitti) — sıradaki için kullanıcıya sor
+- Aktif görev: yok (F6.7d bitti) — sıradaki için kullanıcıya sor
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -477,8 +477,15 @@
 - F6.7c (2026-11-30): 10 markaya 38 belge — Orka 8, Yurtbay 10 (karo + ISO; yapı kimyasalı TSE'leri mağazada yok, alınmadı),
   Kale Kilit 12, Knipex 2 (ISO 9001/14001); Güral, Visam, Yuma, Yaparlar, Beybi, Samir 1'er (belge sayfası — belgeler sitede resim).
   - Bulunamadı: Stina, Mesa, Dömark, İzeltaş, Bosch, KL Pro, Wonder (sitede belge sayfası yok).
-  - DİKKAT: istanbulfirca.com.tr ana sayfasında casino reklam linkleri var (site ele geçirilmiş olabilir) — kullanıcıya söylendi;
-    marka sayfasındaki web sitesi linki kaldırılsın mı kararı kullanıcıda.
+  - istanbulfirca.com.tr ana sayfasında gizli casino linkleri var (site ele geçirilmiş olabilir); kullanıcı 2026-12-03 "boşver" →
+    web sitesi linki kalıyor.
+- F6.7 düzeltme (2026-12-03): marka sayfasında tek "Belgeler ve sertifikalar (N)" linki → `/markalar/<slug>/belgeler` (gruplar).
+- F6.7d (2026-12-03): belgesizler yeniden tarandı → İzeltaş 6 (izeltas.com.tr/kurumsal/kalite-kontrol, JPG; MSB belgesi bitişi
+  dosya adında 16.10, belgede 16.12.2026), Bosch 4 (bosch-pt.com/ww/en/company/certificates — grup/çok tesisli ISO PDF'leri),
+  Filli Boya 4 EPD (filliboya.com/uploads/<Ürün>EPD.pdf; environdec kaydı da var).
+  - Yine bulunamadı: Aryak (belge sayfası hâlâ 500), Fawori, Dömark, Stina, Mesa, Wonder, KL Pro, Güral Seramik (sitede
+    "Sertifikalarımız" başlığı var ama belge yüklenmiyor). Resmi sitesi olmayan/bulunamayan: AKY, Baykara, Borel, Çukurova, Dekor,
+    Foma, Genç, Gezer, Hazal, KBS, Master, Samtel, Saraylı, Yakar. Baymak, Selsil: kullanıcı aranmasın dedi.
 
 ## PDF katalog notları (F6.6)
 - Üç sayfa: /katalog-yazdir/ (tam), /kisa/, /vitrin/ → aynı bileşen `src/components/katalog/Katalog.astro` (mod prop) + UrunBlok.astro.
@@ -774,6 +781,7 @@
 | 2026-11-30 | F6.7c | Banyo/hırdavat: 10 markaya 38 belge (Orka, Yurtbay, Kale Kilit, Knipex + 6 belge sayfası); Weber ve KAS'a belge sayfası linki | F6.7c |
 | 2026-12-03 | F6.4z | Askıdaki 3 katalog incelendi, kullanıcı kararıyla hiçbiri eklenmedi (Nesil Vana satılmıyor; Tellioğlu marka açılmaz; banyo dolabı = Serel 2021, satıştan kalkmış). F6.4 tamam | F6.4z |
 | 2026-12-03 | F6.7 düzeltme | Kullanıcı: belge listesi marka sayfasında kötü görünüyordu → tek "Belgeler ve sertifikalar (N)" linki + ayrı /markalar/<slug>/belgeler sayfası (yönetim sistemi / ürün / garanti / diğer grupları); yalnız belge sayfası linki olan markada link doğrudan üreticiye | F6.7 |
+| 2026-12-03 | F6.7d | Belgesiz markalar yeniden tarandı: İzeltaş 6 (yeni Kalite Kontrol sayfası, JPG), Bosch 4 ISO (bosch-pt.com), Filli Boya 4 EPD (filliboya.com/uploads); belge sayfasına EPD grubu | F6.7d |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

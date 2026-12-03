@@ -12,3 +12,16 @@ web_sitesi: https://www.filliboya.com
 sira: 60
 logo: /src/assets/markalar/filli-boya.webp
 logo_kaynak_url: https://www.filliboya.com/
+belgeler:
+  - ad: EPD – Momento Life
+    url: https://www.filliboya.com/uploads/MomentoLifeEPD.pdf
+    gecerlilik: 2029-08-30
+  - ad: EPD – Momento Life Kids
+    url: https://www.filliboya.com/uploads/MomentoLifeKidsEPD.pdf
+    gecerlilik: 2029-08-30
+  - ad: EPD – Momento Silan
+    url: https://www.filliboya.com/uploads/MomentoSilanEPD.pdf
+    gecerlilik: 2029-08-30
+  - ad: EPD – Aqusto Silan
+    url: https://www.filliboya.com/uploads/AqustoSilanEPD.pdf
+    gecerlilik: 2029-08-30

@@ -12,3 +12,24 @@ web_sitesi: https://izeltas.com.tr
 sira: 420
 logo: /src/assets/markalar/izeltas.svg
 logo_kaynak_url: https://izeltas.com.tr/
+belgeler:
+  - ad: ISO 9001 Kalite Yönetimi
+    url: https://izeltas.com.tr/wp-content/uploads/2025/08/TS-EN-ISO-9001-03.10.2027-1.jpg
+    gecerlilik: 2027-10-03
+  - ad: ISO 14001 Çevre Yönetimi
+    url: https://izeltas.com.tr/wp-content/uploads/2025/08/TS-EN-ISO-14001-09.10.2027-1.jpg
+    gecerlilik: 2027-10-09
+  - ad: ISO 45001 İş Sağlığı ve Güvenliği
+    url: https://izeltas.com.tr/wp-content/uploads/2025/08/TS-ISO-45001-09.10.2027-1.jpg
+    gecerlilik: 2027-10-09
+  - ad: ISO 50001 Enerji Yönetimi
+    url: https://izeltas.com.tr/wp-content/uploads/2025/08/TS-EN-ISO-50001-04.10.2027-1.jpg
+    gecerlilik: 2027-10-04
+  - ad: ISO 27001 Bilgi Güvenliği
+    url: https://izeltas.com.tr/wp-content/uploads/2025/08/ISO-IEC-27001-20.11.2025-1.jpg
+    gecerlilik: 2025-11-20
+  - ad: MSB Onaylı Tedarikçi Belgesi
+    url: https://izeltas.com.tr/wp-content/uploads/2025/08/MSB-Askeri-Fab-Onayl_-Tedari-kci-Belgesi-16.10.2026-Sayfa-1-1.jpg
+    gecerlilik: 2026-12-16
+  - ad: Tüm belgeler
+    url: https://izeltas.com.tr/kurumsal/kalite-kontrol/

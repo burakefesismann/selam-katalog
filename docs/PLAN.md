@@ -270,6 +270,8 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     Türkoğlu, Selsil
   - [x] F6.7c (38 belge, 10 marka; Stina, Mesa, Dömark, İzeltaş, Bosch, KL Pro, Wonder, İstanbul Fırça bulunamadı) Banyo/hırdavat markaları: Orka, Samir, Stina, Güral, Yurtbay, Visam, Mesa, Domark, İzeltaş, Bosch, Knipex, KL Pro,
     Wonder, Kale Kilit, Yuma, Yapar, İstanbul Fırça, Beybi
+  - [x] F6.7d (15 belge, 3 marka: İzeltaş 6 + sayfa, Bosch 4 + sayfa, Filli Boya 4 EPD; kalan 23 markada resmi belge yok — DURUM) (kullanıcı 2026-12-03: "belgesi olmayan markaları tekrar kontrol et") Belgesiz 26 marka yeniden aranır (Baymak, Selsil hariç);
+    sitesi kayıtlı olmayanların resmi sitesi de aranır.
 
 ---
 
