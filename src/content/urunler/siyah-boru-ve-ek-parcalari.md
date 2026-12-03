@@ -1,6 +1,7 @@
 ---
 ad: Siyah Boru & Ek Parçaları
 kart_tipi: grup
+kolaj: true
 kategori: metal-boru-ve-ek-parca
 kisa_aciklama: "Kaplamasız (siyah) çelik borular ve dişli ek parçalar: dirsek, te, manşon, nipel, redüksiyon ve konik rakor."
 one_cikanlar:

@@ -1,6 +1,7 @@
 ---
 ad: Rezervuar İç Takımları & Klozet Kapakları
 kart_tipi: grup
+kolaj: true
 kategori: rezervuar-ic-takimlari
 markalar:
   - visam

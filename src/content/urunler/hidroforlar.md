@@ -1,6 +1,7 @@
 ---
 ad: Hidroforlar
 kart_tipi: grup
+kolaj: true
 kategori: pompalar
 markalar:
   - baymak
@@ -32,12 +33,16 @@ kaynak_sayfalar:
   - https://www.baymak.com.tr/en/products/water-technology/boosters
   - https://www.baymak.com.tr/media/3273/hi-drofor-bros-u-ru-2019.pdf
   - https://www.baymak.com.tr/terimler-sozlugu
+  - https://www.teknopomp.com/hidrofor-gruplari/
 sira: 20
 one_cikan: true
 gorseller:
   - gorsel: /src/assets/urunler/hidroforlar-1.webp
     alt_metin: Baymak JET serisi tanklı paket hidrofor
     kaynak_url: https://www.baymak.com.tr/en/products/water-technology/boosters
+  - gorsel: /src/assets/urunler/hidroforlar-2.webp
+    alt_metin: Teknopomp iki pompalı hidrofor grubu
+    kaynak_url: https://www.teknopomp.com/hidrofor-gruplari/
 ---
 ## Mağazamızdaki modeller
 - Sumak hidroforları kendi kartında: **Sumak Hidroforlar**.

@@ -1,6 +1,7 @@
 ---
 ad: ECA Havlupanlar
 kart_tipi: grup
+kolaj: true
 kategori: radyator-ve-havlupan
 markalar:
   - eca
@@ -29,11 +30,15 @@ kaynak_sayfalar:
   - https://eca.com.tr/isitma-sogutma/radyatorler/havlupan
   - https://eca.com.tr/urun/beyaz-boyali-havlupan
   - https://eca.com.tr/isitma-sogutma/radyatorler/havlupan/krom-kapli-havlupan
+  - https://eca.com.tr/urun/krom-kapli-havlupan
 sira: 20
 gorseller:
   - gorsel: /src/assets/urunler/eca-havlupanlar-1.webp
     alt_metin: ECA beyaz boyalı havlupan
     kaynak_url: https://eca.com.tr/urun/beyaz-boyali-havlupan
+  - gorsel: /src/assets/urunler/eca-havlupanlar-2.webp
+    alt_metin: ECA krom kaplı havlupan
+    kaynak_url: https://eca.com.tr/urun/krom-kapli-havlupan
 ---
 ## Mağazamızdaki ölçüler
 **Beyaz** ve **krom** havlupanlar; genişlik x yükseklik **500x800**, **500x1100**, **600x800** ve **600x1100 mm**.

@@ -84,16 +84,16 @@
 
 ## F6.8h
 
-- [ ] Sarı (Pirinç) Ek Parçalar — `sari-pirinc-ek-parcalar` (metal-boru-ve-ek-parca, 1 görsel)
-- [ ] Siyah Boru & Ek Parçaları — `siyah-boru-ve-ek-parcalari` (metal-boru-ve-ek-parca, 3 görsel)
-- [ ] Musluklar (diğer markalar) — `musluklar-diger-markalar` (musluklar, 0 görsel)
-- [ ] PE100 Kaynaklı & Elektrofüzyon Ek Parçalar — `pe100-kaynakli-ve-elektrofuzyon-ek-parcalar` (pe100-icme-suyu, 1 görsel)
-- [ ] Hidroforlar — `hidroforlar` (pompalar, 1 görsel)
-- [ ] ECA Havlupanlar — `eca-havlupanlar` (radyator-ve-havlupan, 1 görsel)
-- [ ] ECA Panel Radyatörler — `eca-panel-radyatorler` (radyator-ve-havlupan, 1 görsel)
-- [ ] Conta, Teflon & Sızdırmazlık — `conta-teflon-ve-sizdirmazlik` (rakor-ve-sizdirmazlik, 1 görsel)
-- [ ] Rezervuar İç Takımları & Klozet Kapakları — `rezervuar-ic-takimlari-ve-klozet-kapaklari` (rezervuar-ic-takimlari, 2 görsel)
-- [ ] Manometre & Termometre — `manometre-ve-termometre` (sayac-ve-olcu, 1 görsel)
+- [-] Sarı (Pirinç) Ek Parçalar — `sari-pirinc-ek-parcalar` (metal-boru-ve-ek-parca, 1 görsel) — KAS sitesi 403 (Cloudflare), başka resmi kaynak yok
+- [x] Siyah Boru & Ek Parçaları — `siyah-boru-ve-ek-parcalari` (metal-boru-ve-ek-parca, 3 görsel)
+- [-] Musluklar (diğer markalar) — `musluklar-diger-markalar` (musluklar, 0 görsel) — Hazal resmi sitesi yok → mağaza fotoğrafı
+- [-] PE100 Kaynaklı & Elektrofüzyon Ek Parçalar — `pe100-kaynakli-ve-elektrofuzyon-ek-parcalar` (pe100-icme-suyu, 1 görsel) — tek görselde zaten manşon, TE ve dirsek var
+- [x] Hidroforlar — `hidroforlar` (pompalar, 1 görsel)
+- [x] ECA Havlupanlar — `eca-havlupanlar` (radyator-ve-havlupan, 1 görsel)
+- [-] ECA Panel Radyatörler — `eca-panel-radyatorler` (radyator-ve-havlupan, 1 görsel) — tek ürün (ölçüler)
+- [-] Conta, Teflon & Sızdırmazlık — `conta-teflon-ve-sizdirmazlik` (rakor-ve-sizdirmazlik, 1 görsel) — fiber, klingrit, lastik conta görseli yok
+- [x] Rezervuar İç Takımları & Klozet Kapakları — `rezervuar-ic-takimlari-ve-klozet-kapaklari` (rezervuar-ic-takimlari, 2 görsel)
+- [-] Manometre & Termometre — `manometre-ve-termometre` (sayac-ve-olcu, 1 görsel) — termometre görseli yok
 
 ## F6.8i
 
