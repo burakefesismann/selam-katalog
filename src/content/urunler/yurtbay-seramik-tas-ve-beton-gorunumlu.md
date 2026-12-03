@@ -1,6 +1,8 @@
 ---
 ad: Yurtbay Seramik — Taş & Beton Görünümlü
 kart_tipi: marka_tur
+kolaj: true
+kolaj_doldur: true
 kategori: seramik
 markalar:
   - yurtbay
@@ -86,6 +88,8 @@ kaynak_sayfalar:
   - https://www.yurtbayseramik.com/tr/sikca-sorulan-sorular
   - https://www.yurtbayseramik.com/en/products/amazon
   - https://www.yurtbayseramik.com/en/products/core
+  - https://www.yurtbayseramik.com/en/products/everest
+  - https://www.yurtbayseramik.com/en/products/java
 sira: 20
 gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-tas-ve-beton-gorunumlu-1.webp
@@ -94,6 +98,12 @@ gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-tas-ve-beton-gorunumlu-2.webp
     alt_metin: Yurtbay Core beton görünümlü zemin seramiği
     kaynak_url: https://www.yurtbayseramik.com/en/products/core
+  - gorsel: /src/assets/urunler/yurtbay-seramik-tas-ve-beton-gorunumlu-3.webp
+    alt_metin: Yurtbay Everest taş görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/everest
+  - gorsel: /src/assets/urunler/yurtbay-seramik-tas-ve-beton-gorunumlu-4.webp
+    alt_metin: Yurtbay Java taş görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/java
 modeller:
   - ad: Yurtbay Amazon
     olcu: 60x120 cm

@@ -111,6 +111,12 @@ collections:
         default: false
         required: false
         hint: 'Açıksa ürün listelerindeki kartta ilk 2–4 görsel tek resimde yan yana görünür (grup kartları için, K20). İlk görsellere ürün fotoğraflarını koy, uygulama/mekân fotoğrafı sona. Ürün sayfasında görseller yine tek tek.'
+      - label: Birleşik resimde kutuyu doldur
+        name: kolaj_doldur
+        widget: boolean
+        default: false
+        required: false
+        hint: 'Birleşik resimdeki fotoğraflar kutularını tam doldurur (kenarları kırpılır). Sadece mekân/uygulama fotoğrafları için aç (ör. seramik serileri); ürün fotoğraflarında kapalı kalsın.'
       - label: Görseller
         name: gorseller
         widget: list

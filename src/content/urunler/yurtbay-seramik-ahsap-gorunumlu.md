@@ -1,6 +1,8 @@
 ---
 ad: Yurtbay Seramik — Ahşap Görünümlü
 kart_tipi: marka_tur
+kolaj: true
+kolaj_doldur: true
 kategori: seramik
 markalar:
   - yurtbay
@@ -56,6 +58,8 @@ kaynak_sayfalar:
   - https://www.yurtbayseramik.com/en/products/15X90-dimension-ceramics
   - https://www.yurtbayseramik.com/en/products/pine
   - https://www.yurtbayseramik.com/en/products/alder
+  - https://www.yurtbayseramik.com/en/products/barkwood
+  - https://www.yurtbayseramik.com/en/products/massive-wood
 sira: 30
 gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-ahsap-gorunumlu-1.webp
@@ -64,6 +68,12 @@ gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-ahsap-gorunumlu-2.webp
     alt_metin: Yurtbay Alder ahşap görünümlü seramik uygulaması
     kaynak_url: https://www.yurtbayseramik.com/en/products/alder
+  - gorsel: /src/assets/urunler/yurtbay-seramik-ahsap-gorunumlu-3.webp
+    alt_metin: Yurtbay Barkwood ahşap görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/barkwood
+  - gorsel: /src/assets/urunler/yurtbay-seramik-ahsap-gorunumlu-4.webp
+    alt_metin: Yurtbay Massive Wood ahşap görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/massive-wood
 modeller:
   - ad: Yurtbay Amber
     olcu: 15x90 cm

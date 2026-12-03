@@ -1,6 +1,7 @@
 ---
 ad: Su Sayaçları & Kalorimetre
 kart_tipi: grup
+kolaj: true
 kategori: sayac-ve-olcu
 markalar:
   - kas

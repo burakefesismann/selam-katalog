@@ -1,6 +1,8 @@
 ---
 ad: Yurtbay Seramik — Duvar Fayansı & Dekorlar
 kart_tipi: marka_tur
+kolaj: true
+kolaj_doldur: true
 kategori: seramik
 markalar:
   - yurtbay
@@ -76,11 +78,23 @@ kaynak_sayfalar:
   - https://www.yurtbayseramik.com/en/products/kitchen-between-bench-ceramics
   - https://www.yurtbayseramik.com/tr/sikca-sorulan-sorular
   - https://www.yurtbayseramik.com/en/products/canyon
+  - https://www.yurtbayseramik.com/en/products/afyon
+  - https://www.yurtbayseramik.com/en/products/helena
+  - https://www.yurtbayseramik.com/en/products/lunetta
 sira: 40
 gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-duvar-fayansi-ve-dekorlar-1.webp
     alt_metin: Yurtbay Canyon taş desenli duvar seramiği, salon uygulaması
     kaynak_url: https://www.yurtbayseramik.com/en/products/canyon
+  - gorsel: /src/assets/urunler/yurtbay-seramik-duvar-fayansi-ve-dekorlar-2.webp
+    alt_metin: Yurtbay Afyon duvar seramiği uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/afyon
+  - gorsel: /src/assets/urunler/yurtbay-seramik-duvar-fayansi-ve-dekorlar-3.webp
+    alt_metin: Yurtbay Helena duvar seramiği uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/helena
+  - gorsel: /src/assets/urunler/yurtbay-seramik-duvar-fayansi-ve-dekorlar-4.webp
+    alt_metin: Yurtbay Lunetta duvar seramiği uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/lunetta
 modeller:
   - ad: Yurtbay Afyon
     olcu: 60x60 cm

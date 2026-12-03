@@ -97,16 +97,16 @@
 
 ## F6.8i
 
-- [ ] Su Sayaçları & Kalorimetre — `su-sayaclari-ve-kalorimetre` (sayac-ve-olcu, 2 görsel)
-- [ ] Güral Seramik Karolar — `gural-seramik-karolar` (seramik, 2 görsel)
-- [ ] Yurtbay Seramik — Ahşap Görünümlü — `yurtbay-seramik-ahsap-gorunumlu` (seramik, 2 görsel)
-- [ ] Yurtbay Seramik — Duvar Fayansı & Dekorlar — `yurtbay-seramik-duvar-fayansi-ve-dekorlar` (seramik, 1 görsel)
-- [ ] Yurtbay Seramik — Mermer Görünümlü — `yurtbay-seramik-mermer-gorunumlu` (seramik, 1 görsel)
-- [ ] Yurtbay Seramik — Metro, Mozaik & Küçük Format — `yurtbay-seramik-metro-mozaik-ve-kucuk-format` (seramik, 2 görsel)
-- [ ] Yurtbay Seramik — Taş & Beton Görünümlü — `yurtbay-seramik-tas-ve-beton-gorunumlu` (seramik, 2 görsel)
-- [ ] Seramik & Parke Bitiş / Köşe Profilleri — `seramik-ve-parke-bitis-kose-profilleri` (seramik-profilleri, 2 görsel)
-- [ ] Sifonlar & Kadalar — `sifonlar-ve-kadalar` (sifon-ve-kada, 0 görsel)
-- [ ] Polietilen Su Depoları — `polietilen-su-depolari` (su-depolari, 1 görsel)
+- [x] Su Sayaçları & Kalorimetre — `su-sayaclari-ve-kalorimetre` (sayac-ve-olcu, 2 görsel)
+- [-] Güral Seramik Karolar — `gural-seramik-karolar` (seramik, 2 görsel) — iki görsel aynı seri (Misha), pazaryeri; guralseramik.com seri görseli alınmadı
+- [x] Yurtbay Seramik — Ahşap Görünümlü — `yurtbay-seramik-ahsap-gorunumlu` (seramik, 2 görsel)
+- [x] Yurtbay Seramik — Duvar Fayansı & Dekorlar — `yurtbay-seramik-duvar-fayansi-ve-dekorlar` (seramik, 1 görsel)
+- [x] Yurtbay Seramik — Mermer Görünümlü — `yurtbay-seramik-mermer-gorunumlu` (seramik, 1 görsel)
+- [x] Yurtbay Seramik — Metro, Mozaik & Küçük Format — `yurtbay-seramik-metro-mozaik-ve-kucuk-format` (seramik, 2 görsel)
+- [x] Yurtbay Seramik — Taş & Beton Görünümlü — `yurtbay-seramik-tas-ve-beton-gorunumlu` (seramik, 2 görsel)
+- [-] Seramik & Parke Bitiş / Köşe Profilleri — `seramik-ve-parke-bitis-kose-profilleri` (seramik-profilleri, 2 görsel) — iki görsel aynı profil (Mapei)
+- [-] Sifonlar & Kadalar — `sifonlar-ve-kadalar` (sifon-ve-kada, 0 görsel) — görsel yok (Fırat/Visam sitelerinde yok)
+- [-] Polietilen Su Depoları — `polietilen-su-depolari` (su-depolari, 1 görsel) — tek ürün (hacimler)
 
 ## F6.8j
 

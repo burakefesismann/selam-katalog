@@ -117,6 +117,8 @@ const urunler = defineCollection({
        * fotoğrafı olmalı (uygulama/mekân fotoğrafı sona). Ürün sayfasında görseller yine tek tek.
        */
       kolaj: z.boolean().default(false),
+      /** K20: kolajda fotoğraflar hücreyi doldursun (kırpılır) — mekân/uygulama fotoğrafları için; ürün fotoğrafında kapalı */
+      kolaj_doldur: z.boolean().default(false),
       kisa_aciklama: metin,
       seriler: z.array(metin).default([]),
       /** Serideki modeller, satır satır (K16). Kod üreticinin ürün kodu. FİYAT YAZILMAZ. */

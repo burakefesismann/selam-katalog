@@ -142,3 +142,4 @@ sayfaya tamamlanır. **Marka sırası: Fırat, ECA, KAS, Filli Boya, Baumit, Sik
 - Fotoğraflar: her ürün türü için YENİ fotoğraf bulunur (kullanıcı: "her ürüne yeni fotoğraf"), /gorsel kuralları geçerli.
 - Teknik: ayrı birleşik görsel dosyası üretilmez; kartta ilk 2–4 görsel aynı kutuda dizilir (`kolaj: true` alanı, panelden
   açılıp kapanır). Böylece panelden görsel değişince birleşik resim kendiliğinden güncellenir.
+- Ek (2026-12-03, F6.8i): mekân/uygulama fotoğraflı kartlarda `kolaj_doldur: true` → hücreler kırpılarak doldurulur (seramik serileri).

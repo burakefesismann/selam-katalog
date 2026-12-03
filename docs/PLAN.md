@@ -275,7 +275,7 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
 - [ ] **F6.8 Grup kartlarına birleşik resim** (K20, kullanıcı 2026-12-03): 91 grup/marka_tur kartında kart listelerinde
   içindeki ürünlerin fotoğrafları tek resimde. Kart listesi ve oturum bölümü: `docs/KOLAJ-LISTESI.md` (oturum başına ~10 kart).
   - [x] F6.8a Birleşik resim görünümü: `kolaj` alanı (şema, panel, ICERIK-SEMASI), UrunGorseli 2/3/4'lü düzen; 4 deneme kartı
-  - [x] F6.8b (7/10 kolaj; drenaj, rögar, bahçe teli yapılmadı — KOLAJ-LISTESI) · [x] F6.8c (3/8; diğer 5 kaynak yok) · [x] F6.8d (4/10) · [x] F6.8e (7/10) · [x] F6.8f (8/10) · [x] F6.8g (8/10) · [x] F6.8h (4/10) · [ ] F6.8i · [ ] F6.8j · [ ] F6.8k
+  - [x] F6.8b (7/10 kolaj; drenaj, rögar, bahçe teli yapılmadı — KOLAJ-LISTESI) · [x] F6.8c (3/8; diğer 5 kaynak yok) · [x] F6.8d (4/10) · [x] F6.8e (7/10) · [x] F6.8f (8/10) · [x] F6.8g (8/10) · [x] F6.8h (4/10) · [x] F6.8i (6/10) · [ ] F6.8j · [ ] F6.8k
     — her biri KOLAJ-LISTESI'ndeki 10 kart: ürün türlerinden 3–4'ünün ayrı fotoğrafı bulunur (/gorsel adımları), `kolaj: true`
 
 ---

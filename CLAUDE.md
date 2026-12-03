@@ -128,7 +128,7 @@ Kullanıcı `/devam` yazarsa bu adımlar + sıradaki görev yapılır. Diğer ko
   Sayfalar içeriği **sadece `src/lib/katalog.ts`** üzerinden okur (`getUrunler()`, `getUrunDetay()`…);
   `yayinda: false` gizleme ve sıralama orada. Doğrudan `getCollection()` kullanma.
   Astro eksik referansta derlemeyi durdurmuyor; `icerigiDogrula()` (BaseLayout'ta) durduruyor — kaldırma.
-- Görsel gösterimi: `src/components/UrunGorseli.astro` (sabit 4:3 kutu, object-contain, açık zemin; kartta `kolaj: true` ise ilk 2–4
+- Görsel gösterimi: `src/components/UrunGorseli.astro` (sabit 4:3 kutu, object-contain, açık zemin; kartta `kolaj: true` ise ilk 2–4 (`kolaj_doldur`: mekân fotoğrafında hücreyi doldur)
   görsel birleşik resim — K20, F6.8; görsel yoksa
   `GorselYerTutucu.astro`). İçerikteki görsel dosyası yoksa derleme durur (Astro `ImageNotFound`) → kırık görsel çıkmaz.
 - `scripts/*.ts` Node'un yerleşik TS desteğiyle çalışır: enum/namespace kullanma, import'larda `.ts` uzantısı yaz.

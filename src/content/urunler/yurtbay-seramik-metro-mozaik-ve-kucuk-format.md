@@ -1,6 +1,8 @@
 ---
 ad: Yurtbay Seramik — Metro, Mozaik & Küçük Format
 kart_tipi: marka_tur
+kolaj: true
+kolaj_doldur: true
 kategori: seramik
 markalar:
   - yurtbay
@@ -48,6 +50,8 @@ kaynak_sayfalar:
   - https://www.yurtbayseramik.com/en/products/21_5X25-dimension-ceramics
   - https://www.yurtbayseramik.com/en/products/king-metro
   - https://www.yurtbayseramik.com/en/products/avenue
+  - https://www.yurtbayseramik.com/en/products/stamp
+  - https://www.yurtbayseramik.com/en/products/nikea
 sira: 50
 gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-metro-mozaik-ve-kucuk-format-1.webp
@@ -56,6 +60,12 @@ gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-metro-mozaik-ve-kucuk-format-2.webp
     alt_metin: Yurtbay Avenue desenli küçük format zemin seramiği
     kaynak_url: https://www.yurtbayseramik.com/en/products/avenue
+  - gorsel: /src/assets/urunler/yurtbay-seramik-metro-mozaik-ve-kucuk-format-3.webp
+    alt_metin: Yurtbay Stamp küçük format seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/stamp
+  - gorsel: /src/assets/urunler/yurtbay-seramik-metro-mozaik-ve-kucuk-format-4.webp
+    alt_metin: Yurtbay Nikea siyah-beyaz küçük format seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/nikea
 modeller:
   - ad: Yurtbay Brick Stone
     olcu: 6x25 cm

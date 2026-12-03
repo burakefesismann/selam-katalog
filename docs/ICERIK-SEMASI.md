@@ -63,6 +63,7 @@ Paketlerde `gorseller` alanı genelde **boş** bırakılır; görselleri VS Code
 | `modeller` | – | liste | Serideki modeller satır satır (K16): `{kod?, ad, olcu?, aciklama?, gorsel?}`. `kod` = üreticinin ürün kodu, `olcu` = ölçü/ambalaj. **Fiyat yazılmaz.** Ör: `{kod: "102101100", ad: "Life Lavabo Bataryası", olcu: "1/2\""}` |
 | `gorseller` | – | liste | `{gorsel, alt_metin, kaynak_url}`. İlk sıradaki = ana görsel. Paketlerde genelde boş. |
 | `kolaj` | – | `true` / `false` (vars. `false`) | K20. `true` → kart listelerinde ilk 2–4 görsel birleşik resim (2: yan yana, 3: bir büyük + iki küçük, 4: 2×2). Grup kartları için; ilk görseller ürün fotoğrafı olmalı. Ürün sayfası etkilenmez. |
+| `kolaj_doldur` | – | `true` / `false` (vars. `false`) | K20. Kolaj hücrelerinde fotoğraf kutuyu doldurur (object-cover, kırpılır). Yalnız mekân/uygulama fotoğraflı kartlarda (seramik serileri). |
 | `one_cikanlar` | – | metin listesi | Kısa maddeler: `[Esnek, Dona dayanıklı]`. 2–5 madde, her biri birkaç kelime. |
 | `kullanim_alanlari` | – | kullanım alanı slug listesi | Bkz. bölüm 4: `[ic-mekan, islak-hacim]`. |
 | `teknik_ozellikler` | – | liste | `{ozellik: <özellik slug'ı>, deger: "metin"}`. Birim `deger`'e yazılmaz, tanımdan gelir. |

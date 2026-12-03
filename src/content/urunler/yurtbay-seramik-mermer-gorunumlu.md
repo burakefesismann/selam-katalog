@@ -1,6 +1,8 @@
 ---
 ad: Yurtbay Seramik — Mermer Görünümlü
 kart_tipi: marka_tur
+kolaj: true
+kolaj_doldur: true
 kategori: seramik
 markalar:
   - yurtbay
@@ -63,12 +65,24 @@ kaynak_sayfalar:
   - https://www.yurtbayseramik.com/en/products/60X120-dimension-ceramics
   - https://www.yurtbayseramik.com/tr/sikca-sorulan-sorular
   - https://www.yurtbayseramik.com/en/products/anderson
+  - https://www.yurtbayseramik.com/en/products/atlantic
+  - https://www.yurtbayseramik.com/en/products/aurello
+  - https://www.yurtbayseramik.com/en/products/karen
 sira: 10
 one_cikan: true
 gorseller:
   - gorsel: /src/assets/urunler/yurtbay-seramik-mermer-gorunumlu-1.webp
     alt_metin: Yurtbay Anderson mermer görünümlü parlak zemin seramiği, salon uygulaması
     kaynak_url: https://www.yurtbayseramik.com/en/products/anderson
+  - gorsel: /src/assets/urunler/yurtbay-seramik-mermer-gorunumlu-2.webp
+    alt_metin: Yurtbay Atlantic mermer görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/atlantic
+  - gorsel: /src/assets/urunler/yurtbay-seramik-mermer-gorunumlu-3.webp
+    alt_metin: Yurtbay Aurello mermer görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/aurello
+  - gorsel: /src/assets/urunler/yurtbay-seramik-mermer-gorunumlu-4.webp
+    alt_metin: Yurtbay Karen mermer görünümlü seramik uygulaması
+    kaynak_url: https://www.yurtbayseramik.com/en/products/karen
 modeller:
   - ad: Yurtbay Alpin
     olcu: 60x60, 45x90 cm
