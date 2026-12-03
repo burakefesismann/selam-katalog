@@ -123,4 +123,4 @@
 
 ## F6.8k
 
-- [ ] Yer Süzgeçleri & Duş Kanalları — `yer-suzgecleri-ve-dus-kanallari` (yer-suzgecleri, 2 görsel)
+- [x] Yer Süzgeçleri & Duş Kanalları — `yer-suzgecleri-ve-dus-kanallari` (yer-suzgecleri, 2 görsel)

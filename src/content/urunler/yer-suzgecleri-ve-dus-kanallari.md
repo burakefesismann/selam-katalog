@@ -1,6 +1,7 @@
 ---
 ad: Yer Süzgeçleri & Duş Kanalları
 kart_tipi: grup
+kolaj: true
 kategori: yer-suzgecleri
 kisa_aciklama: 10x10'dan 25x25 cm'ye yer süzgeçleri, alttan ve yandan çıkışlı modeller, membran bağlantılı süzgeçler ve plastik duş kanalları.
 one_cikanlar:
@@ -34,9 +35,17 @@ gorseller:
   - gorsel: /src/assets/urunler/yer-suzgecleri-ve-dus-kanallari-2.webp
     alt_metin: Mesa Arte 15x15 cm paslanmaz ızgaralı yer süzgeci, Ø70 alttan çıkışlı (MTS 517)
     kaynak_url: https://www.mesateknik.com/tr/urunler/mts-510-arte-serisi-15-cm-tesisat-suzgeci
+  - gorsel: /src/assets/urunler/yer-suzgecleri-ve-dus-kanallari-3.webp
+    alt_metin: Mesa fileli plastik flanşlı 15x15 cm yalıtım süzgeci (MTS 7100F)
+    kaynak_url: https://www.mesateknik.com/tr/urunler/mts-7100f-fileli-plastik-flans-montajli-suzgec-sistemleri-15-cm
+  - gorsel: /src/assets/urunler/yer-suzgecleri-ve-dus-kanallari-4.webp
+    alt_metin: Mesa plastik gövdeli 50 cm duş kanalı (9600 klasik seri)
+    kaynak_url: https://www.mesateknik.com/tr/urunler/mts-9600-plastik-govdeli-klasik-seri
 kaynak_sayfalar:
   - https://www.edomark.com/yer-sifonlari
   - https://www.mesateknik.com/tr/urunler/mts-510-arte-serisi-15-cm-tesisat-suzgeci
+  - https://www.mesateknik.com/tr/urunler/mts-7100f-fileli-plastik-flans-montajli-suzgec-sistemleri-15-cm
+  - https://www.mesateknik.com/tr/urunler/mts-9600-plastik-govdeli-klasik-seri
 modeller:
   - kod: MTS 515
     ad: Mesa Arte yer süzgeci 15x15
