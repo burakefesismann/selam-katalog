@@ -1,6 +1,7 @@
 ---
 ad: Pense, Kerpeten, Tornavida & Kesici El Aletleri
 kart_tipi: grup
+kolaj: true
 kategori: el-aletleri
 markalar:
   - izeltas
@@ -37,11 +38,19 @@ kaynak_sayfalar:
   - https://izeltas.com.tr/en/urunler/kategori/tornavidalar/kontrol-kalemleri/
   - https://knipex-tools.com/products/pincers-and-nippers/concreters%27-nippers/concreters-nippers/9900280
   - https://izeltas.com.tr/en/urunler/boru-anahtarlari-ve-penseler/penseler/3020-kombine-pense-opak-seri/
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=94&marid=76&urun=1&tur_id=8116
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=174&marid=68&urun=1&tur_id=9231
 sira: 30
 gorseller:
   - gorsel: /src/assets/urunler/pense-kerpeten-tornavida-ve-kesici-el-aletleri-1.webp
     alt_metin: İzeltaş opak seri kombine pense
     kaynak_url: https://izeltas.com.tr/en/urunler/boru-anahtarlari-ve-penseler/penseler/3020-kombine-pense-opak-seri/
+  - gorsel: /src/assets/urunler/pense-kerpeten-tornavida-ve-kesici-el-aletleri-2.webp
+    alt_metin: Knipex betoncu kerpeteni
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=94&marid=76&urun=1&tur_id=8116
+  - gorsel: /src/assets/urunler/pense-kerpeten-tornavida-ve-kesici-el-aletleri-3.webp
+    alt_metin: Master lokma uçlu tornavida
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=174&marid=68&urun=1&tur_id=9231
 modeller:
   - ad: Master ProCut Maket Bıçağı
     olcu: 18 mm

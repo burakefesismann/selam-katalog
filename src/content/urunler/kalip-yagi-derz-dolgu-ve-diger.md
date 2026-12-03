@@ -1,6 +1,7 @@
 ---
 ad: Kalıp Yağı, Derz Dolgu & Diğer
 kart_tipi: grup
+kolaj: true
 kategori: kaba-insaat
 markalar:
   - master
@@ -26,8 +27,12 @@ gorseller:
   - gorsel: /src/assets/urunler/kalip-yagi-derz-dolgu-ve-diger-1.webp
     alt_metin: Master plywood (ahşap) kalıp ayırıcı bidonu
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=114&marid=68&urun=1&tur_id=9234
+  - gorsel: /src/assets/urunler/kalip-yagi-derz-dolgu-ve-diger-2.webp
+    alt_metin: Master beyaz derz dolgu
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=21&marid=68&urun=1&tur_id=10452
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=114&marid=68&urun=1&tur_id=9234
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=21&marid=68&urun=1&tur_id=10452
 ---
 ## Mağazamızdakiler
 - Master ahşap kalıp yağı, mineral, 30 lt

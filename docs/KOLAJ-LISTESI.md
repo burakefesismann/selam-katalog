@@ -45,16 +45,16 @@
 
 ## F6.8e
 
-- [ ] Merdivenler — `merdivenler` (el-aletleri, 1 görsel)
-- [ ] Ölçüm Aletleri (metre, su terazisi, şakul, gönye, çırpı) — `olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi` (el-aletleri, 1 görsel)
-- [ ] Pense, Kerpeten, Tornavida & Kesici El Aletleri — `pense-kerpeten-tornavida-ve-kesici-el-aletleri` (el-aletleri, 1 görsel)
-- [ ] Fırça & Rulolar — `firca-ve-rulolar` (firca-ve-rulo, 2 görsel)
-- [ ] Doğalgaz Boru Kelepçeleri & Tüpgaz Hortumu — `dogalgaz-flex-hortum-kelepce-ve-baglantilari` (flex-hortumlar, 0 görsel)
-- [ ] Baret, Gözlük & Kaynak Maskesi — `baret-gozluk-ve-kaynak-maskesi` (is-guvenligi, 2 görsel)
-- [ ] Emniyet Kemeri, İkaz Yeleği, Yağmurluk & Güvenlik Filesi — `emniyet-kemeri-ikaz-yelegi-yagmurluk-ve-guvenlik-filesi` (is-guvenligi, 2 görsel)
-- [ ] İş Ayakkabısı & Çizmeler — `is-ayakkabisi-ve-cizmeler` (is-guvenligi, 2 görsel)
-- [ ] İş Eldivenleri — `is-eldivenleri` (is-guvenligi, 2 görsel)
-- [ ] Kalıp Yağı, Derz Dolgu & Diğer — `kalip-yagi-derz-dolgu-ve-diger` (kaba-insaat, 1 görsel)
+- [-] Merdivenler — `merdivenler` (el-aletleri, 1 görsel) — Master basamaklı merdiven görselinde kırmızı açıklama yazısı var
+- [x] Ölçüm Aletleri (metre, su terazisi, şakul, gönye, çırpı) — `olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi` (el-aletleri, 1 görsel)
+- [x] Pense, Kerpeten, Tornavida & Kesici El Aletleri — `pense-kerpeten-tornavida-ve-kesici-el-aletleri` (el-aletleri, 1 görsel)
+- [x] Fırça & Rulolar — `firca-ve-rulolar` (firca-ve-rulo, 2 görsel)
+- [-] Doğalgaz Boru Kelepçeleri & Tüpgaz Hortumu — `dogalgaz-flex-hortum-kelepce-ve-baglantilari` (flex-hortumlar, 0 görsel) — Baykara resmi sitesi yok → mağaza fotoğrafı
+- [-] Baret, Gözlük & Kaynak Maskesi — `baret-gozluk-ve-kaynak-maskesi` (is-guvenligi, 2 görsel) — iki baret görseli benzer; gözlük görseli 8 modelli katalog ızgarası
+- [x] Emniyet Kemeri, İkaz Yeleği, Yağmurluk & Güvenlik Filesi — `emniyet-kemeri-ikaz-yelegi-yagmurluk-ve-guvenlik-filesi` (is-guvenligi, 2 görsel)
+- [x] İş Ayakkabısı & Çizmeler — `is-ayakkabisi-ve-cizmeler` (is-guvenligi, 2 görsel)
+- [x] İş Eldivenleri — `is-eldivenleri` (is-guvenligi, 2 görsel)
+- [x] Kalıp Yağı, Derz Dolgu & Diğer — `kalip-yagi-derz-dolgu-ve-diger` (kaba-insaat, 1 görsel)
 
 ## F6.8f
 

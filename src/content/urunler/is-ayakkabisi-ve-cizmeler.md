@@ -1,6 +1,7 @@
 ---
 ad: İş Ayakkabısı & Çizmeler
 kart_tipi: grup
+kolaj: true
 kategori: is-guvenligi
 markalar:
   - gezer

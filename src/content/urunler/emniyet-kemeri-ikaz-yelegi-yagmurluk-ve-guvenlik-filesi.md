@@ -1,6 +1,7 @@
 ---
 ad: Emniyet Kemeri, İkaz Yeleği, Yağmurluk & Güvenlik Filesi
 kart_tipi: grup
+kolaj: true
 kategori: is-guvenligi
 markalar: []
 kisa_aciklama: Paraşüt ve bel tipi emniyet kemerleri, sarı ve turuncu ikaz yelekleri, yağmurluklar, %40 ve %75 gölgelik file, emniyet alan perdesi.

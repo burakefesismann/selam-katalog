@@ -1,6 +1,7 @@
 ---
 ad: İş Eldivenleri
 kart_tipi: grup
+kolaj: true
 kategori: is-guvenligi
 markalar:
   - aky

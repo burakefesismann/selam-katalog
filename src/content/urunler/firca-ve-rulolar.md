@@ -1,6 +1,7 @@
 ---
 ad: Fırça & Rulolar
 kart_tipi: grup
+kolaj: true
 kategori: firca-ve-rulo
 markalar:
   - dekor

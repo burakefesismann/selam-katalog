@@ -1,6 +1,7 @@
 ---
 ad: Ölçüm Aletleri (metre, su terazisi, şakul, gönye, çırpı)
 kart_tipi: grup
+kolaj: true
 kategori: el-aletleri
 markalar:
   - master
@@ -28,11 +29,23 @@ ilgili_urunler:
   - merdivenler
 kaynak_sayfalar:
   - https://izeltas.com.tr/en/urunler/kategori/genel-el-aletleri/olcu-aletleri/
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=260&marid=68&urun=1&tur_id=9557
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=92&marid=68&urun=1&tur_id=9674
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=104&marid=19&urun=1&tur_id=7659
 sira: 60
 gorseller:
   - gorsel: /src/assets/urunler/olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi-1.webp
     alt_metin: İzeltaş 5 m şerit metre
     kaynak_url: https://izeltas.com.tr/en/urunler/kategori/genel-el-aletleri/olcu-aletleri/
+  - gorsel: /src/assets/urunler/olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi-2.webp
+    alt_metin: Master boyalı çırpı ipi
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=260&marid=68&urun=1&tur_id=9557
+  - gorsel: /src/assets/urunler/olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi-3.webp
+    alt_metin: Master alüminyum gönye
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=92&marid=68&urun=1&tur_id=9674
+  - gorsel: /src/assets/urunler/olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi-4.webp
+    alt_metin: İpli şakül
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=104&marid=19&urun=1&tur_id=7659
 modeller:
   - ad: Master Çelik Şerit Metre
     olcu: 3, 5 ve 10 m
