@@ -23,10 +23,10 @@
 - [x] Silikon, Yapıştırıcı, Sprey Yağlayıcı & Pas Sökücü — `silikon-yapistirici-sprey-yaglayici-ve-pas-sokucu` (bant-ve-yapistirici, 3 görsel)
 - [-] Banyo Aksesuarları (diğer markalar) — `banyo-aksesuarlari-diger-markalar` (banyo-aksesuarlari, 1 görsel) — markalar belirsiz; başka marka görseli konmaz → mağaza fotoğrafı
 - [x] Dömark Banyo Aksesuarları — `domark-banyo-aksesuarlari` (banyo-aksesuarlari, 3 görsel)
-- [ ] Mesa Banyo Aksesuarları — `mesa-banyo-aksesuarlari` (banyo-aksesuarlari, 1 görsel)
+- [-] Mesa Banyo Aksesuarları — `mesa-banyo-aksesuarlari` (banyo-aksesuarlari, 1 görsel) — Mesa banyo aksesuarlarının resmi sitesi bulunamadı (mesateknik.com yalnız süzgeç ve drenaj)
 - [-] Diğer Marka Bataryalar — `diger-marka-bataryalar` (banyo-bataryalari, 0 görsel) — Foma resmi sitesi yok → mağaza fotoğrafı
 - [x] Boya Yardımcıları (karıştırıcı, örtü, sökücü, toz oksit) — `boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit` (boya-yardimcilari, 1 görsel)
-- [ ] Sprey Boyalar — `sprey-boyalar` (boya-yardimcilari, 1 görsel)
+- [-] Sprey Boyalar — `sprey-boyalar` (boya-yardimcilari, 1 görsel) — ısıya dayanıklı ve altın yaldız Master görseli yok
 - [-] Tinerler — `tinerler` (boya-yardimcilari, 0 görsel) — Genç tiner görseli yok → mağaza fotoğrafı
 - [x] Çatı & Yalıtım Yardımcı Malzemeleri — `cati-ve-yalitim-yardimci-malzemeleri` (cati, 2 görsel)
 
