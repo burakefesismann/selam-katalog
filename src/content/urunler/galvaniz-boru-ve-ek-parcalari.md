@@ -1,6 +1,7 @@
 ---
 ad: Galvaniz Boru & Ek Parçaları
 kart_tipi: grup
+kolaj: true
 kategori: metal-boru-ve-ek-parca
 kisa_aciklama: 'Çinko kaplı galvaniz çelik borular ve dişli ek parçalar: dirsek, te, manşon, nipel, redüksiyon, konik rakor ve körtapa; 1/2"–4".'
 one_cikanlar:

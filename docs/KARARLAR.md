@@ -134,3 +134,11 @@ sayfaya tamamlanır. **Marka sırası: Fırat, ECA, KAS, Filli Boya, Baumit, Sik
 - Marka sayfasındaki "Belgeler" listesine (F6.7) üreticinin resmi sitesindeki kalite belgeleri (TSE, ISO, CE, garanti…) link olarak
   konur; belge kopyalanmaz. Kullanıcı: "süresi geçmiş de olsa belgeler ekli olsun" → son geçerlilik tarihi geçmiş belgeler de eklenir
   ve gösterilir. Tarih `gecerlilik` alanına bilgi olarak yazılır, sitede gizleme yapılmaz.
+
+## K20 — Grup kartlarında birleşik resim (2026-12-03, kullanıcı kararı)
+- Birden fazla ürünü temsil eden kartlarda (grup + eski marka_tur; seri kartları HARİÇ) kart listelerinde içindeki ürünlerin
+  fotoğrafları tek resimde görünür (2: yan yana, 3: bir büyük + iki küçük, 4: 2×2). Yalnız kart listeleri (ana sayfa, kategori,
+  marka); ürün sayfasında görseller tek tek kalır.
+- Fotoğraflar: her ürün türü için YENİ fotoğraf bulunur (kullanıcı: "her ürüne yeni fotoğraf"), /gorsel kuralları geçerli.
+- Teknik: ayrı birleşik görsel dosyası üretilmez; kartta ilk 2–4 görsel aynı kutuda dizilir (`kolaj: true` alanı, panelden
+  açılıp kapanır). Böylece panelden görsel değişince birleşik resim kendiliğinden güncellenir.

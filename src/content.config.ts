@@ -112,6 +112,11 @@ const urunler = defineCollection({
       kart_tipi: z.enum(['seri', 'grup', 'marka_tur', 'urun'], {
         message: 'kart_tipi "seri", "grup", "marka_tur" ya da "urun" olmalı',
       }),
+      /**
+       * K20: grup kartının liste görseli, ilk 2–4 görselden birleşik resim (kolaj) olsun mu. Görseller ürün
+       * fotoğrafı olmalı (uygulama/mekân fotoğrafı sona). Ürün sayfasında görseller yine tek tek.
+       */
+      kolaj: z.boolean().default(false),
       kisa_aciklama: metin,
       seriler: z.array(metin).default([]),
       /** Serideki modeller, satır satır (K16). Kod üreticinin ürün kodu. FİYAT YAZILMAZ. */

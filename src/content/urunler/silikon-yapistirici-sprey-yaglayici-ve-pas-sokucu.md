@@ -1,6 +1,7 @@
 ---
 ad: Silikon, Yapıştırıcı, Sprey Yağlayıcı & Pas Sökücü
 kart_tipi: grup
+kolaj: true
 kategori: bant-ve-yapistirici
 markalar:
   - master

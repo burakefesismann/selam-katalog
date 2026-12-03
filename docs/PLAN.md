@@ -272,6 +272,11 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
     Wonder, Kale Kilit, Yuma, Yapar, İstanbul Fırça, Beybi
   - [x] F6.7d (15 belge, 3 marka: İzeltaş 6 + sayfa, Bosch 4 + sayfa, Filli Boya 4 EPD; kalan 23 markada resmi belge yok — DURUM) (kullanıcı 2026-12-03: "belgesi olmayan markaları tekrar kontrol et") Belgesiz 26 marka yeniden aranır (Baymak, Selsil hariç);
     sitesi kayıtlı olmayanların resmi sitesi de aranır.
+- [ ] **F6.8 Grup kartlarına birleşik resim** (K20, kullanıcı 2026-12-03): 91 grup/marka_tur kartında kart listelerinde
+  içindeki ürünlerin fotoğrafları tek resimde. Kart listesi ve oturum bölümü: `docs/KOLAJ-LISTESI.md` (oturum başına ~10 kart).
+  - [x] F6.8a Birleşik resim görünümü: `kolaj` alanı (şema, panel, ICERIK-SEMASI), UrunGorseli 2/3/4'lü düzen; 4 deneme kartı
+  - [ ] F6.8b · [ ] F6.8c · [ ] F6.8d · [ ] F6.8e · [ ] F6.8f · [ ] F6.8g · [ ] F6.8h · [ ] F6.8i · [ ] F6.8j · [ ] F6.8k
+    — her biri KOLAJ-LISTESI'ndeki 10 kart: ürün türlerinden 3–4'ünün ayrı fotoğrafı bulunur (/gorsel adımları), `kolaj: true`
 
 ---
 

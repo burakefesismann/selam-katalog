@@ -1,6 +1,7 @@
 ---
 ad: Dömark Banyo Aksesuarları
 kart_tipi: marka_tur
+kolaj: true
 kategori: banyo-aksesuarlari
 markalar:
   - domark

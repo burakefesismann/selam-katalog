@@ -2,6 +2,8 @@
 /**
  * Ürünün ana görseli — sabit oranlı kutu, açık zemin, object-contain (CLAUDE.md > Görseller).
  * Görsel yoksa GorselYerTutucu. Ürün kartı (F2.1) ve detay sayfası bunu kullanır.
+ * `kolaj` (K20, yalnız kart listelerinde): ürünün `kolaj: true` ve en az 2 görseli varsa ilk 2–4 görsel aynı kutuda
+ * birleşik resim olur — 2: yan yana · 3: solda büyük + sağda iki küçük · 4: 2×2.
  */
 import { Image } from 'astro:assets';
 import type { Marka, Urun } from '../lib/katalog';
@@ -17,17 +19,54 @@ interface Props {
   genislik?: number;
   /** kendi kenarlığı ve yuvarlak köşesi (kart içinde false) */
   cerceve?: boolean;
+  /** ürün `kolaj: true` ise birleşik resim göster (kart listeleri) */
+  kolaj?: boolean;
   class?: string;
 }
 
-const { urun, marka, kategoriAdi, oncelikli = false, genislik = 800, cerceve = true, class: sinif = '' } = Astro.props;
+const {
+  urun,
+  marka,
+  kategoriAdi,
+  oncelikli = false,
+  genislik = 800,
+  cerceve = true,
+  kolaj = false,
+  class: sinif = '',
+} = Astro.props;
 const ana = urun.data.gorseller[0];
+const kolajGorselleri = kolaj && urun.data.kolaj ? urun.data.gorseller.slice(0, 4) : [];
+const kolajVar = kolajGorselleri.length >= 2;
+// 3'lüde ilk hücre iki satır boyu (solda büyük)
+const hucreSinifi = (i: number) =>
+  kolajGorselleri.length === 3 && i === 0 ? 'row-span-2' : '';
+const izgaraSinifi =
+  kolajGorselleri.length === 2 ? 'grid-cols-2 grid-rows-1' : 'grid-cols-2 grid-rows-2';
+// 3'lüde büyük hücre kutunun yarısı genişlikte, diğerleri yarı genişlik → hepsi ~genislik/2
+const hucreGenislik = Math.round(genislik / 2);
 ---
 
 <!-- Üretici görselleri çoğunlukla beyaz zeminli → görsel varken kutu beyaz; yer tutucu kendi gri zeminini getirir -->
 <div class:list={['aspect-[4/3] w-full overflow-hidden bg-white', cerceve && 'rounded-md border border-stone-200', sinif]}>
   {
-    ana ? (
+    kolajVar ? (
+      <div class:list={['grid h-full w-full gap-px bg-stone-200', izgaraSinifi]}>
+        {kolajGorselleri.map((g, i) => (
+          <div class:list={['min-h-0 min-w-0 bg-white p-1.5 sm:p-2', hucreSinifi(i)]}>
+            <Image
+              src={g.gorsel}
+              alt={g.alt_metin}
+              width={hucreGenislik}
+              widths={[Math.round(hucreGenislik / 2), hucreGenislik, Math.min(hucreGenislik * 2, 1600)]}
+              sizes={`(max-width: ${genislik}px) 50vw, ${hucreGenislik}px`}
+              loading={oncelikli && i === 0 ? 'eager' : 'lazy'}
+              fetchpriority={oncelikli && i === 0 ? 'high' : 'auto'}
+              class="h-full w-full object-contain"
+            />
+          </div>
+        ))}
+      </div>
+    ) : ana ? (
       <Image
         src={ana.gorsel}
         alt={ana.alt_metin}

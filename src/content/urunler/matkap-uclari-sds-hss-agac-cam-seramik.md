@@ -1,6 +1,7 @@
 ---
 ad: Matkap Uçları (SDS, HSS, ağaç, cam-seramik)
 kart_tipi: grup
+kolaj: true
 kategori: uclar-ve-sarf
 markalar:
   - master

@@ -105,6 +105,12 @@ collections:
         required: false
         hint: İlk seçilen ana markadır. "Çeşitli markalar" ise boş bırak.
       - { label: Kısa açıklama, name: kisa_aciklama, widget: text, hint: 'Ürün kartında görünür. 1–2 cümle.' }
+      - label: Kartta birleşik resim
+        name: kolaj
+        widget: boolean
+        default: false
+        required: false
+        hint: 'Açıksa ürün listelerindeki kartta ilk 2–4 görsel tek resimde yan yana görünür (grup kartları için, K20). İlk görsellere ürün fotoğraflarını koy, uygulama/mekân fotoğrafı sona. Ürün sayfasında görseller yine tek tek.'
       - label: Görseller
         name: gorseller
         widget: list

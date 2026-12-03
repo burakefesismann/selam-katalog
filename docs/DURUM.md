@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.7d bitti) — sıradaki için kullanıcıya sor
+- Aktif görev: F6.8 — grup kartlarına birleşik resim (F6.8a bitti; sıradaki F6.8b, liste docs/KOLAJ-LISTESI.md)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,8 +173,9 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- Açık işlerin hepsi kullanıcı kararı bekliyor → /devam'da SOR: F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp,
-  F5.1 alan adı, mağaza fotoğrafları (Kullanıcıdan beklenenler).
+- **F6.8b** (sonra c…k): docs/KOLAJ-LISTESI.md'deki sıradaki 10 grup kartı — her kartın içindeki ürün türlerinden 3–4'ünün ayrı
+  fotoğrafı bulunur (/gorsel adımları), görseller başa sıralanır, `kolaj: true`; listede kutu işaretlenir.
+- Sonra kullanıcı kararı bekleyenler: F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
@@ -782,6 +783,7 @@
 | 2026-12-03 | F6.4z | Askıdaki 3 katalog incelendi, kullanıcı kararıyla hiçbiri eklenmedi (Nesil Vana satılmıyor; Tellioğlu marka açılmaz; banyo dolabı = Serel 2021, satıştan kalkmış). F6.4 tamam | F6.4z |
 | 2026-12-03 | F6.7 düzeltme | Kullanıcı: belge listesi marka sayfasında kötü görünüyordu → tek "Belgeler ve sertifikalar (N)" linki + ayrı /markalar/<slug>/belgeler sayfası (yönetim sistemi / ürün / garanti / diğer grupları); yalnız belge sayfası linki olan markada link doğrudan üreticiye | F6.7 |
 | 2026-12-03 | F6.7d | Belgesiz markalar yeniden tarandı: İzeltaş 6 (yeni Kalite Kontrol sayfası, JPG), Bosch 4 ISO (bosch-pt.com), Filli Boya 4 EPD (filliboya.com/uploads); belge sayfasına EPD grubu | F6.7d |
+| 2026-12-03 | F6.8a | Grup kartlarına birleşik resim (K20): kolaj alanı + UrunGorseli 2/3/4'lü düzen; 4 deneme kartı; 91 kart 10 oturuma bölündü (KOLAJ-LISTESI.md) | F6.8a |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

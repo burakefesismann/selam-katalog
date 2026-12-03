@@ -1,0 +1,126 @@
+# Grup kartları — birleşik resim (F6.8, K20)
+
+> Her kart: içindeki ürün türlerinden 3–4 tanesinin ayrı fotoğrafı bulunur (/gorsel kuralları: resmi kaynak önce, filigransız,
+> doğru ürün), `gorseller` başına sıralanır (uygulama/mekân fotoğrafı sona), kartta `kolaj: true` yapılır.
+> Kutu işaretli = kolaj açık. Sütun: kartın şu anki görsel sayısı. Liste ürün alt kategorisine göre sıralı.
+
+## F6.8b
+
+- [ ] Drenaj Kanalları & Izgaralar — `drenaj-kanallari-ve-izgaralar` (altyapi, 1 görsel)
+- [ ] Rögar Setleri — `rogar-setleri` (altyapi, 1 görsel)
+- [ ] Civata, Somun, Pul & Klemens — `civata-somun-pul-ve-klemens` (baglanti-elemanlari, 1 görsel)
+- [ ] Çiviler — `civiler` (baglanti-elemanlari, 2 görsel)
+- [ ] Dübeller — `dubeller` (baglanti-elemanlari, 1 görsel)
+- [ ] Vidalar — `vidalar` (baglanti-elemanlari, 2 görsel)
+- [ ] Bahçe Aletleri (makas, tırmık, kürek) — `bahce-aletleri-makas-tirmik-kurek` (bahce, 2 görsel)
+- [ ] Bahçe Telleri — `bahce-telleri` (bahce, 2 görsel)
+- [ ] El Arabası & Tekerlekler — `el-arabasi-ve-tekerlekler` (bahce, 2 görsel)
+- [ ] Hortumlar & Hortum Bağlantıları — `hortumlar-ve-hortum-baglantilari` (bahce, 2 görsel)
+
+## F6.8c
+
+- [ ] Bantlar (maskeleme, ikaz, çift taraflı, alüminyum) — `bantlar-maskeleme-ikaz-cift-tarafli-aluminyum` (bant-ve-yapistirici, 2 görsel)
+- [x] Silikon, Yapıştırıcı, Sprey Yağlayıcı & Pas Sökücü — `silikon-yapistirici-sprey-yaglayici-ve-pas-sokucu` (bant-ve-yapistirici, 3 görsel)
+- [ ] Banyo Aksesuarları (diğer markalar) — `banyo-aksesuarlari-diger-markalar` (banyo-aksesuarlari, 1 görsel)
+- [x] Dömark Banyo Aksesuarları — `domark-banyo-aksesuarlari` (banyo-aksesuarlari, 3 görsel)
+- [ ] Mesa Banyo Aksesuarları — `mesa-banyo-aksesuarlari` (banyo-aksesuarlari, 1 görsel)
+- [ ] Diğer Marka Bataryalar — `diger-marka-bataryalar` (banyo-bataryalari, 0 görsel)
+- [ ] Boya Yardımcıları (karıştırıcı, örtü, sökücü, toz oksit) — `boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit` (boya-yardimcilari, 1 görsel)
+- [ ] Sprey Boyalar — `sprey-boyalar` (boya-yardimcilari, 1 görsel)
+- [ ] Tinerler — `tinerler` (boya-yardimcilari, 0 görsel)
+- [ ] Çatı & Yalıtım Yardımcı Malzemeleri — `cati-ve-yalitim-yardimci-malzemeleri` (cati, 2 görsel)
+
+## F6.8d
+
+- [ ] Trapez Aksesuarları (mahya, karlık, vida, semer) — `trapez-aksesuarlari-mahya-karlik-vida-semer` (cati, 1 görsel)
+- [ ] Trapez Saç — `trapez-sac` (cati, 2 görsel)
+- [ ] Diğer Nalburiye (branda, naylon, çuval, vantuz, temizlik) — `diger-nalburiye-branda-naylon-cuval-vantuz-temizlik` (diger-nalburiye, 2 görsel)
+- [ ] Duş Setleri (diğer markalar) — `dus-setleri-diger-markalar` (dus-sistemleri, 1 görsel)
+- [ ] Mesa Duş Setleri — `mesa-dus-setleri` (dus-sistemleri, 1 görsel)
+- [ ] Stina Duş Tekneleri — `dus-tekneleri` (dus-tekneleri, 0 görsel)
+- [ ] Anahtarlar, Kaynak & Diğer El Aletleri — `anahtarlar-kaynak-ve-diger-el-aletleri` (el-aletleri, 2 görsel)
+- [ ] Çekiç, Keser, Balyoz & Kazma — `cekic-keser-balyoz-ve-kazma` (el-aletleri, 1 görsel)
+- [ ] Kalkanlı Keski & Murç — `kalkanli-keski-ve-murc` (el-aletleri, 1 görsel)
+- [ ] KBS Çiroz & Çiroz Anahtarları — `kbs-ciroz-ve-ciroz-anahtarlari` (el-aletleri, 1 görsel)
+
+## F6.8e
+
+- [ ] Merdivenler — `merdivenler` (el-aletleri, 1 görsel)
+- [ ] Ölçüm Aletleri (metre, su terazisi, şakul, gönye, çırpı) — `olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi` (el-aletleri, 1 görsel)
+- [ ] Pense, Kerpeten, Tornavida & Kesici El Aletleri — `pense-kerpeten-tornavida-ve-kesici-el-aletleri` (el-aletleri, 1 görsel)
+- [ ] Fırça & Rulolar — `firca-ve-rulolar` (firca-ve-rulo, 2 görsel)
+- [ ] Doğalgaz Boru Kelepçeleri & Tüpgaz Hortumu — `dogalgaz-flex-hortum-kelepce-ve-baglantilari` (flex-hortumlar, 0 görsel)
+- [ ] Baret, Gözlük & Kaynak Maskesi — `baret-gozluk-ve-kaynak-maskesi` (is-guvenligi, 2 görsel)
+- [ ] Emniyet Kemeri, İkaz Yeleği, Yağmurluk & Güvenlik Filesi — `emniyet-kemeri-ikaz-yelegi-yagmurluk-ve-guvenlik-filesi` (is-guvenligi, 2 görsel)
+- [ ] İş Ayakkabısı & Çizmeler — `is-ayakkabisi-ve-cizmeler` (is-guvenligi, 2 görsel)
+- [ ] İş Eldivenleri — `is-eldivenleri` (is-guvenligi, 2 görsel)
+- [ ] Kalıp Yağı, Derz Dolgu & Diğer — `kalip-yagi-derz-dolgu-ve-diger` (kaba-insaat, 1 görsel)
+
+## F6.8f
+
+- [ ] Paspayları — `paspaylari` (kaba-insaat, 2 görsel)
+- [ ] Sıva, Alçı & Köşe Profilleri — `siva-alci-ve-kose-profilleri` (kaba-insaat, 2 görsel)
+- [ ] Tie-Rot, Rot Mili & Aksesuarları — `tie-rot-rot-mili-ve-aksesuarlari` (kaba-insaat, 2 görsel)
+- [ ] Halat, Makara & İskele Kelepçesi — `halat-makara-ve-iskele-kelepcesi` (kaldirma-ve-baglama, 1 görsel)
+- [ ] Kelepçe, Zincir Kilidi & Karabina — `kelepce-zincir-kilidi-ve-karabina` (kaldirma-ve-baglama, 2 görsel)
+- [ ] Teller (kümes, rabız, bağlama, elek) — `teller-kumes-rabiz-baglama-elek` (kaldirma-ve-baglama, 2 görsel)
+- [ ] Asma Kilitler — `asma-kilitler` (kapi-ve-pencere, 1 görsel)
+- [ ] Fırat Perde Rayları — `firat-perde-raylari` (kapi-ve-pencere, 2 görsel)
+- [ ] Menteşe, Kapı Yayı & Panjur — `mentese-kapi-yayi-ve-panjur` (kapi-ve-pencere, 1 görsel)
+- [ ] Güral Klozetler — `gural-klozetler` (klozetler, 2 görsel)
+
+## F6.8g
+
+- [ ] Türkoğlu Büyük Çap Küresel & Yangın Vanaları — `su-kuresel-vanalari` (kuresel-vanalar, 2 görsel)
+- [ ] Güral Lavabolar — `gural-lavabolar` (lavabolar, 1 görsel)
+- [ ] Elektrikli & Akülü El Aletleri — `elektrikli-ve-akulu-el-aletleri` (makineler, 2 görsel)
+- [ ] Elektrikli Vinçler & Kaldırma Sapanları — `elektrikli-vincler-ve-kaldirma-sapanlari` (makineler, 2 görsel)
+- [ ] Seramik & Mermer Kesme Makineleri — `seramik-ve-mermer-kesme-makineleri` (makineler, 2 görsel)
+- [ ] Mala, Ispatula & Sıva Aletleri — `mala-ispatula-ve-siva-aletleri` (mala-ve-ispatula, 2 görsel)
+- [ ] Silikon & Köpük Tabancaları — `silikon-ve-kopuk-tabancalari` (mala-ve-ispatula, 2 görsel)
+- [ ] Yapıştırıcılar (mermer, epoksi, süpürgelik) — `yapistiricilar-mermer-epoksi-supurgelik` (mastik-ve-silikon, 2 görsel)
+- [x] Galvaniz Boru & Ek Parçaları — `galvaniz-boru-ve-ek-parcalari` (metal-boru-ve-ek-parca, 3 görsel)
+- [ ] Patent Dirsek, Flanş & Pik Kolye — `patent-dirsek-flans-ve-pik-kolye` (metal-boru-ve-ek-parca, 1 görsel)
+
+## F6.8h
+
+- [ ] Sarı (Pirinç) Ek Parçalar — `sari-pirinc-ek-parcalar` (metal-boru-ve-ek-parca, 1 görsel)
+- [ ] Siyah Boru & Ek Parçaları — `siyah-boru-ve-ek-parcalari` (metal-boru-ve-ek-parca, 3 görsel)
+- [ ] Musluklar (diğer markalar) — `musluklar-diger-markalar` (musluklar, 0 görsel)
+- [ ] PE100 Kaynaklı & Elektrofüzyon Ek Parçalar — `pe100-kaynakli-ve-elektrofuzyon-ek-parcalar` (pe100-icme-suyu, 1 görsel)
+- [ ] Hidroforlar — `hidroforlar` (pompalar, 1 görsel)
+- [ ] ECA Havlupanlar — `eca-havlupanlar` (radyator-ve-havlupan, 1 görsel)
+- [ ] ECA Panel Radyatörler — `eca-panel-radyatorler` (radyator-ve-havlupan, 1 görsel)
+- [ ] Conta, Teflon & Sızdırmazlık — `conta-teflon-ve-sizdirmazlik` (rakor-ve-sizdirmazlik, 1 görsel)
+- [ ] Rezervuar İç Takımları & Klozet Kapakları — `rezervuar-ic-takimlari-ve-klozet-kapaklari` (rezervuar-ic-takimlari, 2 görsel)
+- [ ] Manometre & Termometre — `manometre-ve-termometre` (sayac-ve-olcu, 1 görsel)
+
+## F6.8i
+
+- [ ] Su Sayaçları & Kalorimetre — `su-sayaclari-ve-kalorimetre` (sayac-ve-olcu, 2 görsel)
+- [ ] Güral Seramik Karolar — `gural-seramik-karolar` (seramik, 2 görsel)
+- [ ] Yurtbay Seramik — Ahşap Görünümlü — `yurtbay-seramik-ahsap-gorunumlu` (seramik, 2 görsel)
+- [ ] Yurtbay Seramik — Duvar Fayansı & Dekorlar — `yurtbay-seramik-duvar-fayansi-ve-dekorlar` (seramik, 1 görsel)
+- [ ] Yurtbay Seramik — Mermer Görünümlü — `yurtbay-seramik-mermer-gorunumlu` (seramik, 1 görsel)
+- [ ] Yurtbay Seramik — Metro, Mozaik & Küçük Format — `yurtbay-seramik-metro-mozaik-ve-kucuk-format` (seramik, 2 görsel)
+- [ ] Yurtbay Seramik — Taş & Beton Görünümlü — `yurtbay-seramik-tas-ve-beton-gorunumlu` (seramik, 2 görsel)
+- [ ] Seramik & Parke Bitiş / Köşe Profilleri — `seramik-ve-parke-bitis-kose-profilleri` (seramik-profilleri, 2 görsel)
+- [ ] Sifonlar & Kadalar — `sifonlar-ve-kadalar` (sifon-ve-kada, 0 görsel)
+- [ ] Polietilen Su Depoları — `polietilen-su-depolari` (su-depolari, 1 görsel)
+
+## F6.8j
+
+- [ ] Ara Kesme Valfleri — `ara-kesme-valfleri` (tesisat-armaturleri, 3 görsel)
+- [ ] Tesisatçı Aletleri (boru anahtarı, boru makası, boru çıkarıcı) — `tesisatci-aletleri-boru-anahtari-boru-makasi-boru-cikarici` (tesisatci-aletleri, 1 görsel)
+- [ ] Kesici Diskler, Elmas Testereler & El Testereleri — `kesici-diskler-elmas-testereler-ve-el-testereleri` (uclar-ve-sarf, 2 görsel)
+- [ ] Master Panç Delik Testereleri — `master-panc-delik-testereleri` (uclar-ve-sarf, 3 görsel)
+- [x] Matkap Uçları (SDS, HSS, ağaç, cam-seramik) — `matkap-uclari-sds-hss-agac-cam-seramik` (uclar-ve-sarf, 2 görsel)
+- [ ] Zımparalar & Flap Diskler — `zimparalar-ve-flap-diskler` (uclar-ve-sarf, 1 görsel)
+- [ ] Seramik Seviye (Tesviye) Sistemi — `seramik-seviye-tesviye-sistemi` (uygulama-malzemeleri, 2 görsel)
+- [ ] Yangın Tüpü, Dolabı & Sprinkler — `yangin-tupu-dolabi-ve-sprinkler` (yangin, 2 görsel)
+- [ ] Batarya Yedek Parça & Bağlantıları — `batarya-yedek-parca-ve-baglantilari` (yedek-parca-ve-uzatma, 1 görsel)
+- [ ] Dömark Paslanmaz Süzgeçler — `domark-paslanmaz-suzgecler` (yer-suzgecleri, 2 görsel)
+
+## F6.8k
+
+- [ ] Yer Süzgeçleri & Duş Kanalları — `yer-suzgecleri-ve-dus-kanallari` (yer-suzgecleri, 2 görsel)
