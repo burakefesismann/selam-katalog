@@ -1,6 +1,7 @@
 ---
 ad: Silikon & Köpük Tabancaları
 kart_tipi: grup
+kolaj: true
 kategori: mala-ve-ispatula
 markalar:
   - master
@@ -30,9 +31,13 @@ gorseller:
   - gorsel: /src/assets/urunler/silikon-ve-kopuk-tabancalari-2.webp
     alt_metin: Master kısa sosis silikon tabancası
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=22&marid=68&urun=1&tur_id=7335
+  - gorsel: /src/assets/urunler/silikon-ve-kopuk-tabancalari-3.webp
+    alt_metin: Master standart köpük tabancası
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=283&marid=68&urun=1&tur_id=9196
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=22&marid=68&urun=1&tur_id=7334
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=22&marid=68&urun=1&tur_id=7335
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=283&marid=68&urun=1&tur_id=9196
 ---
 ## Mağazamızdakiler
 - Master köpük tabancası SKT015

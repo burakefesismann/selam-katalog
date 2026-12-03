@@ -1,6 +1,7 @@
 ---
 ad: Elektrikli & Akülü El Aletleri
 kart_tipi: grup
+kolaj: true
 kategori: makineler
 markalar:
   - kl-pro

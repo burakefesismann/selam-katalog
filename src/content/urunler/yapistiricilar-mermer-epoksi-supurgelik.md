@@ -1,6 +1,7 @@
 ---
 ad: Yapıştırıcılar (mermer, epoksi, süpürgelik)
 kart_tipi: grup
+kolaj: true
 kategori: mastik-ve-silikon
 markalar:
   - selsil

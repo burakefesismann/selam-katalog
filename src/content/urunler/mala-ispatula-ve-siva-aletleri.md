@@ -1,6 +1,7 @@
 ---
 ad: Mala, Ispatula & Sıva Aletleri
 kart_tipi: grup
+kolaj: true
 kategori: mala-ve-ispatula
 markalar:
   - dekor
@@ -36,9 +37,17 @@ gorseller:
   - gorsel: /src/assets/urunler/mala-ispatula-ve-siva-aletleri-2.webp
     alt_metin: Açık plastik saplı dişli seramik malası
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8922
+  - gorsel: /src/assets/urunler/mala-ispatula-ve-siva-aletleri-3.webp
+    alt_metin: Ahşap saplı macun ıspatulası
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=151&marid=68&urun=1&tur_id=8908
+  - gorsel: /src/assets/urunler/mala-ispatula-ve-siva-aletleri-4.webp
+    alt_metin: Derz malası
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8917
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8915
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8922
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=151&marid=68&urun=1&tur_id=8908
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=152&marid=68&urun=1&tur_id=8917
 modeller:
   - ad: Master Sıva ve Alçı Teknesi
     olcu: 35 ve 50 lt

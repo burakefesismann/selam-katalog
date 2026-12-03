@@ -1,6 +1,7 @@
 ---
 ad: Türkoğlu Büyük Çap Küresel & Yangın Vanaları
 kart_tipi: grup
+kolaj: true
 kategori: kuresel-vanalar
 markalar:
   - turkoglu
@@ -28,6 +29,7 @@ ilgili_urunler:
 kaynak_sayfalar:
   - https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/yangin-vanasi-2-1-dusuruculu
   - https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/itfaiye-baglanti-agzi
+  - https://www.turkogluvana.com/tr/urunlerimiz/pirinc-vana-ve-isitma-grubu/pn16-kuresel-vana-endustriyel-tip
 sira: 30
 gorseller:
   - gorsel: /src/assets/urunler/su-kuresel-vanalari-1.webp
@@ -36,6 +38,9 @@ gorseller:
   - gorsel: /src/assets/urunler/su-kuresel-vanalari-2.webp
     alt_metin: Türkoğlu itfaiye bağlantı ağzı
     kaynak_url: https://www.turkogluvana.com/tr/urunlerimiz/yangin-grubu/itfaiye-baglanti-agzi
+  - gorsel: /src/assets/urunler/su-kuresel-vanalari-3.webp
+    alt_metin: Türkoğlu PN16 endüstriyel tip pirinç küresel vana
+    kaynak_url: https://www.turkogluvana.com/tr/urunlerimiz/pirinc-vana-ve-isitma-grubu/pn16-kuresel-vana-endustriyel-tip
 ---
 ## Mağazamızdakiler
 - **Türkoğlu PN16:** 2-1/2", 3" ve 4"

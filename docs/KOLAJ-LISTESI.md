@@ -71,16 +71,16 @@
 
 ## F6.8g
 
-- [ ] Türkoğlu Büyük Çap Küresel & Yangın Vanaları — `su-kuresel-vanalari` (kuresel-vanalar, 2 görsel)
-- [ ] Güral Lavabolar — `gural-lavabolar` (lavabolar, 1 görsel)
-- [ ] Elektrikli & Akülü El Aletleri — `elektrikli-ve-akulu-el-aletleri` (makineler, 2 görsel)
-- [ ] Elektrikli Vinçler & Kaldırma Sapanları — `elektrikli-vincler-ve-kaldirma-sapanlari` (makineler, 2 görsel)
-- [ ] Seramik & Mermer Kesme Makineleri — `seramik-ve-mermer-kesme-makineleri` (makineler, 2 görsel)
-- [ ] Mala, Ispatula & Sıva Aletleri — `mala-ispatula-ve-siva-aletleri` (mala-ve-ispatula, 2 görsel)
-- [ ] Silikon & Köpük Tabancaları — `silikon-ve-kopuk-tabancalari` (mala-ve-ispatula, 2 görsel)
-- [ ] Yapıştırıcılar (mermer, epoksi, süpürgelik) — `yapistiricilar-mermer-epoksi-supurgelik` (mastik-ve-silikon, 2 görsel)
+- [x] Türkoğlu Büyük Çap Küresel & Yangın Vanaları — `su-kuresel-vanalari` (kuresel-vanalar, 2 görsel)
+- [-] Güral Lavabolar — `gural-lavabolar` (lavabolar, 1 görsel) — guralvit görselleri 404 veriyor (F6.8f), tek görsel
+- [x] Elektrikli & Akülü El Aletleri — `elektrikli-ve-akulu-el-aletleri` (makineler, 2 görsel)
+- [x] Elektrikli Vinçler & Kaldırma Sapanları — `elektrikli-vincler-ve-kaldirma-sapanlari` (makineler, 2 görsel)
+- [x] Seramik & Mermer Kesme Makineleri — `seramik-ve-mermer-kesme-makineleri` (makineler, 2 görsel)
+- [x] Mala, Ispatula & Sıva Aletleri — `mala-ispatula-ve-siva-aletleri` (mala-ve-ispatula, 2 görsel)
+- [x] Silikon & Köpük Tabancaları — `silikon-ve-kopuk-tabancalari` (mala-ve-ispatula, 2 görsel)
+- [x] Yapıştırıcılar (mermer, epoksi, süpürgelik) — `yapistiricilar-mermer-epoksi-supurgelik` (mastik-ve-silikon, 2 görsel)
 - [x] Galvaniz Boru & Ek Parçaları — `galvaniz-boru-ve-ek-parcalari` (metal-boru-ve-ek-parca, 3 görsel)
-- [ ] Patent Dirsek, Flanş & Pik Kolye — `patent-dirsek-flans-ve-pik-kolye` (metal-boru-ve-ek-parca, 1 görsel)
+- [-] Patent Dirsek, Flanş & Pik Kolye — `patent-dirsek-flans-ve-pik-kolye` (metal-boru-ve-ek-parca, 1 görsel) — flanş ve pik kolye için resmi görsel bulunamadı
 
 ## F6.8h
 

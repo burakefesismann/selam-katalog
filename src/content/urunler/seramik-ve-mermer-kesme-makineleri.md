@@ -1,6 +1,7 @@
 ---
 ad: Seramik & Mermer Kesme Makineleri
 kart_tipi: grup
+kolaj: true
 kategori: makineler
 markalar:
   - master

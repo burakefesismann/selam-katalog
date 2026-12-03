@@ -1,6 +1,7 @@
 ---
 ad: Elektrikli Vinçler & Kaldırma Sapanları
 kart_tipi: grup
+kolaj: true
 kategori: makineler
 markalar:
   - kl-pro
@@ -32,9 +33,13 @@ gorseller:
   - gorsel: /src/assets/urunler/elektrikli-vincler-ve-kaldirma-sapanlari-2.webp
     alt_metin: Cırcırlı yük sabitleme kayışı (spanzet)
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=245&marid=68&urun=1&tur_id=8934
+  - gorsel: /src/assets/urunler/elektrikli-vincler-ve-kaldirma-sapanlari-3.webp
+    alt_metin: Master elektrikli vinç
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=303&marid=68&urun=1&tur_id=9607
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=127&marid=68&urun=1&tur_id=8933
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=245&marid=68&urun=1&tur_id=8934
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=303&marid=68&urun=1&tur_id=9607
 ---
 ## Mağazamızdakiler
 - **Elektrikli vinçler:** KL Pro KLV125 (125–250 kg), KL Pro KLV400 (400–800 kg), Master PA 800
