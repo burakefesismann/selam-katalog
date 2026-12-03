@@ -1,6 +1,7 @@
 ---
 ad: Teller (kümes, rabız, bağlama, elek)
 kart_tipi: grup
+kolaj: true
 kategori: kaldirma-ve-baglama
 markalar: []
 kisa_aciklama: Fermo kümes telleri (100–150 cm), galvanizli rabız teli, bağlama teli, 3 mm galvaniz tel, alüminyum ve fiber sineklik teli, elek.

@@ -1,6 +1,7 @@
 ---
 ad: Paspayları
 kart_tipi: grup
+kolaj: true
 kategori: kaba-insaat
 markalar: []
 kisa_aciklama: "Plastik paspayları: norm (25–50 mm), perde-kolon (25–75 mm), mandal (25 mm), fore kazık (50 ve 75 mm) ve ankraj (6–7 göz)."
@@ -30,9 +31,17 @@ gorseller:
   - gorsel: /src/assets/urunler/paspaylari-2.webp
     alt_metin: Perde-kolon tipi tekerlek paspayı
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7688
+  - gorsel: /src/assets/urunler/paspaylari-3.webp
+    alt_metin: Mandal tipi plastik paspayı
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7691
+  - gorsel: /src/assets/urunler/paspaylari-4.webp
+    alt_metin: Fore kazık paspayı
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=8962
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7692
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7688
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=7691
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=113&marid=55&urun=1&tur_id=8962
 modeller:
   - ad: Norm tipi paspayı
     olcu: 25, 30, 50 mm

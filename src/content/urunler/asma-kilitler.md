@@ -1,6 +1,7 @@
 ---
 ad: Asma Kilitler
 kart_tipi: grup
+kolaj: true
 kategori: kapi-ve-pencere
 markalar:
   - kale-kilit
@@ -27,11 +28,19 @@ kaynak_sayfalar:
   - https://kalekilit.com.tr/en/comporate/about-the-company
   - https://kalekilit.com.tr/en/faq
   - https://kalekilit.com.tr/en/kale-locks/hardware-group/padlocks/kale-padlock-brass-40-mm
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=26&marid=43&urun=1&tur_id=7870
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=26&marid=68&urun=1&tur_id=8939
 sira: 10
 gorseller:
   - gorsel: /src/assets/urunler/asma-kilitler-1.webp
     alt_metin: Kale pirinç asma kilit
     kaynak_url: https://kalekilit.com.tr/en/kale-locks/hardware-group/padlocks/kale-padlock-brass-40-mm
+  - gorsel: /src/assets/urunler/asma-kilitler-2.webp
+    alt_metin: Yuma sarı pirinç asma kilit
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=26&marid=43&urun=1&tur_id=7870
+  - gorsel: /src/assets/urunler/asma-kilitler-3.webp
+    alt_metin: Master sarı kaplama uzun asma kilit
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=26&marid=68&urun=1&tur_id=8939
 modeller:
   - ad: Master Asma Kilit Sarı Kaplama Uzun
     olcu: 32 ve 50 mm

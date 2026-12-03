@@ -1,6 +1,7 @@
 ---
 ad: Tie-Rot, Rot Mili & Aksesuarları
 kart_tipi: grup
+kolaj: true
 kategori: kaba-insaat
 markalar: []
 kisa_aciklama: Tie-rot milleri (100–200 cm), tie-rot somunu, aynası, borusu ve boru başlığı; rot milleri (8–16 mm) ve galvanizli rot.
@@ -30,9 +31,17 @@ gorseller:
   - gorsel: /src/assets/urunler/tie-rot-rot-mili-ve-aksesuarlari-2.webp
     alt_metin: Kelebek tie-rot somunu
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7696
+  - gorsel: /src/assets/urunler/tie-rot-rot-mili-ve-aksesuarlari-3.webp
+    alt_metin: Tie-rot somun aynası
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7697
+  - gorsel: /src/assets/urunler/tie-rot-rot-mili-ve-aksesuarlari-4.webp
+    alt_metin: PVC tie-rot borusu
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=10101
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7695
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7696
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=7697
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=112&marid=55&urun=1&tur_id=10101
 modeller:
   - ad: Tie-rot mili (saplama) 17 mm
     olcu: 100, 120, 150, 200 cm

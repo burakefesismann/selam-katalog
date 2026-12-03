@@ -1,6 +1,7 @@
 ---
 ad: Halat, Makara & İskele Kelepçesi
 kart_tipi: grup
+kolaj: true
 kategori: kaldirma-ve-baglama
 markalar: []
 kisa_aciklama: İskota (örgülü) halatlar 3, 10 ve 12 mm; 80 ve 100 mm bilyalı lamalı makaralar; Master iskele kelepçesi.
@@ -23,8 +24,12 @@ gorseller:
   - gorsel: /src/assets/urunler/halat-makara-ve-iskele-kelepcesi-1.webp
     alt_metin: Master iskele kelepçeleri ve sıkma çubuğu
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=48&marid=68&urun=1&tur_id=7416
+  - gorsel: /src/assets/urunler/halat-makara-ve-iskele-kelepcesi-2.webp
+    alt_metin: Metal makara
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=256&marid=19&urun=1&tur_id=7657
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=48&marid=68&urun=1&tur_id=7416
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=256&marid=19&urun=1&tur_id=7657
 ---
 ## Mağazamızdakiler
 - İskota halat: 3, 10, 12 mm

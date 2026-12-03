@@ -1,6 +1,7 @@
 ---
 ad: Menteşe, Kapı Yayı & Panjur
 kart_tipi: grup
+kolaj: true
 kategori: kapi-ve-pencere
 markalar: []
 kisa_aciklama: Yaprak ve mil menteşeler, Yale kapı hidroliği, kapı itme ve tel yayları, mavzer sürgüleri, sandık askıları, panjurlar ve pergole ayağı.
@@ -27,8 +28,20 @@ gorseller:
   - gorsel: /src/assets/urunler/mentese-kapi-yayi-ve-panjur-1.webp
     alt_metin: Tel kapı yayları
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=162&marid=31&urun=1&tur_id=7909
+  - gorsel: /src/assets/urunler/mentese-kapi-yayi-ve-panjur-2.webp
+    alt_metin: Yaprak menteşeler
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=136&marid=31&urun=1&tur_id=9898
+  - gorsel: /src/assets/urunler/mentese-kapi-yayi-ve-panjur-3.webp
+    alt_metin: Master mil menteşe
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=256&marid=68&urun=1&tur_id=9457
+  - gorsel: /src/assets/urunler/mentese-kapi-yayi-ve-panjur-4.webp
+    alt_metin: Mavzer sürgü
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=141&marid=31&urun=1&tur_id=7897
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=162&marid=31&urun=1&tur_id=7909
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=136&marid=31&urun=1&tur_id=9898
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=256&marid=68&urun=1&tur_id=9457
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=141&marid=31&urun=1&tur_id=7897
 ---
 ## Mağazamızdakiler
 - **Menteşeler:** yaprak menteşe; mil menteşe 10, 12, 16 mm

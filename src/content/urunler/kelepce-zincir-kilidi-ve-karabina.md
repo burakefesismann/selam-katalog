@@ -1,6 +1,7 @@
 ---
 ad: Kelepçe, Zincir Kilidi & Karabina
 kart_tipi: grup
+kolaj: true
 kategori: kaldirma-ve-baglama
 markalar: []
 kisa_aciklama: Cırt (plastik) kelepçeler, spring armut ve ağır yük kafalı kelepçeler, tel tork kelepçeler, hırsız kelepçe, karabina ve zincir kilitleri.

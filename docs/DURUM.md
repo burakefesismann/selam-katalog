@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.8e bitti) — sıradaki F6.8f
+- Aktif görev: yok (F6.8f bitti) — sıradaki F6.8g
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.8f** (sonra g…k): docs/KOLAJ-LISTESI.md'deki sıradaki 10 grup kartı — her kartın içindeki ürün türlerinden 3–4'ünün ayrı
+- **F6.8g** (sonra h…k): docs/KOLAJ-LISTESI.md'deki sıradaki 10 grup kartı — her kartın içindeki ürün türlerinden 3–4'ünün ayrı
   fotoğrafı bulunur (/gorsel adımları), görseller başa sıralanır, `kolaj: true`; listede kutu işaretlenir.
 - Sonra kullanıcı kararı bekleyenler: F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
@@ -790,6 +790,7 @@
 | 2026-12-03 | F6.8c | 3 karta kolaj (bantlar +ikaz +folyolu, boya yardımcıları +soba boyası, çatı yardımcı — mevcut 2 görsel). 5 kart kaynak yok (banyo aks. diğer, Mesa banyo aks., Foma, sprey, tiner); Mesa drenaj ürün görselleri de yazılı | F6.8c |
 | 2026-12-03 | F6.8d | 4 karta kolaj (KBS çiroz +çiroz kilidi, çekiç-keser +Master çekiç, anahtarlar-kaynak +İzeltaş perçin tabancası, diğer nalburiye mevcut 2). Mano takım çantası (marka belirsiz) alınmadı; 6 kart kaynak yok/uygun değil | F6.8d |
 | 2026-12-03 | F6.8e | 7 karta kolaj (ölçüm +çırpı +gönye +şakül, pense +Knipex kerpeten +lokma tornavida, kalıp yağı +derz dolgu; ayakkabı, eldiven, fırça-rulo, emniyet kemeri mevcut görsellerle). Merdiven (yazılı), gözlük (katalog ızgarası), yağmurluk (renk farklı) görselleri alınmadı | F6.8e |
+| 2026-12-03 | F6.8f | 8 karta kolaj (paspayı, tie-rot, halat-makara, asma kilit, menteşe-sürgü yeni görsellerle; sıva profilleri, kelepçe-karabina, teller mevcutla). Aktel kümes teli (marka farklı) alınmadı; Güral Mare/Uno görselleri 404 | F6.8f |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

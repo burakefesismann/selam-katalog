@@ -1,6 +1,7 @@
 ---
 ad: Sıva, Alçı & Köşe Profilleri
 kart_tipi: grup
+kolaj: true
 kategori: kaba-insaat
 markalar:
   - master

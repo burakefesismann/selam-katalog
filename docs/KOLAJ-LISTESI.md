@@ -58,16 +58,16 @@
 
 ## F6.8f
 
-- [ ] Paspayları — `paspaylari` (kaba-insaat, 2 görsel)
-- [ ] Sıva, Alçı & Köşe Profilleri — `siva-alci-ve-kose-profilleri` (kaba-insaat, 2 görsel)
-- [ ] Tie-Rot, Rot Mili & Aksesuarları — `tie-rot-rot-mili-ve-aksesuarlari` (kaba-insaat, 2 görsel)
-- [ ] Halat, Makara & İskele Kelepçesi — `halat-makara-ve-iskele-kelepcesi` (kaldirma-ve-baglama, 1 görsel)
-- [ ] Kelepçe, Zincir Kilidi & Karabina — `kelepce-zincir-kilidi-ve-karabina` (kaldirma-ve-baglama, 2 görsel)
-- [ ] Teller (kümes, rabız, bağlama, elek) — `teller-kumes-rabiz-baglama-elek` (kaldirma-ve-baglama, 2 görsel)
-- [ ] Asma Kilitler — `asma-kilitler` (kapi-ve-pencere, 1 görsel)
-- [ ] Fırat Perde Rayları — `firat-perde-raylari` (kapi-ve-pencere, 2 görsel)
-- [ ] Menteşe, Kapı Yayı & Panjur — `mentese-kapi-yayi-ve-panjur` (kapi-ve-pencere, 1 görsel)
-- [ ] Güral Klozetler — `gural-klozetler` (klozetler, 2 görsel)
+- [x] Paspayları — `paspaylari` (kaba-insaat, 2 görsel)
+- [x] Sıva, Alçı & Köşe Profilleri — `siva-alci-ve-kose-profilleri` (kaba-insaat, 2 görsel)
+- [x] Tie-Rot, Rot Mili & Aksesuarları — `tie-rot-rot-mili-ve-aksesuarlari` (kaba-insaat, 2 görsel)
+- [x] Halat, Makara & İskele Kelepçesi — `halat-makara-ve-iskele-kelepcesi` (kaldirma-ve-baglama, 1 görsel)
+- [x] Kelepçe, Zincir Kilidi & Karabina — `kelepce-zincir-kilidi-ve-karabina` (kaldirma-ve-baglama, 2 görsel)
+- [x] Teller (kümes, rabız, bağlama, elek) — `teller-kumes-rabiz-baglama-elek` (kaldirma-ve-baglama, 2 görsel)
+- [x] Asma Kilitler — `asma-kilitler` (kapi-ve-pencere, 1 görsel)
+- [-] Fırat Perde Rayları — `firat-perde-raylari` (kapi-ve-pencere, 2 görsel) — iki görsel aynı ray profili
+- [x] Menteşe, Kapı Yayı & Panjur — `mentese-kapi-yayi-ve-panjur` (kapi-ve-pencere, 1 görsel)
+- [-] Güral Klozetler — `gural-klozetler` (klozetler, 2 görsel) — guralvit Mare ve Uno görselleri 404, Carmina görseli kırmızı; mevcut iki görsel aynı model (Jade)
 
 ## F6.8g
 
