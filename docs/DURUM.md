@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.7 bitti) — sıradaki için kullanıcıya sor (F6.4z, F4.x, F5.1, mağaza fotoğrafları)
+- Aktif görev: yok (F6.7 bitti) — sıradaki F6.4z (kullanıcı 2026-12-03 seçti)
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,8 +173,8 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- Açık işlerin hepsi kullanıcı kararı bekliyor → /devam'da SOR: F6.4z askıdaki markalar,
-  F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
+- **F6.4z askıdaki markalar** (kullanıcı 2026-12-03 seçti): Nesil Vana, Tellioğlu (sac çatı), ECA banyo dolabı kataloğu (taranmış).
+  Önce kataloglara bak, kart listesini kullanıcıya sor. Diğer açık işler (F4.5, F4.1, F4.4, F5.1, mağaza fotoğrafları) kullanıcı kararı bekliyor.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
