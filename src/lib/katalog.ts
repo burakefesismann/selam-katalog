@@ -8,6 +8,7 @@
  */
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { SLUG_DESENI } from './slug';
+import { markaBelgelerUrl } from './url';
 
 export type Marka = CollectionEntry<'markalar'>;
 export type Kategori = CollectionEntry<'kategoriler'>;
@@ -357,6 +358,22 @@ export function haritaLinki(sube: { ad: string; adres: string; harita_url?: stri
   if (sube.harita_url) return sube.harita_url;
   const sorgu = `${firmaAdi} ${sube.ad}, ${sube.adres}`;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sorgu)}`;
+}
+
+/** Marka belgesi bir dosya mı (PDF/görsel), yoksa üreticinin belge SAYFASI mı (F6.7) */
+export function belgeDosyasiMi(adres: string): boolean {
+  return /\.(pdf|jpe?g|png|webp)($|[?#])/i.test(adres);
+}
+
+/**
+ * Marka sayfasındaki tek "Belgeler ve sertifikalar" linki nereye gider: belge dosyası varsa bizim
+ * /markalar/<slug>/belgeler sayfamıza; yalnız üreticinin belge sayfası varsa doğrudan oraya; belge yoksa undefined.
+ */
+export function markaBelgeLinki(marka: Marka): { adres: string; dis: boolean } | undefined {
+  const { belgeler } = marka.data;
+  if (belgeler.length === 0) return undefined;
+  if (belgeler.some((b) => belgeDosyasiMi(b.url))) return { adres: markaBelgelerUrl(marka.id), dis: false };
+  return { adres: belgeler[0]!.url, dis: true };
 }
 
 /** "0 (464) 217 60 67" → "tel:+904642176067" */

@@ -14,10 +14,12 @@ import UrunKarti from '../../components/UrunKarti.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
   anaKategoriyeGoreGrupla,
+  belgeDosyasiMi,
   getAyarlar,
   getMarkalar,
   getMarkaUrunleri,
   getUrunDetay,
+  markaBelgeLinki,
   telLink,
   type Marka,
 } from '../../lib/katalog';
@@ -48,7 +50,9 @@ const gruplar = await Promise.all(
   })),
 );
 const tanitim = markdownHtml(data.aciklama);
-const { belgeler } = data;
+// Belgeler (F6.7): marka başlığında tek link; liste /markalar/<slug>/belgeler sayfasında
+const belgeLinki = markaBelgeLinki(marka);
+const belgeSayisi = data.belgeler.filter((b) => belgeDosyasiMi(b.url)).length;
 const webAdi = data.web_sitesi?.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 let sira = 0;
 // Arama sonucunda logo (SVG olduğu gibi; diğerleri küçük WebP)
@@ -88,46 +92,34 @@ const logoKucuk = !data.logo || typeof data.logo === 'string'
         <h1 class="text-3xl sm:text-4xl">{data.ad}</h1>
         <p class="mt-2 text-lg text-stone-700">{data.kisa_aciklama}</p>
         {
-          data.web_sitesi && (
-            <a
-              href={data.web_sitesi}
-              target="_blank"
-              rel="noopener"
-              class="mt-3 inline-flex min-h-10 items-center gap-1 font-semibold text-turuncu-koyu hover:underline"
-            >
-              {webAdi}
-              <ExternalLink size={16} aria-hidden="true" />
-            </a>
-          )
-        }
-        {
-          belgeler.length > 0 && (
-            <div class="mt-3 border-t border-stone-200 pt-3">
-              <h2 class="font-sans text-sm font-semibold text-stone-500">Belgeler</h2>
-              <ul class="mt-1 flex flex-wrap gap-x-5 text-sm" aria-label={`${data.ad} belgeleri`}>
-                {belgeler.map((b) => (
-                  <li>
-                    <a
-                      href={b.url}
-                      target="_blank"
-                      rel="noopener"
-                      class="inline-flex min-h-8 items-center gap-1 font-semibold text-turuncu-koyu hover:underline"
-                    >
-                      {/\.(pdf|jpe?g|png|webp)($|[?#])/i.test(b.url) ? (
-                        <>
-                          <FileCheck size={15} aria-hidden="true" class="shrink-0" />
-                          {b.ad}
-                        </>
-                      ) : (
-                        <>
-                          {b.ad}
-                          <ExternalLink size={15} aria-hidden="true" class="shrink-0" />
-                        </>
-                      )}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+          (data.web_sitesi || belgeLinki) && (
+            <div class="mt-3 flex flex-wrap gap-x-6">
+              {data.web_sitesi && (
+                <a
+                  href={data.web_sitesi}
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex min-h-10 items-center gap-1 font-semibold text-turuncu-koyu hover:underline"
+                >
+                  {webAdi}
+                  <ExternalLink size={16} aria-hidden="true" />
+                </a>
+              )}
+              {belgeLinki && (
+                <a
+                  href={belgeLinki.adres}
+                  {...(belgeLinki.dis ? { target: '_blank', rel: 'noopener' } : {})}
+                  class="inline-flex min-h-10 items-center gap-1.5 font-semibold text-turuncu-koyu hover:underline"
+                >
+                  <FileCheck size={17} aria-hidden="true" class="shrink-0" />
+                  Belgeler ve sertifikalar
+                  {belgeLinki.dis ? (
+                    <ExternalLink size={16} aria-hidden="true" />
+                  ) : (
+                    <span class="text-sm font-normal text-stone-500">({belgeSayisi})</span>
+                  )}
+                </a>
+              )}
             </div>
           )
         }

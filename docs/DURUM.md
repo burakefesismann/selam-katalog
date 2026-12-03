@@ -773,6 +773,7 @@
 | 2026-11-30 | F6.7b | Yapı/tesisat markaları: 10 markaya 87 belge (Onduline, UKS, BTM, MBT, Poelsan, Sumak, Teknopomp, Türkoğlu, Tesay, Candan) | F6.7b |
 | 2026-11-30 | F6.7c | Banyo/hırdavat: 10 markaya 38 belge (Orka, Yurtbay, Kale Kilit, Knipex + 6 belge sayfası); Weber ve KAS'a belge sayfası linki | F6.7c |
 | 2026-12-03 | F6.4z | Askıdaki 3 katalog incelendi, kullanıcı kararıyla hiçbiri eklenmedi (Nesil Vana satılmıyor; Tellioğlu marka açılmaz; banyo dolabı = Serel 2021, satıştan kalkmış). F6.4 tamam | F6.4z |
+| 2026-12-03 | F6.7 düzeltme | Kullanıcı: belge listesi marka sayfasında kötü görünüyordu → tek "Belgeler ve sertifikalar (N)" linki + ayrı /markalar/<slug>/belgeler sayfası (yönetim sistemi / ürün / garanti / diğer grupları); yalnız belge sayfası linki olan markada link doğrudan üreticiye | F6.7 |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

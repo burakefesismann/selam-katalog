@@ -142,6 +142,7 @@ Kullanıcı `/devam` yazarsa bu adımlar + sıradaki görev yapılır. Diğer ko
   önizleme sunucusu uzun açık kalınca da garipleşebiliyor → şüphede sunucuyu yeniden başlat, yeni profil kullan.
 - Marka belgeleri (F6.7): markalar > `belgeler[] {ad, url, gecerlilik?}` — üreticinin resmi adresine link (kopyalanmaz). Belgedeki son
   geçerlilik tarihini `gecerlilik`e yaz. Süresi geçmiş belge de eklenir ve gösterilir (K19, kullanıcı kararı).
+  Marka sayfasında tek "Belgeler ve sertifikalar" linki; liste `src/pages/markalar/[slug]/belgeler.astro` (ada göre gruplar). Mantık `katalog.ts > markaBelgeLinki`.
 - Slug üretimi: `src/lib/slug.ts` → `slugify()` (Türkçe karakter dönüşümü).
 - Tailwind v4: ayar dosyası yok, tema `src/styles/global.css` içinde `@theme` ile tanımlı (F2.1).
 - Tasarım sistemi (F2.1): renkler `turuncu` #ef7f1a · `turuncu-koyu` #a8520c · `turuncu-acik` · `antrasit` #2b2a29 ·

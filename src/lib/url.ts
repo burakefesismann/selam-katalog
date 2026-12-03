@@ -8,6 +8,7 @@
 export const kategoriUrl = (id: string) => url(`kategoriler/${id}`);
 export const urunUrl = (id: string) => url(`urunler/${id}`);
 export const markaUrl = (id: string) => url(`markalar/${id}`);
+export const markaBelgelerUrl = (id: string) => url(`markalar/${id}/belgeler`);
 /**
  * PDF katalog (F4.3, F6.6 üç sürüm — K18). Dosya adları scripts/katalog-pdf.ts > SURUMLER ile aynı olmalı;
  * dosyalar sadece build + katalog:pdf sonrası var.
