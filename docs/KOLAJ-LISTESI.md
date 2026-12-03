@@ -110,16 +110,16 @@
 
 ## F6.8j
 
-- [ ] Ara Kesme Valfleri — `ara-kesme-valfleri` (tesisat-armaturleri, 3 görsel)
-- [ ] Tesisatçı Aletleri (boru anahtarı, boru makası, boru çıkarıcı) — `tesisatci-aletleri-boru-anahtari-boru-makasi-boru-cikarici` (tesisatci-aletleri, 1 görsel)
-- [ ] Kesici Diskler, Elmas Testereler & El Testereleri — `kesici-diskler-elmas-testereler-ve-el-testereleri` (uclar-ve-sarf, 2 görsel)
-- [ ] Master Panç Delik Testereleri — `master-panc-delik-testereleri` (uclar-ve-sarf, 3 görsel)
+- [x] Ara Kesme Valfleri — `ara-kesme-valfleri` (tesisat-armaturleri, 3 görsel)
+- [x] Tesisatçı Aletleri (boru anahtarı, boru makası, boru çıkarıcı) — `tesisatci-aletleri-boru-anahtari-boru-makasi-boru-cikarici` (tesisatci-aletleri, 1 görsel)
+- [x] Kesici Diskler, Elmas Testereler & El Testereleri — `kesici-diskler-elmas-testereler-ve-el-testereleri` (uclar-ve-sarf, 2 görsel)
+- [x] Master Panç Delik Testereleri — `master-panc-delik-testereleri` (uclar-ve-sarf, 3 görsel)
 - [x] Matkap Uçları (SDS, HSS, ağaç, cam-seramik) — `matkap-uclari-sds-hss-agac-cam-seramik` (uclar-ve-sarf, 2 görsel)
-- [ ] Zımparalar & Flap Diskler — `zimparalar-ve-flap-diskler` (uclar-ve-sarf, 1 görsel)
-- [ ] Seramik Seviye (Tesviye) Sistemi — `seramik-seviye-tesviye-sistemi` (uygulama-malzemeleri, 2 görsel)
-- [ ] Yangın Tüpü, Dolabı & Sprinkler — `yangin-tupu-dolabi-ve-sprinkler` (yangin, 2 görsel)
-- [ ] Batarya Yedek Parça & Bağlantıları — `batarya-yedek-parca-ve-baglantilari` (yedek-parca-ve-uzatma, 1 görsel)
-- [ ] Dömark Paslanmaz Süzgeçler — `domark-paslanmaz-suzgecler` (yer-suzgecleri, 2 görsel)
+- [-] Zımparalar & Flap Diskler — `zimparalar-ve-flap-diskler` (uclar-ve-sarf, 1 görsel) — tek görsel; Master flap/cırt fotoğrafı yok (Akyüzler: Karbosan), zımpara malası görselinde ürün kodu yazıları var
+- [x] Seramik Seviye (Tesviye) Sistemi — `seramik-seviye-tesviye-sistemi` (uygulama-malzemeleri, 2 görsel)
+- [x] Yangın Tüpü, Dolabı & Sprinkler — `yangin-tupu-dolabi-ve-sprinkler` (yangin, 2 görsel)
+- [-] Batarya Yedek Parça & Bağlantıları — `batarya-yedek-parca-ve-baglantilari` (yedek-parca-ve-uzatma, 1 görsel) — tek görsel; ECA sitesinde dirsek takımı / montaj vidası görseli bulunamadı
+- [x] Dömark Paslanmaz Süzgeçler — `domark-paslanmaz-suzgecler` (yer-suzgecleri, 2 görsel)
 
 ## F6.8k
 

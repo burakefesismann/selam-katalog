@@ -1,6 +1,7 @@
 ---
 ad: Dömark Paslanmaz Süzgeçler
 kart_tipi: marka_tur
+kolaj: true
 kategori: yer-suzgecleri
 markalar:
   - domark

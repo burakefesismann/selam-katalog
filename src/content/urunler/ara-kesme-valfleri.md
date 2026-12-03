@@ -1,6 +1,7 @@
 ---
 ad: Ara Kesme Valfleri
 kart_tipi: grup
+kolaj: true
 kategori: tesisat-armaturleri
 markalar:
   - visam

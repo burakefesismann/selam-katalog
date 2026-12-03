@@ -1,6 +1,7 @@
 ---
 ad: Master Panç Delik Testereleri
 kart_tipi: grup
+kolaj: true
 kategori: uclar-ve-sarf
 markalar:
   - master
@@ -33,8 +34,12 @@ gorseller:
   - gorsel: /src/assets/urunler/master-panc-delik-testereleri-3.webp
     alt_metin: Master ahşap panç seti 8 parça, çantasında
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=299&marid=68&urun=1&tur_id=9548
+  - gorsel: /src/assets/urunler/master-panc-delik-testereleri-4.webp
+    alt_metin: Master mermer ve granit pançı
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=299&marid=68&urun=1&tur_id=10513
 kaynak_sayfalar:
   - https://www.bosch-professional.com/tr/tr/standart-adaptorler-icin-bim-delik-acma-testeresi-setleri-ecoline-2868000-ocs-ac/
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=299&marid=68&urun=1&tur_id=10513
 ---
 ## Mağazamızdakiler
 - **Beton delme:** 35, 50, 55, 75, 100 mm; beton delme adaptörü 110 ve 250 mm

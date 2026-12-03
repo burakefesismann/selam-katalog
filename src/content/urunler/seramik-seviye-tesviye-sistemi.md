@@ -1,6 +1,7 @@
 ---
 ad: Seramik Seviye (Tesviye) Sistemi
 kart_tipi: grup
+kolaj: true
 kategori: uygulama-malzemeleri
 markalar: []
 kisa_aciklama: Büyük ebatlı karoları aynı seviyede döşemek için tesviye klipsleri, kamalar ve seviye pensesi; 360° döner çıkışlı seramik seviyeli duş süzgeçleri.

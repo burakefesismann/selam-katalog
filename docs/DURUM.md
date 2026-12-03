@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.8i bitti) — sıradaki F6.8j
+- Aktif görev: yok (F6.8j bitti) — sıradaki F6.8k
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -173,7 +173,7 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.8j** (sonra k): docs/KOLAJ-LISTESI.md'deki sıradaki 10 grup kartı — her kartın içindeki ürün türlerinden 3–4'ünün ayrı
+- **F6.8k** (son parti): docs/KOLAJ-LISTESI.md'deki kalan grup kartları — her kartın içindeki ürün türlerinden 3–4'ünün ayrı
   fotoğrafı bulunur (/gorsel adımları), görseller başa sıralanır, `kolaj: true`; listede kutu işaretlenir.
 - Sonra kullanıcı kararı bekleyenler: F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
@@ -794,6 +794,7 @@
 | 2026-12-03 | F6.8g | 7 karta kolaj (+Türkoğlu PN16 küresel vana, +Master vinç, +ıspatula ve derz malası, +köpük tabancası; seramik kesme, Selsil yapıştırıcı, elektrikli aletler mevcutla). Güral lavabo ve patent dirsek kaynak yok; galvaniz F6.8a'da yapılmıştı | F6.8g |
 | 2026-12-03 | F6.8h | 4 karta kolaj (+ECA krom havlupan, +Teknopomp hidrofor grubu; siyah boru ve Visam rezervuar mevcutla). KAS sitesi 403; 6 kart kaynak yok/uygun değil | F6.8h |
 | 2026-12-03 | F6.8i | 6 karta kolaj: 5 Yurtbay seramik kartı (+12 seri mekân fotoğrafı, image.yurtbayseramik.com/mekan/mekan_1920/<SERI>_N.jpg) + su sayaçları. Yeni alan kolaj_doldur (mekân fotoğrafı hücreyi doldurur; şema, panel, ICERIK-SEMASI) | F6.8i |
+| 2026-12-03 | F6.8j | 7 karta kolaj (ara kesme valfi, tesisatçı aletleri +İzeltaş boru makası, kesici diskler +Master sunta testeresi, Master panç +mermer pançı, seramik seviye, yangın +sprinkler (dalgicyangin), Dömark süzgeç). Zımpara ve batarya yedek parça tek görsel → yapılmadı. Toplam 57/91 | F6.8j |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

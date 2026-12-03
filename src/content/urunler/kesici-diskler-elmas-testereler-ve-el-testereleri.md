@@ -1,6 +1,7 @@
 ---
 ad: Kesici Diskler, Elmas Testereler & El Testereleri
 kart_tipi: grup
+kolaj: true
 kategori: uclar-ve-sarf
 markalar:
   - master
@@ -27,6 +28,7 @@ kaynak_sayfalar:
   - https://www.bosch-professional.com/ae/en/t-144-d-speed-for-wood-jigsaw-blades-2867297-ocs-ac/
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=38&marid=68&urun=1&tur_id=10010
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=38&marid=68&urun=1&tur_id=7394
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=38&marid=68&urun=1&tur_id=7397
 sira: 10
 gorseller:
   - gorsel: /src/assets/urunler/kesici-diskler-elmas-testereler-ve-el-testereleri-1.webp
@@ -35,6 +37,9 @@ gorseller:
   - gorsel: /src/assets/urunler/kesici-diskler-elmas-testereler-ve-el-testereleri-2.webp
     alt_metin: Master delikli turbo elmas kesici
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=38&marid=68&urun=1&tur_id=7394
+  - gorsel: /src/assets/urunler/kesici-diskler-elmas-testereler-ve-el-testereleri-3.webp
+    alt_metin: Master elmaslı sunta kesme testeresi
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=38&marid=68&urun=1&tur_id=7397
 modeller:
   - ad: Master Turbo Elmas Kesici
     olcu: 115 ve 180 mm
