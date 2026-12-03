@@ -1,6 +1,7 @@
 ---
 ad: Çekiç, Keser, Balyoz & Kazma
 kart_tipi: grup
+kolaj: true
 kategori: el-aletleri
 markalar:
   - master
@@ -28,11 +29,15 @@ kaynak_sayfalar:
   - https://izeltas.com.tr/en/urunler/kategori/keski-ve-cekicler/keserler/
   - https://izeltas.com.tr/en/urunler/kategori/keski-ve-cekicler/cekicler/
   - https://izeltas.com.tr/en/urunler/keski-ve-cekicler/keserler/6400-keser/
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=43&marid=68&urun=1&tur_id=7410
 sira: 40
 gorseller:
   - gorsel: /src/assets/urunler/cekic-keser-balyoz-ve-kazma-1.webp
     alt_metin: İzeltaş ahşap saplı keser
     kaynak_url: https://izeltas.com.tr/en/urunler/keski-ve-cekicler/keserler/6400-keser/
+  - gorsel: /src/assets/urunler/cekic-keser-balyoz-ve-kazma-2.webp
+    alt_metin: Master ahşap saplı çekiç
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=43&marid=68&urun=1&tur_id=7410
 modeller:
   - ad: Master Çekiç Ahşap Saplı
     olcu: 100, 200, 300, 500, 1000, 1500, 2000 g

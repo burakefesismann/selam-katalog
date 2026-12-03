@@ -1,6 +1,7 @@
 ---
 ad: KBS Çiroz & Çiroz Anahtarları
 kart_tipi: grup
+kolaj: true
 kategori: el-aletleri
 markalar:
   - kbs
@@ -27,8 +28,12 @@ gorseller:
   - gorsel: /src/assets/urunler/kbs-ciroz-ve-ciroz-anahtarlari-1.webp
     alt_metin: Master kollu çiroz anahtarı
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=47&marid=68&urun=1&tur_id=7415
+  - gorsel: /src/assets/urunler/kbs-ciroz-ve-ciroz-anahtarlari-2.webp
+    alt_metin: Master galvanizli çiroz kilidi
+    kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=47&marid=68&urun=1&tur_id=7414
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=47&marid=68&urun=1&tur_id=7415
+  - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=47&marid=68&urun=1&tur_id=7414
 ---
 ## Mağazamızdakiler
 - KBS çiroz

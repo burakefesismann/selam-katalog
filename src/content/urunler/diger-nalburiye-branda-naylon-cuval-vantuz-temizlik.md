@@ -1,6 +1,7 @@
 ---
 ad: Diğer Nalburiye (branda, naylon, çuval, vantuz, temizlik)
 kart_tipi: grup
+kolaj: true
 kategori: diger-nalburiye
 markalar: []
 kisa_aciklama: Branda ve naylon örtüler, streç film, çuval, seramik vantuzu, paspas ve çekpas, tıkanıklık açıcılar, kantar, ayak pompası ve tetikli şalümo.

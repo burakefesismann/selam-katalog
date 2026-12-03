@@ -32,16 +32,16 @@
 
 ## F6.8d
 
-- [ ] Trapez Aksesuarları (mahya, karlık, vida, semer) — `trapez-aksesuarlari-mahya-karlik-vida-semer` (cati, 1 görsel)
-- [ ] Trapez Saç — `trapez-sac` (cati, 2 görsel)
-- [ ] Diğer Nalburiye (branda, naylon, çuval, vantuz, temizlik) — `diger-nalburiye-branda-naylon-cuval-vantuz-temizlik` (diger-nalburiye, 2 görsel)
-- [ ] Duş Setleri (diğer markalar) — `dus-setleri-diger-markalar` (dus-sistemleri, 1 görsel)
-- [ ] Mesa Duş Setleri — `mesa-dus-setleri` (dus-sistemleri, 1 görsel)
-- [ ] Stina Duş Tekneleri — `dus-tekneleri` (dus-tekneleri, 0 görsel)
-- [ ] Anahtarlar, Kaynak & Diğer El Aletleri — `anahtarlar-kaynak-ve-diger-el-aletleri` (el-aletleri, 2 görsel)
-- [ ] Çekiç, Keser, Balyoz & Kazma — `cekic-keser-balyoz-ve-kazma` (el-aletleri, 1 görsel)
-- [ ] Kalkanlı Keski & Murç — `kalkanli-keski-ve-murc` (el-aletleri, 1 görsel)
-- [ ] KBS Çiroz & Çiroz Anahtarları — `kbs-ciroz-ve-ciroz-anahtarlari` (el-aletleri, 1 görsel)
+- [-] Trapez Aksesuarları (mahya, karlık, vida, semer) — `trapez-aksesuarlari-mahya-karlik-vida-semer` (cati, 1 görsel) — mahya, karlık, semer görseli yok (yalnız vida)
+- [-] Trapez Saç — `trapez-sac` (cati, 2 görsel) — kolaja uygun değil (tek ürün)
+- [x] Diğer Nalburiye (branda, naylon, çuval, vantuz, temizlik) — `diger-nalburiye-branda-naylon-cuval-vantuz-temizlik` (diger-nalburiye, 2 görsel)
+- [-] Duş Setleri (diğer markalar) — `dus-setleri-diger-markalar` (dus-sistemleri, 1 görsel) — Piyano markasının resmi görseli yok
+- [-] Mesa Duş Setleri — `mesa-dus-setleri` (dus-sistemleri, 1 görsel) — Mesa duş setlerinin resmi sitesi yok
+- [-] Stina Duş Tekneleri — `dus-tekneleri` (dus-tekneleri, 0 görsel) — Stina artık duş teknesi göstermiyor (F6.4q)
+- [x] Anahtarlar, Kaynak & Diğer El Aletleri — `anahtarlar-kaynak-ve-diger-el-aletleri` (el-aletleri, 2 görsel)
+- [x] Çekiç, Keser, Balyoz & Kazma — `cekic-keser-balyoz-ve-kazma` (el-aletleri, 1 görsel)
+- [-] Kalkanlı Keski & Murç — `kalkanli-keski-ve-murc` (el-aletleri, 1 görsel) — keski ve murç zaten tek fotoğrafta
+- [x] KBS Çiroz & Çiroz Anahtarları — `kbs-ciroz-ve-ciroz-anahtarlari` (el-aletleri, 1 görsel)
 
 ## F6.8e
 

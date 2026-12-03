@@ -1,6 +1,7 @@
 ---
 ad: Anahtarlar, Kaynak & Diğer El Aletleri
 kart_tipi: grup
+kolaj: true
 kategori: el-aletleri
 markalar: []
 kisa_aciklama: Demir bükme anahtarları, etriye kolları, kaynak elektrodu, makinalı pop perçin tabancası, takım çantaları ve çekmeceli plastik kutu.
@@ -31,9 +32,13 @@ gorseller:
   - gorsel: /src/assets/urunler/anahtarlar-kaynak-ve-diger-el-aletleri-2.webp
     alt_metin: Magmaweld rutil kaynak elektrodu paketleri
     kaynak_url: https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=203&marid=58&urun=1&tur_id=8548
+  - gorsel: /src/assets/urunler/anahtarlar-kaynak-ve-diger-el-aletleri-3.webp
+    alt_metin: İzeltaş 6195 perçin tabancası, 260 mm
+    kaynak_url: https://izeltas.com.tr/urunler/genel-el-aletleri/servis-aletleri/6195-percin-tabancasi/
 kaynak_sayfalar:
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=90&marid=44&urun=1&tur_id=7561
   - https://www.akyuzlernalburiye.com.tr/index.php?id=products&katid=203&marid=58&urun=1&tur_id=8548
+  - https://izeltas.com.tr/urunler/genel-el-aletleri/servis-aletleri/6195-percin-tabancasi/
 modeller:
   - ad: Yakar Klasik Etriye Kolu
     olcu: 10 ve 12 mm
