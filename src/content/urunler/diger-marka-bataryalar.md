@@ -1,6 +1,7 @@
 ---
 ad: Diğer Marka Bataryalar
 kart_tipi: marka_tur
+kolaj: true
 kategori: banyo-bataryalari
 markalar:
   - foma
@@ -22,9 +23,18 @@ ilgili_urunler:
   - eca-tiera-serisi
   - kas-antoryum-serisi
 sira: 17
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/diger-marka-bataryalar-1.webp
+    alt_metin: Foma Voyage mat beyaz banyo bataryası
+    kaynak_url: https://www.foma.com.tr
+  - gorsel: /src/assets/urunler/diger-marka-bataryalar-2.webp
+    alt_metin: Foma Voyage mat beyaz lavabo bataryası
+    kaynak_url: https://www.foma.com.tr
+  - gorsel: /src/assets/urunler/diger-marka-bataryalar-3.webp
+    alt_metin: Foma Voyage mat beyaz eviye bataryası
+    kaynak_url: https://www.foma.com.tr
 kaynak_sayfalar:
-  - https://kas.com.tr/product/lilyum-banyo-bataryasi/
+  - https://www.foma.com.tr
 ---
 ## Mağazamızdaki modeller
 - **Foma Voyage** mat beyaz banyo bataryası

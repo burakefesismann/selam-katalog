@@ -1,6 +1,7 @@
 ---
 ad: Kombi & Radyatör Aksesuarları
 kart_tipi: seri
+kolaj: true
 kategori: kombi-aksesuarlari
 markalar:
   - firat
@@ -23,9 +24,15 @@ ilgili_urunler:
   - kas-radyator-ve-termostatik-vanalar
 kaynak_sayfalar:
   - https://www.firat.com/cmsfiles/certificates/firatboru-genel-urun-katalogu.pdf
-  - https://kas.com.tr/en/product/ppr-combi-connection-parts/
+  - https://www.al.com.tr/urun/al-1-2-hava-purjoru
 sira: 30
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/kombi-ve-radyator-aksesuarlari-1.webp
+    alt_metin: Fırat kombi bağlantı seti kutusu
+    kaynak_url: https://www.firat.com/cmsfiles/certificates/firatboru-genel-urun-katalogu.pdf
+  - gorsel: /src/assets/urunler/kombi-ve-radyator-aksesuarlari-2.webp
+    alt_metin: Panel radyatör hava pürjörü 1/2"
+    kaynak_url: https://www.al.com.tr/urun/al-1-2-hava-purjoru
 modeller:
   - kod: "7800300040"
     ad: Radyatör Bağlantı Borusu

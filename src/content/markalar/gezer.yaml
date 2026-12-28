@@ -1,4 +1,6 @@
 ad: Gezer
+logo: /src/assets/markalar/gezer.webp
+logo_kaynak_url: https://www.gezer.com
 kisa_aciklama: Ayakkabı ve çizme üreticisi; mağazamızda uzun, çelik burunlu ve göğüs çizmeleri ile yünlü bot bulunur.
 aciklama: |-
   ## Mağazamızda
@@ -7,3 +9,4 @@ aciklama: |-
   - Göğüs çizmesi
   - Kısa yünlü bot
 sira: 730
+web_sitesi: https://www.gezer.com

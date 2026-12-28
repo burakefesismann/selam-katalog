@@ -32,8 +32,12 @@ ilgili_urunler:
 kaynak_sayfalar:
   - https://tur.sika.com/dms/getdocument.get/e6c4e0f9-7caf-455c-a029-fdaba783c088/sikatop-596-seal.pdf
   - https://irl.sika.com/en/diy-markets/building-products/technical-mortars/sika-monotop-108waterplug.html
+  - https://www.masterhaus.bg/en/product/194496-fast-cement-mono-plug-5kg-sika
 sira: 50
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/sika-monoplug-596-seal-su-tikaci-1.webp
+    alt_metin: Sika MonoPlug hızlı priz alan su tıkacı harcı, 5 kg kova
+    kaynak_url: https://www.masterhaus.bg/en/product/194496-fast-cement-mono-plug-5kg-sika
 modeller:
   - kod: "50371650"
     ad: SikaTop 591 Seal

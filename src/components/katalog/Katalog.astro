@@ -12,6 +12,7 @@
 import { Image, getImage } from 'astro:assets';
 import '../../styles/global.css';
 import selamLogo from '../../assets/marka/selam-logo.png';
+import selamLogoAcik from '../../assets/marka/selam-logo-acik.png';
 import {
   anaKategoriyeGoreGrupla,
   getAnaKategoriler,
@@ -347,7 +348,7 @@ const selamLogoUrl = (await getImage({ src: selamLogo, height: 96 })).src;
       <!-- ARKA KAPAK (sol, son sayfa) -->
       <section class="pg arka-kapak" data-sabit data-son>
         <div class="ak-ic">
-          <div class="ak-logo"><Image src={selamLogo} alt={firma.unvan} width={900} loading="eager" /></div>
+          <div class="ak-logo"><Image src={selamLogoAcik} alt={firma.unvan} width={900} loading="eager" /></div>
           <p class="ak-slogan">{ana_sayfa.guven_mesaji}</p>
           <h3 class="ak-ara">Ürün gruplarımız</h3>
           <ul class="ak-gruplar">
@@ -1202,9 +1203,6 @@ const selamLogoUrl = (await getImage({ src: selamLogo, height: 96 })).src;
     flex-direction: column;
   }
   .ak-logo {
-    background: #fff;
-    border-radius: 3mm;
-    padding: 8mm 10mm;
     align-self: flex-start;
   }
   .ak-logo img {

@@ -1,6 +1,7 @@
 ---
 ad: Sifonlar & Kadalar
 kart_tipi: grup
+kolaj: true
 kategori: sifon-ve-kada
 markalar:
   - firat
@@ -28,8 +29,24 @@ ilgili_urunler:
 kaynak_sayfalar:
   - https://www.firat.com/cmsfiles/certificates/firatboru-genel-urun-katalogu.pdf
   - https://eca.com.tr/urun/lavabo-eviye-sifonu-plastik-tasli
+  - https://www.al.com.tr/urun/visam-koruklu-lavabo-sifonu-o32
+  - https://www.al.com.tr/urun/ubm-koruklu-telli-kada-50-cm
+  - https://www.al.com.tr/urun/duxxa-tasli-sifon-t-105
+  - https://www.al.com.tr/urun/al-pisuvar-sifonu
 sira: 20
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/sifonlar-ve-kadalar-1.webp
+    alt_metin: Visam körüklü lavabo sifonu Ø32
+    kaynak_url: https://www.al.com.tr/urun/visam-koruklu-lavabo-sifonu-o32
+  - gorsel: /src/assets/urunler/sifonlar-ve-kadalar-2.webp
+    alt_metin: Körüklü telli klozet kadası, kapalı ve uzatılmış hali
+    kaynak_url: https://www.al.com.tr/urun/ubm-koruklu-telli-kada-50-cm
+  - gorsel: /src/assets/urunler/sifonlar-ve-kadalar-3.webp
+    alt_metin: Krom taslı lavabo sifonu ve zincirli tapası
+    kaynak_url: https://www.al.com.tr/urun/duxxa-tasli-sifon-t-105
+  - gorsel: /src/assets/urunler/sifonlar-ve-kadalar-4.webp
+    alt_metin: Körüklü pisuvar sifonu
+    kaynak_url: https://www.al.com.tr/urun/al-pisuvar-sifonu
 ---
 ## Mağazamızdaki parçalar
 - **Lavabo ve eviye sifonları:** körüklü, uzun körüklü, çamaşır makinesi çıkışlı, taslı, çöp makinesi bağlantılı; Visam lavabo sifonu

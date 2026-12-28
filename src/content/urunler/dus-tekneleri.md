@@ -25,6 +25,11 @@ ilgili_urunler:
 sira: 16
 kaynak_sayfalar:
   - https://www.stina.com.tr/tr/urunler
+  - https://www.yapimanya.com/urun/stina-flat-oval-dus-teknesi-avino
+gorseller:
+  - gorsel: /src/assets/urunler/dus-tekneleri-1.webp
+    alt_metin: Stina Avino oval flat duş teknesi
+    kaynak_url: https://www.yapimanya.com/urun/stina-flat-oval-dus-teknesi-avino
 ---
 ## Mağazamızdaki modeller
 - 90x90 cm kare monoblok

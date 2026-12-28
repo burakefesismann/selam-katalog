@@ -278,6 +278,11 @@ Kaynak: `kataloglar/` (fiyat içerir, gitignore) + `docs/KATALOG-INCELEME.md`. F
   - [x] F6.8b (7/10 kolaj; drenaj, rögar, bahçe teli yapılmadı — KOLAJ-LISTESI) · [x] F6.8c (3/8; diğer 5 kaynak yok) · [x] F6.8d (4/10) · [x] F6.8e (7/10) · [x] F6.8f (8/10) · [x] F6.8g (8/10) · [x] F6.8h (4/10) · [x] F6.8i (6/10) · [x] F6.8j (8/10) · [x] F6.8k (1/1) — toplam 58/91; kalan 33 kartın nedeni KOLAJ-LISTESI'nde ([-])
     — her biri KOLAJ-LISTESI'ndeki 10 kart: ürün türlerinden 3–4'ünün ayrı fotoğrafı bulunur (/gorsel adımları), `kolaj: true`
 
+- [x] **F6.9 Logo ve eksik görseller** (kullanıcı 2026-12: "logoyu değiştir, eksik fotoları giderelim, önce markalar")
+  - [x] F6.9a Yeni Selam logosu: site, koyu zeminli footer, PDF arka kapağı, paylaşım görseli
+  - [x] F6.9b Marka logoları: 14 yeni (logosuz 21 → 7)
+  - [x] F6.9c Görselsiz 9 yayında kart görsellendi (kalan: yalnız gizli Güral banyo aksesuarları)
+
 ---
 
 ## Faz 4 — Bilgilendirici ekstralar

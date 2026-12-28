@@ -18,6 +18,8 @@ ilgili_urunler:
   - sikaceram-seramik-yapistiricilari
 kaynak_sayfalar:
   - https://tur.sika.com/tr/yapi/seramik-uygulamalar/sikaceram-sealingmembranew.html
+  - https://nzl.sika.com/en/diy-trade/tile-installation-systems/swimming-pools/sika-sealtape-f.html
+  - https://mys.sika.com/en/home-improvement/sika-sealtape-f.html
 sira: 40
 modeller:
   - kod: "185120055"
@@ -41,6 +43,13 @@ modeller:
   - kod: "185120051"
     ad: Sika SealTape F 25/50 m Roll
     olcu: karton kutu
+gorseller:
+  - gorsel: /src/assets/urunler/sika-islak-hacim-su-yalitim-bantlari-1.webp
+    alt_metin: Sika SealTape F su yalıtım bandı rulosu ve kutusu
+    kaynak_url: https://nzl.sika.com/en/diy-trade/tile-installation-systems/swimming-pools/sika-sealtape-f.html
+  - gorsel: /src/assets/urunler/sika-islak-hacim-su-yalitim-bantlari-2.webp
+    alt_metin: Sika SealTape F su yalıtım bandı, açılmış rulo
+    kaynak_url: https://mys.sika.com/en/home-improvement/sika-sealtape-f.html
 ---
 ## Kullanım
 Banyo ve mutfak gibi ıslak hacimlerde, sürme su yalıtımı ile birlikte duvar-zemin köşelerinde, iç ve dış köşelerde, boru ve süzgeç geçişlerinde kullanılır.

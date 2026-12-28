@@ -21,9 +21,12 @@ ilgili_urunler:
   - eca-musluklar-ve-taharet-musluklari
   - kas-musluklar-ve-taharet-musluklari
 sira: 12
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/musluklar-diger-markalar-1.webp
+    alt_metin: Krom başlı plastik taharet çubukları, üç boy
+    kaynak_url: https://www.al.com.tr/urun/30-cm-plastik-taharet-cubugu
 kaynak_sayfalar:
-  - https://kas.com.tr/product/taharet-muslugu-derya/
+  - https://www.al.com.tr/urun/30-cm-plastik-taharet-cubugu
 ---
 ## Mağazamızdaki modeller
 - **Hazal:** uzun aç-kapa, ekonomik, mix aç-kapa, çiftli taharet musluğu; kapak takımı

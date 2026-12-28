@@ -3,7 +3,7 @@
 > Her oturumun başında oku, sonunda güncelle. Kısa tut.
 
 ## Şu an
-- Aktif görev: yok (F6.8 tamamen bitti) — sıradakiler kullanıcı kararı bekliyor
+- Aktif görev: yok (F6.9 bitti: yeni logo, marka logoları, eksik fotoğraflar) — sıradakiler kullanıcı kararı bekliyor
 - Site: https://burakefesismann.github.io/selam-katalog/
 - Faz: 3 — Gerçek içerik ve görseller
 
@@ -126,7 +126,7 @@
     anahtarlar/kaynak kartı için Master kaynak pensesi. Uygun karşılığı YOK: bahçe hortumu, Master sprey boya, Dekor fırça/rulo,
     iskota halat/iskele kelepçesi, Master kalıp yağı, kümes teli (Fermo), menteşe/kapı hidroliği.
   - **K15 (2026-11-17): kaynaklar genişletildi** — dağıtıcı/resmi sosyal medya, ücretsiz lisanslı (Commons/Pexels/Unsplash),
-    son çare pazaryerleri. Pazaryerinden / başka satıcıdan alınan "geçici görseller": polietilen-su-depolari (idefix), drenaj-kanallari-ve-izgaralar (bosta.com), master-panc-delik-testereleri (Bosch seti — Master görseli bulununca değiştir); başka model/marka (tür aynı): tinerler (DYO), sika-antisol (Antisol-3E), sika-monoplug (MonoTop-108), sikabond-181 (Everbuild Mitre Fast), sika-plastocrete (Tayland ambalajı). Satıcı sitelerinden: weber-dress-ince-siva (umityapimarket), weber-yuzey-sertlestirici (birlikcati, itcyapi), gural-klozetler + gural-lavabolar (sozerisi), gural-seramik-karolar (itcyapi, dushome), mesa-banyo-aksesuarlari (banyomega), mesa-dus-setleri (tesisatmarketi), marshall-akrikor (boyabayi), marshall-sentetik-tiner (fiyatdeposu), btm-bitumer (globalyapimarket), btm-ekobit (argesanas), patent-dirsek (orfa); kombi-ve-radyator-aksesuarlari (KAS seti, kart Fırat); mbt-seramik-astari (islekyapi), btm-elasto-dry-roof (suyalitimcozumleri, eski Dry Roof ambalajı), cati-ve-yalitim (kozas); domark-banyo-aksesuarlari (Deniz yerine başka Dömark serisi).
+    son çare pazaryerleri. Pazaryerinden / başka satıcıdan alınan "geçici görseller": polietilen-su-depolari (idefix), drenaj-kanallari-ve-izgaralar (bosta.com), master-panc-delik-testereleri (Bosch seti — Master görseli bulununca değiştir); başka model/marka (tür aynı): sika-antisol (Antisol-3E), sikabond-181 (Everbuild Mitre Fast), sika-plastocrete (Tayland ambalajı). Satıcı sitelerinden: weber-dress-ince-siva (umityapimarket), weber-yuzey-sertlestirici (birlikcati, itcyapi), gural-klozetler + gural-lavabolar (sozerisi), gural-seramik-karolar (itcyapi, dushome), mesa-banyo-aksesuarlari (banyomega), mesa-dus-setleri (tesisatmarketi), marshall-akrikor (boyabayi), marshall-sentetik-tiner (fiyatdeposu), btm-bitumer (globalyapimarket), btm-ekobit (argesanas), patent-dirsek (orfa); mbt-seramik-astari (islekyapi), btm-elasto-dry-roof (suyalitimcozumleri, eski Dry Roof ambalajı), cati-ve-yalitim (kozas); domark-banyo-aksesuarlari (Deniz yerine başka Dömark serisi). F6.9 ile eklenenler: sifonlar-ve-kadalar (4, al.com.tr), kombi-ve-radyator-aksesuarlari 2. görsel pürjör (al.com.tr), musluklar-diger-markalar (al.com.tr, yalnız taharet çubuğu), dus-tekneleri (yapimanya, Stina Avino), sika-monoplug (masterhaus.bg).
   - **Kullanıcı (2026-11-17, oturum 14): "resmi sitelerde takılı kalma"** — marka/renk birebir tutmasa da ürün türü doğruysa kullan (KARARLAR K15 eki).
   - Yapılan (oturum 9): Poelsan kaplin (poelsan.com), Sumak dalgıç (2, sumakpompa.com), Selsil yapıştırıcılar (2, selsil.com),
     KL Eco KE75115 + Hitachi G12SR4 (kalemakina.com), Samir Zümrüt 45 dolap ve oval duş teknesi (samirbanyo.com.tr).
@@ -173,14 +173,13 @@
     Marshall sentetik tiner (sayfa yok), yerden ısıtma aksesuarları, Filli Dalmaçyalı dübel (PDF), Sika 10, Güral 3, Onduline 5.
   - Kaynaksız 70 kart (çoğu "çeşitli" hırdavat/tesisat kalemi) → büyük olasılıkla mağaza fotoğrafı; sona bırak, kullanıcıya listele.
 ## Sıradaki
-- **F6.8 bitti** (58/91 grup kartında birleşik resim). Kalan 33 kartın nedeni docs/KOLAJ-LISTESI.md'de `[-]`; çoğu mağaza
+- **F6.8 ve F6.9 bitti** (61/91 grup kartında birleşik resim; görselsiz yayında kart yok). Kalan 30 kartın nedeni docs/KOLAJ-LISTESI.md'de `[-]`; çoğu mağaza
   fotoğrafı bekliyor ('Kullanıcıdan beklenenler > KOLAJ İÇİN'). Fotoğraf gelince karta eklenip `kolaj: true` yapılır.
 - Sonra kullanıcı kararı bekleyenler: F4.5 çözüm sayfaları, F4.1 sihirbaz, F4.4 WhatsApp, F5.1 alan adı, mağaza fotoğrafları.
 
 ## Kullanıcıdan beklenenler
 - [ ] Baumit Flex Uni sınıfı: kartta C2TE (Baumit sitesi), ürün kataloğunda C2T S1 yazıyor. Mağazadaki torbada hangisi yazıyor? (F6.4s2)
-- [~] Logo: `kaynaklar/logo/selamfis.png` geldi (2026-11-15 tekrar aynı dosya geldi; daha büyüğü yok) (474×129 PNG, şeffaf zemin, turuncu+gri). Vektör (SVG/AI/PDF) ya da
-  daha büyük PNG varsa istenir; beyaz/açık renkli sürümü (koyu zemin için) de lazım olacak.
+- [x] Logo: büyük logo ve koyu zemin sürümü geldi (2026-12, `kaynaklar/logo/`, depoya eklenmedi) → site, footer, PDF ve paylaşım görseli yenilendi (F6.9).
 - [x] Paket 001'in 11 kartı (2026-11-18 kullanıcı Claude'a bıraktı) internetten görsellendi (oturum 24). Mağazada çekilirse
   daha iyi olacaklar: Fırat Gediz (görsel Fırat dublex), Fırat PE kangal (kangal hâli yok), Baumit All in Beton (30 kg torba,
   mağazadaki 20 kg), Baumit mantolama dübeli (görselde yok), Baumit Flexo (bilgiler de torbadan).
@@ -195,20 +194,15 @@
   İzocam Maxibord XPS ve Terrawool (doğru ambalaj
   belirsiz),
   Weber Dress ince sıva (bayi görseli 768 px, küçük), BTM Elasto DryRoof (görsel eski "Dry Roof" ambalajı), Beybi/AKY iş eldivenleri (resmi
-  görsel renk uyuşmuyor), Fırat sifon-kada (resmi sayfa yok).
+  görsel renk uyuşmuyor).
   KOLAJ İÇİN (F6.8b–c): Drenaj kanalları — plastik kanal, plastik ızgara, paslanmaz ızgara, körtapa fotoğrafları (internette yazısız yok). Diğer marka banyo aksesuarları (tutunma barı, süngerlik, çöp kovası, sabunluk),
-  Mesa banyo aksesuar serileri, Foma Voyage bataryalar, Genç tinerler, Master ısıya dayanıklı ve altın yaldız sprey.
-  GÖRSELSİZ (F6.4q, 2026-11-30): Stina Duş Tekneleri (Stina sitesi ve güncel kataloğu artık yalnız duşakabin), Sika Islak Hacim
-  Su Yalıtım Bantları (hiçbir Sika ülke sitesinde ürün fotoğrafı yok, PDF'lerde de yok), Doğalgaz Boru Kelepçeleri & Tüpgaz
-  Hortumu (Baykara'nın resmi sitesi yok; yalnız pazaryeri ilanları).
-  YANLIŞ MARKA GÖRSELİ KALDIRILDI (F6.5a, 2026-11-30): Diğer Marka Bataryalar (Foma Voyage — resmi site yok; KAS görseli vardı),
-  Diğer Marka Musluklar (Hazal — resmi site yok; KAS görseli), Kombi & Radyatör Aksesuarları (Fırat kombi seti — Fırat sitesinde
-  yok; KAS görseli), Sifonlar & Kadalar (Fırat/Visam — sitelerde yok; ECA görseli).
-  F6.5d (kullanıcı turu): Sika Hızlı Priz Alan Harçlar / MonoPlug (MonoTop-108 torbası vardı; Sika sayfalarında görsel yok),
-  Tinerler (Genç — resmi site yok; DYO görseli vardı) → görselsiz. Fırat PPRC küresel vana (plastik gövde) görseli yok (kartta
-  pirinç vana + radyatör vanası görseli var, onlar da kartta).
-- [ ] (İsteğe bağlı) 18 markanın logosu internetten uygun boyutta bulunamadı: AKY, Baykara, BTM, Çukurova, Dekor, Foma, Genç,
-  Gezer, Hazal, KAS, KBS, Knipex, Master, MBT, Samtel, Saraylı, Weber, Yakar. Tedarikçiden/katalogdan logo dosyası gelirse eklenir.
+  Mesa banyo aksesuar serileri, Master ısıya dayanıklı ve altın yaldız sprey.
+  F6.9 (2026-12-28): yayındaki tüm kartların görseli var. Mağaza fotoğrafı en çok işe yarayacaklar: Hazal musluklar ve bahçe musluğu
+  (kartta yalnız taharet çubuğu var), Fırat kombi seti (kutu görseli 272 px, küçük), genleşme deposu, hermetik baca kiti,
+  Genç selülozik/sentetik tiner tenekeleri (görsel genel teneke), Stina kare ve Luna tekneler, tüpgaz hortumu, menfez.
+  Fırat PPRC küresel vana (plastik gövde) görseli yok (kartta pirinç vana + radyatör vanası var).
+- [ ] (İsteğe bağlı) 7 markanın logosu yok (sitede ad yazısı): Çukurova, Hazal, KBS, MBT, Samtel, Saraylı, Weber.
+  Tedarikçiden/katalogdan logo dosyası gelirse eklenir. (Weber sitesi otomatik erişimi engelliyor; diğerlerinin resmi sitesi bulunamadı.)
 - [ ] docs/FIRMA.md'deki ⚠ işaretli bilgilerin teyidi (özellikle Güneysu Depo telefonu, e-posta)
 - [x] Şubelerin kesin Google Haritalar linkleri (2026-11-15 kullanıcı verdi, ayarlar/genel.yaml)
 - [x] Marka ve ürün listesi: paketler 001–007 sitede (214 kart, 52 marka, 68 kategori). KATALOG-YAPISI siteden üretildi.
@@ -667,8 +661,12 @@
 - F3.10c: Visam (/images/Logo.png), Teknopomp (cropped-tekno-logo2-1.png; "pomp" beyazdı → lacivert 40,49,109 boyandı),
   Yuma (yumakilit.com, 125 px), Yapar → Yaparlar'ın YPR ürün logosu (ypr_logo.svg), Wonder (wondertools.com.tr), Türkoğlu
   (turkogluvana.com). Akyüzler ana sayfasında AKY, Yuma, YKR, Yaparlar, Knipex, Gezer, Master logoları var ama 25–43 px → kullanılmadı.
-  Logosuz kalan 18 (sitede ad yazısı): AKY, Baykara, BTM, Çukurova, Dekor, Foma, Genç, Gezer, Hazal, KAS, KBS, Knipex, Master, MBT,
-  Samtel, Saraylı, Weber, Yakar.
+- F6.9b: 14 logo daha. Knipex (Commons SVG), Genç (gencboya.com.tr SVG), KAS, Aryak (armusluk.com.tr), BTM (btm.co), Gezer (gezer.com),
+  Foma (katalog PDF; sitedeki SVG beyaz), Baykara (katalog PDF), Dekor + İstanbul Fırça + Tesay (kendi katalog PDF'leri), AKY/Master/Yakar
+  (Akyüzler). Resmi siteler: foma.com.tr, baykarakelepce.com, gencboya.com.tr, gezer.com (gezer.com.tr BAŞKA firma), dekortools.com.
+  kbs.com.tr, sarayli.com.tr, yakar.com.tr başka firmalar. MBT için bulunan logonun aynı firma olduğu doğrulanamadı → eklenmedi.
+  Logosuz kalan 7: Çukurova, Hazal, KBS, MBT, Samtel, Saraylı, Weber.
+- Selam logosu (F6.9a): `src/assets/marka/selam-logo.png` (açık zemin) ve `selam-logo-acik.png` (koyu zemin: footer, PDF arka kapak).
 
 ## Öneriler
 - (Plana eklenmesi önerilen fikirler. Kullanıcı onaylarsa PLAN.md'ye taşınır.)
@@ -796,6 +794,7 @@
 | 2026-12-03 | F6.8i | 6 karta kolaj: 5 Yurtbay seramik kartı (+12 seri mekân fotoğrafı, image.yurtbayseramik.com/mekan/mekan_1920/<SERI>_N.jpg) + su sayaçları. Yeni alan kolaj_doldur (mekân fotoğrafı hücreyi doldurur; şema, panel, ICERIK-SEMASI) | F6.8i |
 | 2026-12-03 | F6.8j | 7 karta kolaj (ara kesme valfi, tesisatçı aletleri +İzeltaş boru makası, kesici diskler +Master sunta testeresi, Master panç +mermer pançı, seramik seviye, yangın +sprinkler (dalgicyangin), Dömark süzgeç). Zımpara ve batarya yedek parça tek görsel → yapılmadı. Toplam 57/91 | F6.8j |
 | 2026-12-03 | F6.8k | Yer süzgeçleri & duş kanalları kartına kolaj: Mesa katalog kartlarından ürün kırpıldı (MTS 7100F fileli süzgeç, 9600 duş kanalı 50 cm; yazılar dışarıda, zemin beyazlatıldı). F6.8 tamamlandı: 58/91 | F6.8k |
+| 2026-12-28 | F6.9 | Yeni Selam logosu (site, koyu footer, PDF arka kapak, paylaşım görseli); 14 marka logosu (kalan 7); görselsiz 9 kart görsellendi (Foma, Baykara, Genç, Sika SealTape/MonoPlug, Fırat kombi, sifon-kada, Stina, musluk) — görselsiz yayında kart kalmadı | F6.9 |
 | 2026-11-18 | Ondulikit (kullanıcı fotoğrafı) + Güral aksesuar gizlendi | yayındaki tüm ürünler görselli | gorsel |
 | 2026-11-18 | F3.9 | 7 ana kategoriye ürün görseli (Orka, Yurtbay, Filli Nucleus, İzeltaş pense, Baymak hidrofor, Fırat vanalar, İzocam); DURUM fotoğraf listesi temizlendi | F3.9 |
 | 2026-11-18 | F3.10a | 15 marka logosu (ECA, Serel, Güral, Orka, Baymak, Filli, Kale Kilit, Sika, Yurtbay, Güral Seramik, Marshall, Bosch, Fawori, İzocam, Onduline); logosuz 35 | F3.10a |

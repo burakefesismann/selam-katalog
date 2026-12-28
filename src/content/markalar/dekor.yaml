@@ -1,4 +1,6 @@
 ad: Dekor
+logo: /src/assets/markalar/dekor.webp
+logo_kaynak_url: https://www.dekortools.com
 kisa_aciklama: "Boya ve sıva aletleri markası: rulolar, malalar, ıspatulalar, kova-tekne, su terazisi ve şerit metre."
 aciklama: |-
   ## Mağazamızda
@@ -8,3 +10,4 @@ aciklama: |-
   - Kova, tekne, dizlik
   - Su terazileri ve şerit metreler
 sira: 430
+web_sitesi: https://www.dekortools.com

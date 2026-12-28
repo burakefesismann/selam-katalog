@@ -1,6 +1,7 @@
 ---
 ad: Doğalgaz Boru Kelepçeleri & Tüpgaz Hortumu
 kart_tipi: grup
+kolaj: true
 kategori: flex-hortumlar
 markalar:
   - baykara
@@ -20,9 +21,19 @@ ilgili_urunler:
   - kas-dogalgaz-flexleri
   - gaz-vanalari
   - conta-teflon-ve-sizdirmazlik
-kaynak_sayfalar: []
+kaynak_sayfalar:
+  - https://www.baykarakelepce.com/img/baykara-kelepce-katalog2.pdf
 sira: 20
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/dogalgaz-flex-hortum-kelepce-ve-baglantilari-1.webp
+    alt_metin: Baykara somunlu, EPDM lastikli boru kelepçesi
+    kaynak_url: https://www.baykarakelepce.com/img/baykara-kelepce-katalog2.pdf
+  - gorsel: /src/assets/urunler/dogalgaz-flex-hortum-kelepce-ve-baglantilari-2.webp
+    alt_metin: Baykara standart trifonlu, EPDM lastikli boru kelepçesi
+    kaynak_url: https://www.baykarakelepce.com/img/baykara-kelepce-katalog2.pdf
+  - gorsel: /src/assets/urunler/dogalgaz-flex-hortum-kelepce-ve-baglantilari-3.webp
+    alt_metin: Baykara uzun trifonlu, EPDM lastikli boru kelepçesi
+    kaynak_url: https://www.baykarakelepce.com/img/baykara-kelepce-katalog2.pdf
 ---
 ## Mağazamızdakiler
 - KAS doğalgaz flexleri ve macunu kendi kartında: **KAS Doğalgaz Flexleri**.

@@ -24,10 +24,10 @@
 - [-] Banyo Aksesuarları (diğer markalar) — `banyo-aksesuarlari-diger-markalar` (banyo-aksesuarlari, 1 görsel) — markalar belirsiz; başka marka görseli konmaz → mağaza fotoğrafı
 - [x] Dömark Banyo Aksesuarları — `domark-banyo-aksesuarlari` (banyo-aksesuarlari, 3 görsel)
 - [-] Mesa Banyo Aksesuarları — `mesa-banyo-aksesuarlari` (banyo-aksesuarlari, 1 görsel) — Mesa banyo aksesuarlarının resmi sitesi bulunamadı (mesateknik.com yalnız süzgeç ve drenaj)
-- [-] Diğer Marka Bataryalar — `diger-marka-bataryalar` (banyo-bataryalari, 0 görsel) — Foma resmi sitesi yok → mağaza fotoğrafı
+- [x] Diğer Marka Bataryalar — `diger-marka-bataryalar` (banyo-bataryalari, 3 görsel) — F6.9
 - [x] Boya Yardımcıları (karıştırıcı, örtü, sökücü, toz oksit) — `boya-yardimcilari-karistirici-ortu-sokucu-toz-oksit` (boya-yardimcilari, 1 görsel)
 - [-] Sprey Boyalar — `sprey-boyalar` (boya-yardimcilari, 1 görsel) — ısıya dayanıklı ve altın yaldız Master görseli yok
-- [-] Tinerler — `tinerler` (boya-yardimcilari, 0 görsel) — Genç tiner görseli yok → mağaza fotoğrafı
+- [-] Tinerler — `tinerler` (boya-yardimcilari, 1 görsel) — F6.9: tek genel teneke görseli eklendi; kolaj için mağaza fotoğrafı
 - [x] Çatı & Yalıtım Yardımcı Malzemeleri — `cati-ve-yalitim-yardimci-malzemeleri` (cati, 2 görsel)
 
 ## F6.8d
@@ -49,7 +49,7 @@
 - [x] Ölçüm Aletleri (metre, su terazisi, şakul, gönye, çırpı) — `olcum-aletleri-metre-su-terazisi-sakul-gonye-cirpi` (el-aletleri, 1 görsel)
 - [x] Pense, Kerpeten, Tornavida & Kesici El Aletleri — `pense-kerpeten-tornavida-ve-kesici-el-aletleri` (el-aletleri, 1 görsel)
 - [x] Fırça & Rulolar — `firca-ve-rulolar` (firca-ve-rulo, 2 görsel)
-- [-] Doğalgaz Boru Kelepçeleri & Tüpgaz Hortumu — `dogalgaz-flex-hortum-kelepce-ve-baglantilari` (flex-hortumlar, 0 görsel) — Baykara resmi sitesi yok → mağaza fotoğrafı
+- [x] Doğalgaz Boru Kelepçeleri & Tüpgaz Hortumu — `dogalgaz-flex-hortum-kelepce-ve-baglantilari` (flex-hortumlar, 3 görsel) — F6.9
 - [-] Baret, Gözlük & Kaynak Maskesi — `baret-gozluk-ve-kaynak-maskesi` (is-guvenligi, 2 görsel) — iki baret görseli benzer; gözlük görseli 8 modelli katalog ızgarası
 - [x] Emniyet Kemeri, İkaz Yeleği, Yağmurluk & Güvenlik Filesi — `emniyet-kemeri-ikaz-yelegi-yagmurluk-ve-guvenlik-filesi` (is-guvenligi, 2 görsel)
 - [x] İş Ayakkabısı & Çizmeler — `is-ayakkabisi-ve-cizmeler` (is-guvenligi, 2 görsel)
@@ -105,7 +105,7 @@
 - [x] Yurtbay Seramik — Metro, Mozaik & Küçük Format — `yurtbay-seramik-metro-mozaik-ve-kucuk-format` (seramik, 2 görsel)
 - [x] Yurtbay Seramik — Taş & Beton Görünümlü — `yurtbay-seramik-tas-ve-beton-gorunumlu` (seramik, 2 görsel)
 - [-] Seramik & Parke Bitiş / Köşe Profilleri — `seramik-ve-parke-bitis-kose-profilleri` (seramik-profilleri, 2 görsel) — iki görsel aynı profil (Mapei)
-- [-] Sifonlar & Kadalar — `sifonlar-ve-kadalar` (sifon-ve-kada, 0 görsel) — görsel yok (Fırat/Visam sitelerinde yok)
+- [x] Sifonlar & Kadalar — `sifonlar-ve-kadalar` (sifon-ve-kada, 4 görsel) — F6.9
 - [-] Polietilen Su Depoları — `polietilen-su-depolari` (su-depolari, 1 görsel) — tek ürün (hacimler)
 
 ## F6.8j

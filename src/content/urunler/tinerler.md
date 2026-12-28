@@ -20,9 +20,12 @@ ilgili_urunler:
   - fawori-sentetik-antipas
   - marshall-enamel-yagli-boya-ve-antipas
 sira: 20
-gorseller: []
+gorseller:
+  - gorsel: /src/assets/urunler/tinerler-1.webp
+    alt_metin: Genç Professional tiner tenekesi (temsilî ambalaj)
+    kaynak_url: https://www.gencboya.com.tr/urunlerimiz/inceltici-urun-grubu/ts100-sentetik-tinerler/
 kaynak_sayfalar:
-  - https://dekoratif.dyo.com.tr/en/products/primers-putties-and-thinners/synthetic-thinner
+  - https://www.gencboya.com.tr/urunlerimiz/inceltici-urun-grubu/ts100-sentetik-tinerler/
 ---
 ## Mağazamızdakiler
 - **Genç sentetik tiner:** 0,25 lt, 0,5 lt, 1,5 lt, 2,5 lt, 10 lt
